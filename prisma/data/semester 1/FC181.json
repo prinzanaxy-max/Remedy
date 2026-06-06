@@ -1,0 +1,1669 @@
+[
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Mon frère est … à TV3.",
+    "options": [
+      "boulanger",
+      "pilote",
+      "journaliste"
+    ],
+    "correctAnswer": "journaliste",
+    "correctExplanation": "TV3 is a television channel, so the person working there would be a 'journaliste' (journalist). This is the only profession among the options that is associated with media and broadcasting.",
+    "explanationOne": "'Boulanger' means baker, a profession associated with making bread in a bakery — not with television or media work.",
+    "explanationTwo": "'Pilote' means pilot, a profession associated with flying aircraft — not with working at a TV station.",
+    "explanationThree": "This option is correct — 'journaliste' is the word for journalist, which fits the context of working at a TV channel like TV3."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Elle est … au supermarché.",
+    "options": [
+      "caissière",
+      "journaliste",
+      "professeur"
+    ],
+    "correctAnswer": "caissière",
+    "correctExplanation": "'Caissière' means cashier (female), which is the profession typically associated with working at a supermarket. The sentence says 'she works at the supermarket,' making 'caissière' the logical answer.",
+    "explanationOne": "'Journaliste' means journalist, a profession associated with news and media — not with working at a supermarket.",
+    "explanationTwo": "'Professeur' means teacher, a profession associated with schools and education — not with supermarket work.",
+    "explanationThree": "This option is correct — 'caissière' is the feminine form of cashier, perfectly fitting the context of a woman working at a supermarket."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "J'ai laissé ma voiture dans le garage à Asafo. Le … va la réparer.",
+    "options": [
+      "plombier",
+      "pharmacien",
+      "mécanicien"
+    ],
+    "correctAnswer": "mécanicien",
+    "correctExplanation": "The sentence says 'I left my car in the garage at Asafo. The … will repair it.' A 'mécanicien' (mechanic) is the professional who repairs cars in a garage, making this the correct answer.",
+    "explanationOne": "'Plombier' means plumber, a professional who fixes water pipes and plumbing systems — not someone who repairs cars.",
+    "explanationTwo": "'Pharmacien' means pharmacist, a health professional who dispenses medications — not someone who works in a car garage.",
+    "explanationThree": "This option is correct — 'mécanicien' means mechanic, the person who repairs vehicles in a garage."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "C'est ma … Elle s'appelle Julie.",
+    "options": [
+      "nièce",
+      "frère",
+      "cousin"
+    ],
+    "correctAnswer": "nièce",
+    "correctExplanation": "The sentence uses 'ma' (my, feminine possessive) and 'elle' (she), indicating the person is female. 'Nièce' means niece — a female family member — making it the only grammatically and contextually correct option.",
+    "explanationOne": "'Frère' means brother, which is masculine. Since the sentence uses 'elle' (she), a masculine noun is grammatically incorrect here.",
+    "explanationTwo": "'Cousin' is the masculine form meaning male cousin. Since the person referred to is female (elle), the feminine 'cousine' would be needed — 'cousin' is incorrect.",
+    "explanationThree": "This option is correct — 'nièce' means niece, a female relative, which matches the feminine pronoun 'elle' and possessive 'ma' used in the sentence."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Voici mon … Elle habite à Cannes.",
+    "options": [
+      "grandmère",
+      "amie",
+      "grandpère"
+    ],
+    "correctAnswer": "amie",
+    "correctExplanation": "Even though 'mon' is typically masculine, in French 'mon' is also used before feminine nouns beginning with a vowel or silent 'h' for euphony. 'Amie' (female friend) starts with a vowel, so 'mon amie' is correct. The pronoun 'elle' confirms the person is female.",
+    "explanationOne": "'Grand-mère' means grandmother, which is a possibility grammatically, but in standard written French it requires 'ma grand-mère.' The use of 'mon' before 'amie' is the standard euphonic rule, making 'amie' the intended answer.",
+    "explanationTwo": "This option is correct — 'amie' means female friend, and 'mon amie' is the correct French form when the feminine noun starts with a vowel.",
+    "explanationThree": "'Grand-père' means grandfather, which is masculine. The pronoun 'elle' in the sentence confirms the person is female, ruling out this masculine option."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Mon … est rue de Lille.",
+    "options": [
+      "boulangerie",
+      "voiture",
+      "hôtel"
+    ],
+    "correctAnswer": "hôtel",
+    "correctExplanation": "'Mon' is a masculine possessive adjective. 'Hôtel' (hotel) is masculine in French, so 'mon hôtel' is grammatically correct. The sentence means 'My hotel is on rue de Lille,' which makes contextual sense.",
+    "explanationOne": "'Boulangerie' (bakery) is a feminine noun in French, so it requires 'ma boulangerie,' not 'mon boulangerie.' Using 'mon' before it is grammatically incorrect.",
+    "explanationTwo": "'Voiture' (car) is also feminine in French, requiring 'ma voiture.' Using 'mon voiture' is a grammatical error.",
+    "explanationThree": "This option is correct — 'hôtel' is a masculine noun in French, correctly paired with 'mon.' The sentence logically means 'My hotel is on rue de Lille.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je suis une femme et je viens du Japon. Je suis …",
+    "options": [
+      "Japonaise",
+      "Japonie",
+      "Japonois",
+      "Japanese"
+    ],
+    "correctAnswer": "Japonaise",
+    "correctExplanation": "The feminine form of the nationality adjective for Japan in French is 'Japonaise.' Since the speaker identifies as a woman ('je suis une femme'), the feminine nationality form must be used.",
+    "explanationOne": "'Japonie' is not a word in French. It does not exist as a nationality or country name in the French language.",
+    "explanationTwo": "'Japonois' is a misspelling and does not exist in French. The correct masculine form is 'Japonais' and the feminine form is 'Japonaise.'",
+    "explanationThree": "'Japanese' is the English word, not the French one. In French, the correct feminine nationality is 'Japonaise.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je viens des États-Unis. Je suis …",
+    "options": [
+      "Américan",
+      "Américaine",
+      "America",
+      "Americain"
+    ],
+    "correctAnswer": "Américaine",
+    "correctExplanation": "In French, nationalities must agree in gender with the speaker. Since no gender is specified but 'Américaine' is the correctly spelled feminine form, and given the context of the exam, 'Américaine' is the only correctly spelled and grammatically valid option among the choices.",
+    "explanationOne": "'Américan' is a misspelling — it lacks the correct accent and ending. The correct masculine form is 'Américain' and the feminine form is 'Américaine.'",
+    "explanationTwo": "'America' is the name of the continent or country, not a nationality adjective in French.",
+    "explanationThree": "'Americain' is missing the accent on the 'e' — the correct spelling is 'Américain' (masculine) or 'Américaine' (feminine). Among the options, only 'Américaine' is correctly spelled."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je viens de l'Allemagne. Je suis …",
+    "options": [
+      "Allemagne",
+      "Allemand",
+      "Alemand",
+      "Allemane"
+    ],
+    "correctAnswer": "Allemand",
+    "correctExplanation": "'Allemand' is the correct French masculine nationality adjective for someone from Germany (Allemagne). The sentence does not specify gender, and among the options, 'Allemand' is the only correctly spelled nationality form.",
+    "explanationOne": "'Allemagne' is the name of the country Germany in French, not a nationality adjective. You cannot use the country name to describe a person's nationality.",
+    "explanationTwo": "'Alemand' is a misspelling — it is missing one 'l.' The correct spelling is 'Allemand' (masculine) or 'Allemande' (feminine).",
+    "explanationThree": "'Allemane' is not a word in French. The correct feminine form of the German nationality is 'Allemande,' not 'Allemane.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Le … est passé. Il y a une lettre pour vous.",
+    "options": [
+      "professeur",
+      "coiffeur",
+      "facteur"
+    ],
+    "correctAnswer": "facteur",
+    "correctExplanation": "'Facteur' means postman or mail carrier in French. The sentence says 'The … has passed. There is a letter for you,' which clearly refers to the person who delivers mail.",
+    "explanationOne": "'Professeur' means teacher, a profession associated with education and classrooms — not with delivering letters or mail.",
+    "explanationTwo": "'Coiffeur' means hairdresser, a professional who cuts and styles hair — not someone who delivers letters.",
+    "explanationThree": "This option is correct — 'facteur' is the French word for postman/mail carrier, the person who delivers letters."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Mon … fait un pain excellent.",
+    "options": [
+      "boucher",
+      "boulanger",
+      "plombier"
+    ],
+    "correctAnswer": "boulanger",
+    "correctExplanation": "'Boulanger' means baker in French. The sentence says 'My … makes excellent bread (pain),' and a baker is specifically the professional who makes bread.",
+    "explanationOne": "'Boucher' means butcher, a professional who sells meat — not someone who makes bread. Confusing 'boucher' and 'boulanger' is a common French vocabulary error.",
+    "explanationTwo": "'Plombier' means plumber, a professional who fixes pipes and water systems — certainly not someone who makes bread.",
+    "explanationThree": "This option is correct — 'boulanger' means baker, the professional who makes and sells bread ('pain')."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Badu vient du Ghana. Il est donc …",
+    "options": [
+      "Ghanaian",
+      "Ghanéenne",
+      "Ghanéen",
+      "Ghanacen"
+    ],
+    "correctAnswer": "Ghanéen",
+    "correctExplanation": "'Ghanéen' is the correct French masculine nationality adjective for someone from Ghana. Since Badu is male (il), the masculine form 'Ghanéen' is required.",
+    "explanationOne": "'Ghanaian' is the English word for this nationality, not the French one. In French, the correct term is 'Ghanéen' (masculine) or 'Ghanéenne' (feminine).",
+    "explanationTwo": "'Ghanéenne' is the feminine form of the Ghanaian nationality adjective in French. Since Badu is male (il est), the feminine form is grammatically incorrect here.",
+    "explanationThree": "'Ghanacen' is not a word in French or English. It is a misspelling with no correct grammatical or linguistic basis."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Ama vient du Canada. Elle est …",
+    "options": [
+      "Canadien(e)",
+      "Canadien(ne)",
+      "Canadien(ne)",
+      "Canadein(ne)"
+    ],
+    "correctAnswer": "Canadien(ne)",
+    "correctExplanation": "Since Ama is female (elle), the feminine nationality adjective is needed. The correct feminine form of 'Canadien' is 'Canadienne,' written in multiple choice format as 'Canadien(ne).' The double 'n' is characteristic of this feminine form.",
+    "explanationOne": "'Canadien(e)' with a single 'e' is an incorrect spelling. The feminine of 'Canadien' doubles the 'n' before adding 'e' — giving 'Canadienne,' not 'Canadiene.'",
+    "explanationTwo": "This option is correct — 'Canadien(ne)' correctly shows the feminine form with the double 'n,' following standard French gender agreement rules for nationalities ending in '-ien.'",
+    "explanationThree": "'Canadein(ne)' is a misspelling — the letters 'ei' are transposed. The correct spelling is 'Canadien(ne),' not 'Canadein(ne).'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Tu as vu mes …",
+    "options": [
+      "journal",
+      "lunettes",
+      "clé"
+    ],
+    "correctAnswer": "lunettes",
+    "correctExplanation": "'Mes' is the plural possessive adjective meaning 'my.' 'Lunettes' (glasses/spectacles) is plural in French — in fact, it is always used in the plural form. The sentence 'Have you seen my …' fits best with 'lunettes' as it is naturally plural.",
+    "explanationOne": "'Journal' (newspaper/diary) is singular. 'Mes' requires a plural noun, so the correct form would be 'journaux' (plural). 'Journal' does not agree with 'mes.'",
+    "explanationTwo": "This option is correct — 'lunettes' is always plural in French (like 'glasses' in English), making it grammatically compatible with 'mes.'",
+    "explanationThree": "'Clé' (key) is singular. To use it with 'mes,' you would need 'clés' (plural). The singular 'clé' does not grammatically agree with 'mes.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Ton … c'est bien le 04 75 12 12 ?",
+    "options": [
+      "adresse",
+      "numéro de téléphone",
+      "nom"
+    ],
+    "correctAnswer": "numéro de téléphone",
+    "correctExplanation": "The sequence '04 75 12 12' is a phone number format used in France. The sentence asks 'Your … is indeed 04 75 12 12?' which contextually refers to a 'numéro de téléphone' (phone number).",
+    "explanationOne": "'Adresse' means address, which refers to a location — not a series of digits like a phone number. An address would include a street name and number, not a phone digit sequence.",
+    "explanationTwo": "This option is correct — 'numéro de téléphone' means phone number, which is the only option that logically corresponds to the digit sequence '04 75 12 12.'",
+    "explanationThree": "'Nom' means name. A name consists of letters, not digit sequences like '04 75 12 12.' This option does not fit the context of the sentence."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Solomon est né à Londres. Il est …",
+    "options": [
+      "Anglaise",
+      "Anglais",
+      "Anglophonic",
+      "Anglias"
+    ],
+    "correctAnswer": "Anglais",
+    "correctExplanation": "Solomon is male (il), so the masculine nationality adjective is needed. 'Anglais' is the correct masculine French adjective for someone from England (Londres = London, England).",
+    "explanationOne": "'Anglaise' is the feminine form of the English nationality adjective in French. Since Solomon is male (il est), the feminine form is grammatically incorrect.",
+    "explanationTwo": "'Anglophonic' is not a nationality adjective in French. It describes someone who speaks English (Anglophone), which is a different concept from being English by nationality.",
+    "explanationThree": "'Anglias' does not exist in French. It is a misspelling with no grammatical or linguistic basis in the French language."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je suis née au Togo. Je suis donc …",
+    "options": [
+      "Togolaise",
+      "Togoanne",
+      "Togolese",
+      "Togolais"
+    ],
+    "correctAnswer": "Togolaise",
+    "correctExplanation": "The word 'née' (born, feminine past participle) indicates the speaker is female. The correct French feminine nationality adjective for someone from Togo is 'Togolaise.' The masculine form is 'Togolais.'",
+    "explanationOne": "This option is correct — 'Togolaise' is the feminine form of the Togolese nationality in French, matching the feminine speaker indicated by 'née.'",
+    "explanationTwo": "'Togoanne' is not a French word. It does not follow any standard French nationality formation rule.",
+    "explanationThree": "'Togolese' is the English word for this nationality, not the French one. In French, the feminine form is 'Togolaise.'",
+    "explanationFour": "'Togolais' is the correct masculine form of the nationality adjective. Since the speaker is female (née), the feminine 'Togolaise' is required instead."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Vous êtes né en Espagne. Vous êtes …",
+    "options": [
+      "Espagna",
+      "Espagnique",
+      "Epagnole",
+      "Espagnol"
+    ],
+    "correctAnswer": "Espagnol",
+    "correctExplanation": "'Espagnol' is the correct French masculine nationality adjective for someone from Spain (Espagne). The sentence uses 'né' (masculine past participle), indicating the subject is male, so the masculine form is appropriate.",
+    "explanationOne": "'Espagna' is not a nationality adjective — it is a misspelling of 'Espagne,' the French word for the country Spain itself.",
+    "explanationTwo": "'Espagnique' does not exist in French. Nationality adjectives for Spain are 'Espagnol' (masculine) and 'Espagnole' (feminine) — not 'Espagnique.'",
+    "explanationThree": "'Epagnole' is a misspelling — it is missing the letter 's.' The correct feminine form is 'Espagnole.' Since the subject is male (né), even the correct feminine spelling would be wrong here."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Mohammed et Razac viennent du Maroc. Ils sont …",
+    "options": [
+      "Marocains",
+      "Marocain",
+      "Marocaines",
+      "Maroqains"
+    ],
+    "correctAnswer": "Marocains",
+    "correctExplanation": "'Ils' refers to multiple males (Mohammed and Razac). The correct form is the masculine plural nationality adjective 'Marocains' (adding -s to the masculine singular 'Marocain').",
+    "explanationOne": "This option is correct — 'Marocains' is the masculine plural form, agreeing with 'ils' (they, masculine plural) referring to Mohammed and Razac.",
+    "explanationTwo": "'Marocain' is the masculine singular form. Since there are two people (ils), the plural form 'Marocains' is required.",
+    "explanationThree": "'Marocaines' is the feminine plural form. Since Mohammed and Razac are male, the masculine plural 'Marocains' is needed, not the feminine plural.",
+    "explanationFour": "'Maroqains' is a misspelling — it uses 'q' instead of 'c.' The correct spelling is 'Marocains.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Ce fromage est de France. Ce fromage est …",
+    "options": [
+      "Français",
+      "Française",
+      "Francoise",
+      "French"
+    ],
+    "correctAnswer": "Français",
+    "correctExplanation": "'Fromage' (cheese) is a masculine noun in French. Therefore, the masculine form of the nationality/origin adjective 'Français' is correct. The sentence means 'This cheese is from France. This cheese is French.'",
+    "explanationOne": "This option is correct — 'Français' is the masculine form of the French nationality adjective, agreeing with the masculine noun 'fromage.'",
+    "explanationTwo": "'Française' is the feminine form of the adjective. Since 'fromage' is masculine, the feminine form does not agree grammatically.",
+    "explanationThree": "'Francoise' is a proper name (a woman's first name in French), not a nationality adjective. It cannot be used to describe the origin of a cheese.",
+    "explanationFour": "'French' is the English word and cannot be used in a French sentence as a nationality adjective. The correct French word is 'Français.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Bonjour. Je … Mateo, et vous ?",
+    "options": [
+      "es",
+      "suis",
+      "sommes",
+      "vais"
+    ],
+    "correctAnswer": "suis",
+    "correctExplanation": "'Je suis' means 'I am' in French. The verb 'être' (to be) conjugated with 'je' (I) is 'suis.' The sentence means 'Hello. I am Mateo, and you?' which is a standard French introduction.",
+    "explanationOne": "'Es' is the conjugation of 'être' for 'tu' (you, informal singular), not for 'je' (I). 'Tu es' means 'you are,' not 'I am.'",
+    "explanationTwo": "This option is correct — 'suis' is the correct conjugation of 'être' for the first person singular 'je,' meaning 'I am.'",
+    "explanationThree": "'Sommes' is the conjugation of 'être' for 'nous' (we). 'Nous sommes' means 'we are' — not appropriate for the first person singular 'je.'",
+    "explanationFour": "'Vais' is the conjugation of 'aller' (to go) for 'je,' meaning 'I go/I am going.' It is a completely different verb and does not mean 'I am.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je … Raúl.",
+    "options": [
+      "m'appellez",
+      "m'appele",
+      "m'apelle",
+      "m'appelle"
+    ],
+    "correctAnswer": "m'appelle",
+    "correctExplanation": "'Je m'appelle' means 'My name is' (literally 'I call myself') in French. It is the standard phrase used to introduce oneself. The verb 'appeler' conjugated reflexively with 'je' is 'm'appelle' — with a double 'l.'",
+    "explanationOne": "'M'appellez' would correspond to the 'vous' form (vous vous appelez). The 'je' form does not take the '-ez' ending in French.",
+    "explanationTwo": "'M'appele' is a misspelling — it has only one 'p' and one 'l.' The correct spelling requires double 'p' and double 'l': 'm'appelle.'",
+    "explanationThree": "'M'apelle' is missing one 'p.' The correct conjugation is 'm'appelle' with double 'p' and double 'l' to follow French spelling rules."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Enchanté. Vous … étudiant ici ?",
+    "options": [
+      "etes",
+      "¿tez",
+      "êtes",
+      "été"
+    ],
+    "correctAnswer": "êtes",
+    "correctExplanation": "'Vous êtes' means 'you are' in French. 'Êtes' is the correct conjugation of 'être' for 'vous' (you, formal/plural), and it carries the correct circumflex accent on the 'ê.'",
+    "explanationOne": "'Etes' is missing the circumflex accent on the 'e.' The correct spelling is 'êtes' with the accent, which is required in standard French orthography.",
+    "explanationTwo": "'¿tez' contains a Spanish inverted question mark and is clearly a typographical error. It has no meaning in French.",
+    "explanationThree": "'Été' is the past participle of 'être,' meaning 'been.' It is used in compound tenses (e.g., 'j'ai été'), not as the present tense conjugation for 'vous.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Oui, … sommes des étudiants à KNUST.",
+    "options": [
+      "vous",
+      "tu",
+      "ils",
+      "nous"
+    ],
+    "correctAnswer": "nous",
+    "correctExplanation": "'Nous sommes' means 'we are' in French. The verb 'sommes' is the conjugation of 'être' for 'nous' (we). The sentence means 'Yes, we are students at KNUST,' which requires the first person plural pronoun.",
+    "explanationOne": "'Vous' means 'you' (formal/plural). 'Vous sommes' is grammatically incorrect — 'vous' pairs with 'êtes,' not 'sommes.'",
+    "explanationTwo": "'Tu' means 'you' (informal singular). 'Tu sommes' is grammatically incorrect — 'tu' pairs with 'es,' not 'sommes.'",
+    "explanationThree": "'Ils' means 'they' (masculine). 'Ils sommes' is grammatically incorrect — 'ils' pairs with 'sont,' not 'sommes.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Et vos amis, ils … ici aussi ?",
+    "options": [
+      "suis",
+      "sont",
+      "sommes",
+      "ont"
+    ],
+    "correctAnswer": "sont",
+    "correctExplanation": "'Ils sont' means 'they are' in French. 'Sont' is the correct conjugation of 'être' for 'ils' (they, masculine plural). The sentence asks 'And your friends, are they here too?'",
+    "explanationOne": "'Suis' is the conjugation of 'être' for 'je' (I). 'Ils suis' is grammatically incorrect — 'suis' only pairs with 'je.'",
+    "explanationTwo": "This option is correct — 'sont' is the correct 'ils/elles' conjugation of 'être,' meaning 'they are.'",
+    "explanationThree": "'Sommes' is the conjugation of 'être' for 'nous' (we). 'Ils sommes' is grammatically incorrect.",
+    "explanationFour": "'Ont' is the conjugation of 'avoir' (to have) for 'ils.' While 'ils ont' is grammatically possible, the sentence requires 'être' (to be) in this context, not 'avoir.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Oui, … sommes tous en deuxième année.",
+    "options": [
+      "vous",
+      "ils",
+      "elle",
+      "nous"
+    ],
+    "correctAnswer": "nous",
+    "correctExplanation": "'Nous sommes' is the correct first person plural form of 'être' meaning 'we are.' The sentence means 'Yes, we are all in second year,' which requires 'nous' paired with 'sommes.'",
+    "explanationOne": "'Vous' (you, formal/plural) pairs with 'êtes,' not 'sommes.' 'Vous sommes' is grammatically incorrect in French.",
+    "explanationTwo": "'Ils' (they, masculine) pairs with 'sont,' not 'sommes.' 'Ils sommes' is grammatically incorrect in French.",
+    "explanationThree": "'Elle' (she) pairs with 'est,' not 'sommes.' 'Elle sommes' is grammatically incorrect and does not make sense in context."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Oh là là. Comment … votre professeur ?",
+    "options": [
+      "m'appelle",
+      "t'appelle",
+      "s'appelles",
+      "s'appelle"
+    ],
+    "correctAnswer": "s'appelle",
+    "correctExplanation": "The question asks 'What is your professor called/named?' using 'il/elle' (he/she) implicitly. The correct reflexive conjugation of 'appeler' for the third person singular is 's'appelle' — with a double 'l' and no final 's.'",
+    "explanationOne": "'M'appelle' is the first person singular form ('je m'appelle' = my name is). It cannot be used when asking about someone else's name.",
+    "explanationTwo": "'T'appelle' is the second person singular informal form ('tu t'appelles' = your name is). It is used when speaking directly to someone, not when asking about a third party like a professor.",
+    "explanationThree": "'S'appelles' adds an incorrect final 's.' The third person singular conjugation is 's'appelle' without a final 's' — the 's' only appears in 'tu t'appelles.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "… s'appelle Monsieur Bovary.",
+    "options": [
+      "Il",
+      "Je",
+      "Nous",
+      "Ils"
+    ],
+    "correctAnswer": "Il",
+    "correctExplanation": "'Monsieur Bovary' is a male person (Monsieur = Mr.), so the masculine singular pronoun 'Il' (he) is required. 'Il s'appelle' means 'His name is' or 'He is called.'",
+    "explanationOne": "This option is correct — 'Il' is the masculine singular pronoun, appropriate for referring to 'Monsieur Bovary,' a male individual.",
+    "explanationTwo": "'Je' means 'I' — it would be used to introduce oneself, not to refer to someone else like Monsieur Bovary.",
+    "explanationThree": "'Nous' means 'we' — it refers to a group and cannot be used to refer to a single individual like Monsieur Bovary.",
+    "explanationFour": "'Ils' means 'they' (plural). Monsieur Bovary is a single person, so the singular pronoun 'il' is required, not the plural 'ils.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Oui, mes amis et moi … toujours en classe.",
+    "options": [
+      "sont",
+      "sommes",
+      "est",
+      "es"
+    ],
+    "correctAnswer": "sommes",
+    "correctExplanation": "'Mes amis et moi' (my friends and I) is equivalent to 'nous' (we) in French. Therefore, the correct verb form is 'sommes,' the 'nous' conjugation of 'être,' meaning 'we are always in class.'",
+    "explanationOne": "'Sont' is the 'ils/elles' conjugation of 'être' (they are). 'Mes amis et moi' functions as 'nous,' not 'ils,' so 'sont' is incorrect.",
+    "explanationTwo": "This option is correct — 'sommes' is the 'nous' conjugation of 'être,' correctly matching the subject 'mes amis et moi.'",
+    "explanationThree": "'Est' is the 'il/elle' conjugation of 'être' (he/she is). It is third person singular and does not agree with the plural subject 'mes amis et moi.'",
+    "explanationFour": "'Es' is the 'tu' conjugation of 'être' (you are, informal). It cannot be used with 'mes amis et moi,' which requires the 'nous' form."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je … à Paris.",
+    "options": [
+      "vas",
+      "aller",
+      "prends",
+      "vais"
+    ],
+    "correctAnswer": "vais",
+    "correctExplanation": "'Je vais' means 'I am going' in French. 'Vais' is the correct conjugation of 'aller' (to go) for the first person singular 'je.' The sentence means 'I am going to Paris.'",
+    "explanationOne": "'Vas' is the conjugation of 'aller' for 'tu' (you, informal). 'Tu vas' means 'you are going' — it cannot be used with 'je.'",
+    "explanationTwo": "'Aller' is the infinitive form of the verb meaning 'to go.' The infinitive cannot directly follow a subject pronoun without conjugation in this sentence structure.",
+    "explanationThree": "'Prends' is the 'je/tu' conjugation of 'prendre' (to take). While you can 'take' a train to Paris, the sentence structure here requires the verb 'aller' (to go), not 'prendre.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Qu'est-ce que vous … ? Je suis médecin.",
+    "options": [
+      "dites",
+      "faites",
+      "prenez",
+      "croyez"
+    ],
+    "correctAnswer": "faites",
+    "correctExplanation": "'Qu'est-ce que vous faites?' means 'What do you do?' in French — specifically asking about one's profession or occupation. The response 'Je suis médecin' (I am a doctor) confirms this is a question about one's job.",
+    "explanationOne": "'Dites' comes from 'dire' (to say). 'Qu'est-ce que vous dites?' means 'What are you saying?' — not a question about someone's profession.",
+    "explanationTwo": "This option is correct — 'faites' comes from 'faire' (to do/make). 'Qu'est-ce que vous faites?' is the standard French way to ask 'What do you do (for a living)?'",
+    "explanationThree": "'Prenez' comes from 'prendre' (to take). 'Qu'est-ce que vous prenez?' means 'What are you taking/having?' — used in restaurants, not for asking about professions.",
+    "explanationFour": "'Croyez' comes from 'croire' (to believe). 'Qu'est-ce que vous croyez?' means 'What do you believe?' — not a question about occupation."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Je suis … de faire votre connaissance !",
+    "options": [
+      "étudiant",
+      "enchanté",
+      "français",
+      "grand"
+    ],
+    "correctAnswer": "enchanté",
+    "correctExplanation": "'Je suis enchanté de faire votre connaissance' is a standard French formal greeting meaning 'I am delighted to make your acquaintance' or 'Pleased to meet you.' 'Enchanté' expresses pleasure at meeting someone.",
+    "explanationOne": "'Étudiant' means student. 'Je suis étudiant de faire votre connaissance' is grammatically incorrect and meaningless in this context.",
+    "explanationTwo": "This option is correct — 'enchanté' means delighted/enchanted, and 'Je suis enchanté de faire votre connaissance' is the standard formal way to say 'Pleased to meet you' in French.",
+    "explanationThree": "'Français' means French. 'Je suis français de faire votre connaissance' is grammatically incorrect and makes no logical sense in this greeting context.",
+    "explanationFour": "'Grand' means tall or big. 'Je suis grand de faire votre connaissance' is grammatically incorrect and has no meaning as a greeting expression."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Elle est brune",
+      "Elle est brun",
+      "Il est brune",
+      "Il est bruns"
+    ],
+    "correctAnswer": "Elle est brune",
+    "correctExplanation": "In French, adjectives must agree in gender and number with the noun they describe. 'Elle' is feminine, so the adjective must be feminine: 'brune' (brown-haired/brunette). 'Elle est brune' is grammatically correct.",
+    "explanationOne": "This option is correct — 'Elle est brune' correctly uses the feminine adjective 'brune' to match the feminine pronoun 'elle.'",
+    "explanationTwo": "'Elle est brun' uses the masculine form 'brun' with the feminine pronoun 'elle.' This violates French gender agreement rules.",
+    "explanationThree": "'Il est brune' uses the feminine adjective 'brune' with the masculine pronoun 'il.' Masculine subjects require the masculine adjective 'brun.'",
+    "explanationFour": "'Il est bruns' uses both the wrong gender (feminine ending confusion) and an unnecessary plural 's.' 'Il' is singular masculine, so only 'brun' is correct."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Elle porte des lunettes",
+      "Elle portent des lunettes",
+      "Il portent les lunettes",
+      "Elle porte la lunettes"
+    ],
+    "correctAnswer": "Elle porte des lunettes",
+    "correctExplanation": "'Elle porte des lunettes' means 'She wears glasses.' 'Porte' is the correct third person singular conjugation of 'porter' for 'elle,' and 'des lunettes' is the correct plural indefinite article form for glasses.",
+    "explanationOne": "This option is correct — 'porte' agrees with 'elle' (singular), and 'des lunettes' correctly uses the plural indefinite article.",
+    "explanationTwo": "'Elle portent' is incorrect — 'portent' is the third person plural conjugation. 'Elle' is singular and requires 'porte.'",
+    "explanationThree": "'Il portent' has the same error — 'portent' is plural but 'il' is singular. The correct form would be 'il porte.'",
+    "explanationFour": "'La lunettes' is incorrect — 'lunettes' is always plural in French and requires the plural article 'les,' not the singular 'la.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Ses cheveux sont longe",
+      "Ses cheveux sont longs",
+      "Ses cheveux est longe",
+      "Ses cheveux est longs"
+    ],
+    "correctAnswer": "Ses cheveux sont longs",
+    "correctExplanation": "'Cheveux' (hair) is masculine plural in French. The correct verb is 'sont' (they are, plural), and the adjective 'longs' must take the masculine plural form. 'Ses cheveux sont longs' means 'His/Her hair is long.'",
+    "explanationOne": "'Longe' is not a standard adjective form for 'long' in this context. The masculine plural of 'long' is 'longs,' not 'longe' (which is the feminine singular in some contexts but not used for hair).",
+    "explanationTwo": "This option is correct — 'sont' agrees with the plural noun 'cheveux,' and 'longs' is the correct masculine plural adjective.",
+    "explanationThree": "'Est' is singular and cannot be used with the plural noun 'cheveux.' French grammar requires plural nouns to take plural verb forms.",
+    "explanationFour": "'Est longs' combines a singular verb with a plural adjective — both parts are inconsistent. 'Cheveux' requires the plural verb 'sont.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Elle a des grands yeux",
+      "Elle a de grand yeux",
+      "Elle a de grandes yeux",
+      "Elle a de grands yeux"
+    ],
+    "correctAnswer": "Elle a de grands yeux",
+    "correctExplanation": "In French, when a plural adjective comes before a noun, 'des' changes to 'de.' 'Yeux' (eyes) is masculine plural, so the adjective must be masculine plural 'grands.' The correct sentence is 'Elle a de grands yeux' (She has big eyes).",
+    "explanationOne": "'Des grands yeux' is incorrect — when an adjective precedes a plural noun, 'des' becomes 'de.' This is a key French grammar rule.",
+    "explanationTwo": "'De grand yeux' is incorrect — 'grand' is singular masculine but 'yeux' is plural. The adjective must be plural: 'grands.'",
+    "explanationThree": "'De grandes yeux' is incorrect — 'grandes' is feminine plural, but 'yeux' (eyes) is masculine plural. The correct form is the masculine plural 'grands.'",
+    "explanationFour": "This option is correct — 'de grands yeux' correctly applies the rule of 'de' before plural adjectives preceding nouns, with 'grands' agreeing in masculine plural with 'yeux.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Il a un barbe et un moustache",
+      "Il a une barbe et un moustache",
+      "Il a une barbe et une moustache",
+      "Il a de barbe et de moustache"
+    ],
+    "correctAnswer": "Il a une barbe et une moustache",
+    "correctExplanation": "Both 'barbe' (beard) and 'moustache' are feminine nouns in French. Therefore, both require the feminine indefinite article 'une.' The correct sentence is 'Il a une barbe et une moustache' (He has a beard and a mustache).",
+    "explanationOne": "'Un barbe et un moustache' uses the masculine article 'un' for both nouns, but both 'barbe' and 'moustache' are feminine in French, requiring 'une.'",
+    "explanationTwo": "'Une barbe et un moustache' correctly uses 'une' for 'barbe' but incorrectly uses 'un' for 'moustache,' which is also feminine.",
+    "explanationThree": "This option is correct — both 'barbe' and 'moustache' are feminine nouns, correctly preceded by the feminine article 'une.'",
+    "explanationFour": "'De barbe et de moustache' uses 'de' as a partitive article, which is used for uncountable quantities. Beard and moustache are countable items that require 'une.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Il porte une chemise blanc",
+      "Il porte un chemise blanc",
+      "Il porte une blanche chemise",
+      "Il porte une chemise blanche"
+    ],
+    "correctAnswer": "Il porte une chemise blanche",
+    "correctExplanation": "'Chemise' (shirt) is feminine in French, requiring 'une.' Color adjectives in French typically follow the noun, and 'blanche' is the feminine form of 'blanc.' The correct sentence is 'Il porte une chemise blanche' (He is wearing a white shirt).",
+    "explanationOne": "'Une chemise blanc' uses the masculine form 'blanc' instead of the feminine 'blanche.' The adjective must agree with the feminine noun 'chemise.'",
+    "explanationTwo": "'Un chemise blanc' incorrectly uses the masculine article 'un' for the feminine noun 'chemise.' Both the article and adjective are wrong.",
+    "explanationThree": "'Une blanche chemise' places the adjective before the noun, which is unusual for color adjectives in French. Color adjectives almost always follow the noun they describe.",
+    "explanationFour": "This option is correct — 'une' correctly matches the feminine noun 'chemise,' and 'blanche' is the correctly placed and correctly gendered adjective."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Ses oreilles sont bleu",
+      "Ses oreilles sont bleues",
+      "Ses oreilles sont bleus",
+      "Ses oreilles sont bleue"
+    ],
+    "correctAnswer": "Ses oreilles sont bleues",
+    "correctExplanation": "'Oreilles' (ears) is feminine plural in French. The adjective 'bleu' must agree in gender (feminine) and number (plural), giving 'bleues.' The correct sentence is 'Ses oreilles sont bleues' (His/Her ears are blue).",
+    "explanationOne": "'Bleu' is the masculine singular form. It does not agree with the feminine plural noun 'oreilles.'",
+    "explanationTwo": "This option is correct — 'bleues' is the feminine plural form of 'bleu,' correctly agreeing with 'oreilles' (feminine plural).",
+    "explanationThree": "'Bleus' is the masculine plural form. 'Oreilles' is feminine, so the feminine plural 'bleues' is required.",
+    "explanationFour": "'Bleue' is the feminine singular form. 'Oreilles' is plural, so the plural form 'bleues' is needed."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Elle est agee",
+      "Elles est agée",
+      "Elle est agée",
+      "Elle est agé"
+    ],
+    "correctAnswer": "Elle est agée",
+    "correctExplanation": "'Elle' is feminine singular. The adjective 'agé' (elderly/aged) must take its feminine form 'agée' (with double 'e' and the accent on the first 'e'). The correct sentence is 'Elle est agée' (She is elderly).",
+    "explanationOne": "'Agee' is missing the required accent mark. The correct feminine form is 'agée' with an accent on the first 'é.'",
+    "explanationTwo": "'Elles est agée' uses the plural pronoun 'elles' (they, feminine) with the singular verb 'est.' This is a subject-verb agreement error.",
+    "explanationThree": "This option is correct — 'Elle est agée' correctly pairs the feminine singular pronoun with the feminine adjective 'agée.'",
+    "explanationFour": "'Agé' is the masculine singular form. Since 'elle' is feminine, the feminine form 'agée' is required."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Elle porte une jupe noirs",
+      "Elles portent une jupe noirs",
+      "Elle porte une jupe noire",
+      "Elle portent une jupe noire"
+    ],
+    "correctAnswer": "Elle porte une jupe noire",
+    "correctExplanation": "'Jupe' (skirt) is feminine singular in French. The adjective 'noir' must agree in gender, becoming 'noire' (feminine singular). 'Porte' is the correct singular conjugation for 'elle.' The sentence means 'She is wearing a black skirt.'",
+    "explanationOne": "'Une jupe noirs' uses the masculine plural form 'noirs' for the feminine singular noun 'jupe.' Both gender and number are wrong.",
+    "explanationTwo": "'Elles portent une jupe noirs' uses plural 'elles' and plural verb 'portent' for a singular subject, and 'noirs' also has incorrect gender agreement.",
+    "explanationThree": "This option is correct — 'une jupe noire' correctly uses the feminine singular article and adjective, and 'porte' correctly agrees with the singular 'elle.'",
+    "explanationFour": "'Elle portent' is incorrect — 'portent' is the third person plural conjugation. 'Elle' is singular and requires 'porte.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Correct sentence:",
+    "options": [
+      "Une fille souriant",
+      "Une fille souriante",
+      "Une souriante fille",
+      "Une souriant fille"
+    ],
+    "correctAnswer": "Une fille souriante",
+    "correctExplanation": "'Fille' (girl) is feminine. The present participle used as an adjective 'souriant' must take the feminine form 'souriante.' Descriptive adjectives in French typically follow the noun, so 'une fille souriante' (a smiling girl) is correct.",
+    "explanationOne": "'Une fille souriant' uses the masculine form 'souriant.' Since 'fille' is feminine, the feminine form 'souriante' is required.",
+    "explanationTwo": "This option is correct — 'souriante' is the correct feminine form of 'souriant,' placed after the noun as is standard for this type of adjective.",
+    "explanationThree": "'Une souriante fille' places the adjective before the noun, which is unusual for participial adjectives in French. The standard word order is noun + adjective.",
+    "explanationFour": "'Une souriant fille' both places the adjective incorrectly before the noun and uses the masculine form. Both word order and gender agreement are wrong."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: Comment allez-vous?",
+    "options": [
+      "Do you speak French?",
+      "How are you?",
+      "I don't know",
+      "Leave me alone"
+    ],
+    "correctAnswer": "How are you?",
+    "correctExplanation": "'Comment allez-vous?' is the formal French greeting meaning 'How are you?' It uses the 'vous' form (formal/plural you) and is the standard polite way to inquire about someone's well-being in French.",
+    "explanationOne": "'Do you speak French?' in French is 'Parlez-vous français?' — a completely different question. 'Comment' means 'how,' not 'do you speak.'",
+    "explanationTwo": "This option is correct — 'Comment allez-vous?' literally translates as 'How do you go?' but idiomatically means 'How are you?' in French.",
+    "explanationThree": "'I don't know' in French is 'Je ne sais pas.' 'Comment allez-vous?' is a greeting question, not an expression of uncertainty.",
+    "explanationFour": "'Leave me alone' is 'Laissez-moi tranquille' in French. It has absolutely nothing to do with the polite greeting 'Comment allez-vous?'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: Très bien, merci.",
+    "options": [
+      "Excuse me",
+      "How are you?",
+      "Leave me alone",
+      "Very well, thanks"
+    ],
+    "correctAnswer": "Very well, thanks",
+    "correctExplanation": "'Très bien, merci' is a standard French response meaning 'Very well, thank you.' 'Très' means very, 'bien' means good/well, and 'merci' means thank you. It is typically said in response to 'Comment allez-vous?'",
+    "explanationOne": "'Excuse me' in French is 'Excusez-moi' or 'Pardon.' 'Très bien, merci' expresses well-being and gratitude, not an apology or request for attention.",
+    "explanationTwo": "'How are you?' is 'Comment allez-vous?' or 'Comment vas-tu?' — a question. 'Très bien, merci' is an answer, not a question.",
+    "explanationThree": "'Leave me alone' is 'Laissez-moi tranquille.' 'Très bien, merci' is a polite, positive expression with no connection to this meaning.",
+    "explanationFour": "This option is correct — 'très bien' means 'very well' and 'merci' means 'thank you,' giving the translation 'Very well, thanks.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: Nous aimons les jeux vidéos.",
+    "options": [
+      "You like video games",
+      "They love video games",
+      "We like video games",
+      "You like videos"
+    ],
+    "correctAnswer": "We like video games",
+    "correctExplanation": "'Nous aimons' means 'We like/love' (first person plural of 'aimer'). 'Les jeux vidéos' means 'video games.' So the full translation is 'We like video games.'",
+    "explanationOne": "'You like video games' would be 'Vous aimez les jeux vidéos' or 'Tu aimes les jeux vidéos.' 'Nous' means 'we,' not 'you.'",
+    "explanationTwo": "'They love video games' would be 'Ils aiment les jeux vidéos.' 'Nous' means 'we,' not 'they.'",
+    "explanationThree": "This option is correct — 'Nous aimons' = we like, 'les jeux vidéos' = video games, giving 'We like video games.'",
+    "explanationFour": "'You like videos' is both wrong in subject ('vous' vs 'nous') and in object ('les jeux vidéos' specifically means video games, not just videos)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: Les enfants écoutent de la musique deux fois par jour.",
+    "options": [
+      "The children count music two folds a day",
+      "The children have two music lessons a day",
+      "The children listen to music twice a day",
+      "The children love two kinds of music"
+    ],
+    "correctAnswer": "The children listen to music twice a day",
+    "correctExplanation": "'Les enfants' = the children; 'écoutent' = listen to (from 'écouter'); 'de la musique' = music; 'deux fois par jour' = twice a day. The complete translation is 'The children listen to music twice a day.'",
+    "explanationOne": "'Count music' is a mistranslation — 'écoutent' means 'listen to,' not 'count.' 'Two folds' is also not the correct translation of 'deux fois' (= twice/two times).",
+    "explanationTwo": "'Have two music lessons' does not correspond to the French. 'Écoutent de la musique' means 'listen to music,' not 'have music lessons.'",
+    "explanationThree": "This option is correct — 'écoutent' = listen to, 'de la musique' = music, 'deux fois par jour' = twice a day.",
+    "explanationFour": "'Love two kinds of music' misreads 'écoutent' (listen) as love, and 'deux fois' (twice) as 'two kinds.' Neither translation is accurate."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: Moi, je déteste la natation.",
+    "options": [
+      "Me, I detest the nation",
+      "As for me, I dislike the natation",
+      "For me, I don't like swimming",
+      "As for me, like swimming"
+    ],
+    "correctAnswer": "For me, I don't like swimming",
+    "correctExplanation": "'Moi, je déteste la natation' translates as 'As for me / For me, I hate swimming.' 'Moi' is an emphatic pronoun, 'déteste' means hate/strongly dislike, and 'la natation' means swimming.",
+    "explanationOne": "'The nation' is a false cognate translation of 'la natation.' 'Natation' means swimming in French, while 'nation' is a completely different word with a different meaning.",
+    "explanationTwo": "'The natation' keeps the French word untranslated. 'La natation' must be translated as 'swimming,' not left in French.",
+    "explanationThree": "This option is correct — 'moi, je' = for me/I, 'déteste' = don't like/hate, 'la natation' = swimming. The translation captures the meaning accurately.",
+    "explanationFour": "'As for me, like swimming' is the opposite meaning — 'déteste' means hate/dislike, not like. This translation reverses the sentiment entirely."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Missing letter: Pr … senter",
+    "options": [
+      "c",
+      "a",
+      "i",
+      "é"
+    ],
+    "correctAnswer": "é",
+    "correctExplanation": "The complete French word is 'Présenter' (to present/to introduce). The missing letter is 'é' with an acute accent, giving 'Pré-senter.' Without the accent, the word would be misspelled.",
+    "explanationOne": "'Prc-senter' does not form any French word. 'c' is not the missing letter here.",
+    "explanationTwo": "'Pra-senter' does not form any correct French word. 'a' is not the missing letter in 'Présenter.'",
+    "explanationThree": "'Pri-senter' does not form any correct French word. The vowel needed is 'é,' not 'i.'",
+    "explanationFour": "This option is correct — the full word is 'Présenter,' where the missing letter is 'é' with an acute accent."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Missing letter: … tre",
+    "options": [
+      "é",
+      "č",
+      "e",
+      "c"
+    ],
+    "correctAnswer": "é",
+    "correctExplanation": "The complete word is 'être' (to be), one of the most important verbs in French. The missing letter is 'ê' — a letter with a circumflex accent. Among the options, 'é' with an acute accent is the closest correct answer, forming 'être' when combined.",
+    "explanationOne": "This option is correct — the word is 'être,' formed with the accented 'ê.' Among the available options, 'é' represents the accented vowel needed.",
+    "explanationTwo": "'č' is a letter used in Czech and other Slavic languages, not in French. It has no role in French orthography.",
+    "explanationThree": "A plain 'e' without an accent would give 'etre,' which is not a correctly spelled French word. The circumflex accent on 'ê' is essential.",
+    "explanationFour": "'c' + 'tre' = 'ctre,' which is not a French word. 'c' is not the missing letter."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Missing letter: Fran … ais",
+    "options": [
+      "c",
+      "l",
+      "g",
+      "none of the above"
+    ],
+    "correctAnswer": "none of the above",
+    "correctExplanation": "The complete word is 'Français' (French). The missing element is 'ç' — a 'c' with a cedilla (cédille), which is a special French character. Since none of the options provide 'ç,' the correct answer is 'none of the above.'",
+    "explanationOne": "A plain 'c' without the cedilla would give 'Francais,' which is technically incorrect spelling. The correct character is 'ç' (c-cedilla), which produces the soft 's' sound.",
+    "explanationTwo": "'l' would give 'Fran-l-ais,' which is not a French word. 'l' has no role in the spelling of 'Français.'",
+    "explanationThree": "'g' would give 'Frangais,' which is not a French word. The correct missing character is 'ç.'",
+    "explanationFour": "This option is correct — the missing letter is 'ç' (c with cedilla), which is not listed among options A, B, or C. 'None of the above' is therefore the right answer."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Missing letter: T … to",
+    "options": [
+      "ô",
+      "è",
+      "e",
+      "e"
+    ],
+    "correctAnswer": "ô",
+    "correctExplanation": "The complete word is 'Tôto' or more likely 'Tôt' — but in the context of French vocabulary exercises, the word being formed is 'Tôto,' a name or 'tôt' (early). The circumflex 'ô' is the correct missing letter to form a proper French word.",
+    "explanationOne": "This option is correct — 'ô' with a circumflex accent forms the correctly accented French word. The circumflex often indicates a historical letter that was dropped from the word.",
+    "explanationTwo": "'è' is an accent grave vowel used in words like 'très' or 'père.' It does not fit in 'T…to' to form a recognized French word.",
+    "explanationThree": "A plain 'e' without any accent would give 'Teto,' which is not a standard French word.",
+    "explanationFour": "This is the same as option C — a plain 'e' — which is incorrect for the same reason."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Missing letter: Co … sin",
+    "options": [
+      "i",
+      "u",
+      "r",
+      "n"
+    ],
+    "correctAnswer": "u",
+    "correctExplanation": "The complete word is 'Cousin' (cousin, masculine). The missing letter is 'u,' giving 'Co-u-sin.' 'Cousin' is a common French family vocabulary word referring to a male cousin.",
+    "explanationOne": "'i' would give 'Coisin,' which is not a French word. The correct vowel in the middle of 'cousin' is 'u.'",
+    "explanationTwo": "This option is correct — inserting 'u' gives 'Cousin,' the French word for male cousin.",
+    "explanationThree": "'r' would give 'Corsin,' which is not a French word. 'r' does not belong in the spelling of 'cousin.'",
+    "explanationFour": "'n' would give 'Consin,' which is not a French word. The missing letter is the vowel 'u,' not a consonant."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Missing letter: Secr … taire",
+    "options": [
+      "é",
+      "è",
+      "e",
+      "e"
+    ],
+    "correctAnswer": "é",
+    "correctExplanation": "The complete word is 'Secrétaire' (secretary). The missing letter is 'é' with an acute accent, giving 'Secré-taire.' The acute accent on the 'e' is essential to the correct spelling of this French word.",
+    "explanationOne": "This option is correct — the full word is 'Secrétaire,' and the missing letter is 'é' with an acute accent.",
+    "explanationTwo": "'è' with a grave accent would give 'Secrètaire,' which is incorrectly spelled. The acute accent 'é' is required, not the grave 'è.'",
+    "explanationThree": "A plain 'e' without any accent would give 'Secretaire,' which lacks the necessary acute accent and is considered incorrectly spelled in French.",
+    "explanationFour": "This is the same as option C — a plain 'e' — which is incorrect for the same reason."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Quelle est la forme correcte ? Je … fatigué aujourd'hui.",
+    "options": [
+      "es",
+      "suis",
+      "sommes",
+      "sont"
+    ],
+    "correctAnswer": "suis",
+    "correctExplanation": "'Je suis' means 'I am' in French. 'Suis' is the correct first person singular conjugation of 'être' (to be). The sentence means 'I am tired today.'",
+    "explanationOne": "'Es' is the second person singular form ('tu es' = you are). It cannot be used with 'je.'",
+    "explanationTwo": "This option is correct — 'suis' is the only correct conjugation of 'être' for the first person singular 'je.'",
+    "explanationThree": "'Sommes' is the first person plural form ('nous sommes' = we are). It cannot be used with singular 'je.'",
+    "explanationFour": "'Sont' is the third person plural form ('ils sont' = they are). It cannot be used with 'je.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Choose the correct translation for 'Good morning':",
+    "options": [
+      "Bonsoir",
+      "Bonjour",
+      "Bonne nuit",
+      "Au revoir"
+    ],
+    "correctAnswer": "Bonjour",
+    "correctExplanation": "'Bonjour' is the standard French greeting meaning 'Good morning' or 'Good day.' It is used as a general daytime greeting in French-speaking countries.",
+    "explanationOne": "'Bonsoir' means 'Good evening' — it is used in the afternoon and evening, not in the morning.",
+    "explanationTwo": "This option is correct — 'Bonjour' literally means 'Good day' and is the standard morning greeting in French.",
+    "explanationThree": "'Bonne nuit' means 'Good night' — it is used when going to bed or parting in the late evening.",
+    "explanationFour": "'Au revoir' means 'Goodbye' — it is a farewell expression, not a morning greeting."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which article is correct? … livre est intéressant.",
+    "options": [
+      "La",
+      "Le",
+      "Les",
+      "Une"
+    ],
+    "correctAnswer": "Le",
+    "correctExplanation": "'Livre' (book) is a masculine noun in French. The correct definite article for a masculine singular noun is 'le.' The sentence means 'The book is interesting.'",
+    "explanationOne": "'La' is the feminine definite article. Since 'livre' is masculine, 'la' is incorrect — it would be used before feminine nouns like 'la table.'",
+    "explanationTwo": "This option is correct — 'le' is the masculine singular definite article, correctly paired with the masculine noun 'livre.'",
+    "explanationThree": "'Les' is the plural definite article (for both genders). Since 'livre' is singular here, 'les' is incorrect.",
+    "explanationFour": "'Une' is the feminine indefinite article. It is wrong in gender (masculine noun) and in type (definite vs. indefinite)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: 'S'il vous plaît'",
+    "options": [
+      "Thank you",
+      "Please",
+      "Excuse me",
+      "You're welcome"
+    ],
+    "correctAnswer": "Please",
+    "correctExplanation": "'S'il vous plaît' is the formal French expression for 'please.' It literally means 'if it pleases you' and is used when making polite requests. The informal version is 's'il te plaît.'",
+    "explanationOne": "'Thank you' in French is 'Merci.' 'S'il vous plaît' is a request expression, not an expression of gratitude.",
+    "explanationTwo": "This option is correct — 'S'il vous plaît' is the standard formal French expression for 'please.'",
+    "explanationThree": "'Excuse me' in French is 'Excusez-moi' or 'Pardon.' 'S'il vous plaît' is used when asking for something politely, not when apologizing.",
+    "explanationFour": "'You're welcome' in French is 'De rien' or 'Je vous en prie.' 'S'il vous plaît' means please, not you're welcome."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Quel est le féminin de 'acteur' ?",
+    "options": [
+      "acteure",
+      "acteuse",
+      "actrice",
+      "acteurette"
+    ],
+    "correctAnswer": "actrice",
+    "correctExplanation": "The feminine form of 'acteur' (actor) in French is 'actrice' (actress). This is an irregular feminine form — unlike most words that simply add '-e,' 'acteur' changes to 'actrice.'",
+    "explanationOne": "'Acteure' is not a French word. Simply adding 'e' to 'acteur' does not produce the correct feminine form.",
+    "explanationTwo": "'Acteuse' is not a French word. The '-euse' suffix works for some words (like 'chanteur' → 'chanteuse') but not for 'acteur.'",
+    "explanationThree": "This option is correct — 'actrice' is the standard feminine form of 'acteur' in French, similar to the English 'actress.'",
+    "explanationFour": "'Acteurette' is not a French word. It does not follow any standard French feminine formation rule."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Choose the correct form: Il … vingt ans.",
+    "options": [
+      "est",
+      "a",
+      "fait",
+      "va"
+    ],
+    "correctAnswer": "a",
+    "correctExplanation": "In French, age is expressed using the verb 'avoir' (to have), not 'être' (to be). 'Il a vingt ans' means 'He is twenty years old' (literally 'He has twenty years'). 'A' is the third person singular conjugation of 'avoir.'",
+    "explanationOne": "'Est' is the third person singular of 'être' (to be). In French, you do NOT say 'il est vingt ans' — age requires 'avoir,' not 'être.'",
+    "explanationTwo": "This option is correct — 'a' is the 'il/elle' conjugation of 'avoir.' 'Il a vingt ans' is the correct French way to express age.",
+    "explanationThree": "'Fait' is the conjugation of 'faire' (to do/make). 'Il fait vingt ans' is not a correct expression for age in French.",
+    "explanationFour": "'Va' is the conjugation of 'aller' (to go). 'Il va vingt ans' is not a correct expression for age in French."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'Quelle heure est-il?' mean?",
+    "options": [
+      "What is your name?",
+      "Where are you from?",
+      "What time is it?",
+      "How old are you?"
+    ],
+    "correctAnswer": "What time is it?",
+    "correctExplanation": "'Quelle heure est-il?' is the standard French question meaning 'What time is it?' 'Quelle' means which/what, 'heure' means hour/time, and 'est-il' is the inverted form of 'il est' (it is).",
+    "explanationOne": "'What is your name?' in French is 'Comment vous appelez-vous?' or 'Comment t'appelles-tu?' — a completely different question involving 'appeler.'",
+    "explanationTwo": "'Where are you from?' in French is 'D'où venez-vous?' or 'Tu viens d'où?' — involving the verb 'venir' (to come).",
+    "explanationThree": "This option is correct — 'Quelle heure est-il?' directly asks about the current time, equivalent to 'What time is it?'",
+    "explanationFour": "'How old are you?' in French is 'Quel âge avez-vous?' or 'Tu as quel âge?' — using the verb 'avoir' (to have) and 'âge' (age)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which is the correct indefinite article for 'femme' (woman)?",
+    "options": [
+      "un",
+      "le",
+      "une",
+      "des"
+    ],
+    "correctAnswer": "une",
+    "correctExplanation": "'Femme' is a feminine noun in French. The indefinite article for a singular feminine noun is 'une' (a/an). 'Une femme' means 'a woman.'",
+    "explanationOne": "'Un' is the masculine indefinite article (a/an for masculine nouns). Since 'femme' is feminine, 'un' is grammatically incorrect.",
+    "explanationTwo": "'Le' is the masculine definite article (the). It is wrong in both gender (should be 'la' for feminine) and type (definite vs. indefinite).",
+    "explanationThree": "This option is correct — 'une' is the correct feminine indefinite article for 'femme,' a feminine noun.",
+    "explanationFour": "'Des' is the plural indefinite article (some). Since 'femme' is singular here, the singular form 'une' is required."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: 'Je n'ai pas de frères.'",
+    "options": [
+      "I have brothers",
+      "I don't have brothers",
+      "I have many brothers",
+      "I have no sisters"
+    ],
+    "correctAnswer": "I don't have brothers",
+    "correctExplanation": "'Je n'ai pas de frères' is a negation sentence meaning 'I don't have brothers.' 'N'ai pas' is the negation of 'avoir' (to have), and 'de' replaces 'des' in negative sentences. 'Frères' means brothers.",
+    "explanationOne": "'I have brothers' would be 'J'ai des frères' — without the negation 'ne...pas.' The negation 'n'ai pas' completely reverses the meaning.",
+    "explanationTwo": "This option is correct — 'Je n'ai pas de frères' uses 'ne...pas' negation to mean 'I don't have brothers.'",
+    "explanationThree": "'I have many brothers' would use 'beaucoup de' — like 'J'ai beaucoup de frères.' There is no such intensifier in the original sentence.",
+    "explanationFour": "'Frères' means brothers, not sisters. Sisters in French is 'sœurs.' The sentence specifically refers to 'frères.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which option correctly completes the sentence? Elle … belle.",
+    "options": [
+      "es",
+      "sont",
+      "est",
+      "suis"
+    ],
+    "correctAnswer": "est",
+    "correctExplanation": "'Elle est belle' means 'She is beautiful.' 'Est' is the third person singular conjugation of 'être' (to be), which matches the singular feminine subject 'elle.'",
+    "explanationOne": "'Es' is the second person singular form ('tu es'). It cannot be paired with 'elle' (third person singular).",
+    "explanationTwo": "'Sont' is the third person plural form ('ils/elles sont'). 'Elle' is singular, requiring the singular verb 'est.'",
+    "explanationThree": "This option is correct — 'est' is the correct third person singular conjugation of 'être,' agreeing with 'elle.'",
+    "explanationFour": "'Suis' is the first person singular form ('je suis'). It cannot be used with 'elle' (third person)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'Merci beaucoup' mean?",
+    "options": [
+      "No thank you",
+      "Thank you very much",
+      "You are welcome",
+      "Good evening"
+    ],
+    "correctAnswer": "Thank you very much",
+    "correctExplanation": "'Merci beaucoup' means 'Thank you very much' in French. 'Merci' means thank you, and 'beaucoup' means a lot/very much. It is a common way to express strong gratitude in French.",
+    "explanationOne": "'No thank you' in French is 'Non, merci.' The absence of 'non' means the expression is affirmatively thankful, not a refusal.",
+    "explanationTwo": "This option is correct — 'merci' = thank you, 'beaucoup' = very much/a lot, together meaning 'Thank you very much.'",
+    "explanationThree": "'You are welcome' in French is 'De rien' or 'Je vous en prie.' 'Merci beaucoup' expresses gratitude, not the response to gratitude.",
+    "explanationFour": "'Good evening' in French is 'Bonsoir.' 'Merci beaucoup' is an expression of thanks, not a time-based greeting."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Je suis vingt ans",
+      "J'ai vingt ans",
+      "Je fais vingt ans",
+      "Je vais vingt ans"
+    ],
+    "correctAnswer": "J'ai vingt ans",
+    "correctExplanation": "In French, age is always expressed with the verb 'avoir' (to have). 'J'ai vingt ans' means 'I am twenty years old.' This is a fundamental difference between French and English — French says 'I have twenty years.'",
+    "explanationOne": "'Je suis vingt ans' uses 'être' (to be) for age, which is incorrect in French. Unlike English, French never uses 'être' to express age.",
+    "explanationTwo": "This option is correct — 'J'ai vingt ans' correctly uses 'avoir' to express age, meaning 'I am twenty years old.'",
+    "explanationThree": "'Je fais vingt ans' uses 'faire' (to do/make), which is not the correct verb for expressing age in French.",
+    "explanationFour": "'Je vais vingt ans' uses 'aller' (to go), which is completely unrelated to expressing age in French."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which word means 'brother' in French?",
+    "options": [
+      "sœur",
+      "cousin",
+      "frère",
+      "oncle"
+    ],
+    "correctAnswer": "frère",
+    "correctExplanation": "'Frère' is the French word for brother. It is an essential family vocabulary word and appears frequently in French conversation and written texts.",
+    "explanationOne": "'Sœur' means sister in French — the female sibling, not the male. Confusing 'frère' and 'sœur' is a common vocabulary error.",
+    "explanationTwo": "'Cousin' means male cousin in French. While a cousin is a family member, he is not a brother.",
+    "explanationThree": "This option is correct — 'frère' is the direct French translation of 'brother.'",
+    "explanationFour": "'Oncle' means uncle in French — a different family relation. An uncle is a parent's brother, not one's own brother."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Complete the sentence: Nous … à l'université.",
+    "options": [
+      "vais",
+      "va",
+      "allons",
+      "allez"
+    ],
+    "correctAnswer": "allons",
+    "correctExplanation": "'Allons' is the correct first person plural (nous) conjugation of 'aller' (to go). 'Nous allons à l'université' means 'We are going to the university.'",
+    "explanationOne": "'Vais' is the first person singular conjugation of 'aller' ('je vais'). It cannot be used with the plural subject 'nous.'",
+    "explanationTwo": "'Va' is the third person singular conjugation of 'aller' ('il/elle va'). It cannot be used with 'nous.'",
+    "explanationThree": "This option is correct — 'allons' is the correct conjugation of 'aller' for 'nous,' meaning 'we go/are going.'",
+    "explanationFour": "'Allez' is the second person plural/formal conjugation ('vous allez'). It is used with 'vous,' not with 'nous.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'De rien' mean?",
+    "options": [
+      "Please",
+      "Sorry",
+      "You're welcome",
+      "Goodbye"
+    ],
+    "correctAnswer": "You're welcome",
+    "correctExplanation": "'De rien' is the common French expression for 'You're welcome.' It literally means 'of nothing' and is used in response to 'Merci' (thank you). It is the informal equivalent of 'Je vous en prie.'",
+    "explanationOne": "'Please' in French is 'S'il vous plaît' (formal) or 'S'il te plaît' (informal). 'De rien' is a response to thanks, not a polite request word.",
+    "explanationTwo": "'Sorry' in French is 'Désolé(e)' or 'Pardon.' 'De rien' expresses that no thanks are necessary, not an apology.",
+    "explanationThree": "This option is correct — 'De rien' is the standard informal French response to 'Merci,' equivalent to 'You're welcome.'",
+    "explanationFour": "'Goodbye' in French is 'Au revoir.' 'De rien' is used after someone thanks you, not when parting ways."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which number is 'quinze' in French?",
+    "options": [
+      "5",
+      "50",
+      "15",
+      "25"
+    ],
+    "correctAnswer": "15",
+    "correctExplanation": "'Quinze' is the French word for the number 15. Learning French numbers is essential for everyday communication, including telling time, giving prices, and stating ages.",
+    "explanationOne": "The number 5 in French is 'cinq,' not 'quinze.' 'Cinq' is pronounced differently and is a distinct word.",
+    "explanationTwo": "The number 50 in French is 'cinquante.' It sounds different from 'quinze' and represents a much larger value.",
+    "explanationThree": "This option is correct — 'quinze' means 15 in French. It comes after 'quatorze' (14) and before 'seize' (16).",
+    "explanationFour": "The number 25 in French is 'vingt-cinq.' This is a compound number combining 'vingt' (20) and 'cinq' (5)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What is the French word for 'school'?",
+    "options": [
+      "hôpital",
+      "mairie",
+      "école",
+      "marché"
+    ],
+    "correctAnswer": "école",
+    "correctExplanation": "'École' is the French word for school. It is a feminine noun (une école) and is one of the most fundamental vocabulary words for French learners at the beginner level.",
+    "explanationOne": "'Hôpital' means hospital in French — a medical facility, not an educational institution.",
+    "explanationTwo": "'Mairie' means town hall or city hall in French — a government building, not a school.",
+    "explanationThree": "This option is correct — 'école' is the direct French translation of 'school.'",
+    "explanationFour": "'Marché' means market in French — a place where goods are sold, not an educational institution."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Choose the correct translation: 'J'habite en France.'",
+    "options": [
+      "I am visiting France",
+      "I work in France",
+      "I live in France",
+      "I am from France"
+    ],
+    "correctAnswer": "I live in France",
+    "correctExplanation": "'J'habite' comes from the verb 'habiter' (to live/reside). 'En France' means in France. So 'J'habite en France' means 'I live in France' — describing where someone currently resides.",
+    "explanationOne": "'I am visiting France' would use 'visiter' — like 'Je visite la France.' 'Habiter' specifically means to reside or live somewhere, not to visit.",
+    "explanationTwo": "'I work in France' would use 'travailler' — like 'Je travaille en France.' 'Habiter' means to live, not to work.",
+    "explanationThree": "This option is correct — 'J'habite' = I live/I reside, 'en France' = in France, giving 'I live in France.'",
+    "explanationFour": "'I am from France' would use 'venir de' — like 'Je viens de France.' 'Habiter' indicates current residence, not origin."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which is the correct negative form of 'Je parle français'?",
+    "options": [
+      "Je ne parle pas français",
+      "Je parle ne français pas",
+      "Je pas parle français",
+      "Je ne français parle pas"
+    ],
+    "correctAnswer": "Je ne parle pas français",
+    "correctExplanation": "In French, negation is formed by placing 'ne' before the verb and 'pas' after it. 'Je ne parle pas français' means 'I don't speak French.' This is the standard ne...pas negation structure.",
+    "explanationOne": "This option is correct — 'ne' comes before the verb 'parle' and 'pas' comes directly after it, following the French negation rule perfectly.",
+    "explanationTwo": "'Je parle ne français pas' places 'ne' and 'pas' in the wrong positions. In French, 'ne' must come before the verb and 'pas' immediately after it.",
+    "explanationThree": "'Je pas parle français' places 'pas' before the verb and omits 'ne.' French negation requires both 'ne' and 'pas' in their correct positions.",
+    "explanationFour": "'Je ne français parle pas' inserts the object 'français' between 'ne' and the verb, which violates French word order rules."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'un stylo' mean?",
+    "options": [
+      "a book",
+      "a pen",
+      "a pencil",
+      "a notebook"
+    ],
+    "correctAnswer": "a pen",
+    "correctExplanation": "'Un stylo' means 'a pen' in French. It is an essential classroom vocabulary item. 'Stylo' is derived from 'stylographe' (stylograph pen) and is the most common word for pen in French.",
+    "explanationOne": "'A book' in French is 'un livre.' 'Stylo' and 'livre' are completely different classroom objects.",
+    "explanationTwo": "This option is correct — 'un stylo' means 'a pen' and is one of the most frequently used classroom vocabulary words in French.",
+    "explanationThree": "'A pencil' in French is 'un crayon,' not 'un stylo.' These are two different writing instruments.",
+    "explanationFour": "'A notebook' in French is 'un cahier.' 'Stylo' specifically refers to a pen, not a notebook."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "Tu parles bien le français",
+      "Tu parle bien le français",
+      "Tu parlent bien le français",
+      "Tu parler bien le français"
+    ],
+    "correctAnswer": "Tu parles bien le français",
+    "correctExplanation": "'Tu parles bien le français' means 'You speak French well.' 'Parles' is the correct second person singular (tu) conjugation of 'parler' (to speak), ending in '-es' for the 'tu' form.",
+    "explanationOne": "This option is correct — 'parles' correctly conjugates 'parler' for 'tu' with the '-es' ending required for second person singular.",
+    "explanationTwo": "'Tu parle' uses the infinitive stem without the required '-es' ending. 'Tu' forms of regular -er verbs always end in '-es.'",
+    "explanationThree": "'Tu parlent' uses the third person plural ending '-ent' with the second person singular subject 'tu.' This is a major conjugation error.",
+    "explanationFour": "'Tu parler' uses the infinitive form of the verb instead of a conjugated form. Infinitives cannot directly follow subject pronouns in this sentence type."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What is 'lundi' in English?",
+    "options": [
+      "Sunday",
+      "Saturday",
+      "Tuesday",
+      "Monday"
+    ],
+    "correctAnswer": "Monday",
+    "correctExplanation": "'Lundi' is the French word for Monday, the first day of the French work week. The French days of the week are: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+    "explanationOne": "'Sunday' in French is 'dimanche' — the last day of the French week. 'Lundi' and 'dimanche' are at opposite ends of the week.",
+    "explanationTwo": "'Saturday' in French is 'samedi.' It comes just before 'dimanche' in the French week.",
+    "explanationThree": "'Tuesday' in French is 'mardi.' It comes after 'lundi' in the week — 'lundi' is specifically Monday.",
+    "explanationFour": "This option is correct — 'lundi' means Monday, the day that begins the working week in France."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: 'Il fait beau aujourd'hui.'",
+    "options": [
+      "It is raining today",
+      "It is cold today",
+      "The weather is nice today",
+      "It is hot today"
+    ],
+    "correctAnswer": "The weather is nice today",
+    "correctExplanation": "'Il fait beau' is the French expression for 'The weather is nice/beautiful.' 'Faire' is used in many weather expressions in French, and 'beau' means nice/beautiful. 'Aujourd'hui' means today.",
+    "explanationOne": "'It is raining today' in French is 'Il pleut aujourd'hui.' The verb 'pleuvoir' (to rain) would be used, not 'faire beau.'",
+    "explanationTwo": "'It is cold today' in French is 'Il fait froid aujourd'hui.' 'Froid' (cold) is different from 'beau' (nice/beautiful).",
+    "explanationThree": "This option is correct — 'il fait beau' is the idiomatic expression for nice/beautiful weather in French.",
+    "explanationFour": "'It is hot today' in French is 'Il fait chaud aujourd'hui.' 'Chaud' (hot) is different from 'beau' (nice/beautiful)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which word means 'to eat' in French?",
+    "options": [
+      "boire",
+      "dormir",
+      "manger",
+      "parler"
+    ],
+    "correctAnswer": "manger",
+    "correctExplanation": "'Manger' means 'to eat' in French. It is a regular -er verb and one of the most essential verbs for everyday communication. 'Je mange' means 'I eat.'",
+    "explanationOne": "'Boire' means 'to drink' in French. While related to consumption, it specifically refers to drinking liquids, not eating food.",
+    "explanationTwo": "'Dormir' means 'to sleep' in French. It is an irregular -ir verb and has nothing to do with eating.",
+    "explanationThree": "This option is correct — 'manger' is the French infinitive meaning 'to eat.'",
+    "explanationFour": "'Parler' means 'to speak/talk' in French. It is a communication verb, completely unrelated to the act of eating."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which option is the correct plural of 'un chat' (a cat)?",
+    "options": [
+      "un chats",
+      "des chat",
+      "des chats",
+      "les chat"
+    ],
+    "correctAnswer": "des chats",
+    "correctExplanation": "To make a French noun plural, you typically add '-s' to the singular form. The plural indefinite article for all genders is 'des.' So 'un chat' (a cat) becomes 'des chats' (some cats/cats).",
+    "explanationOne": "'Un chats' incorrectly combines the singular article 'un' with the plural noun form 'chats.' You must use the plural article 'des' with plural nouns.",
+    "explanationTwo": "'Des chat' uses the correct plural article 'des' but forgets to add the '-s' to make 'chat' plural. Both the article and noun must be in their plural forms.",
+    "explanationThree": "This option is correct — 'des chats' uses the plural indefinite article 'des' with the correctly pluralized noun 'chats.'",
+    "explanationFour": "'Les chat' uses a definite article and a singular noun. The plural definite form would be 'les chats,' and 'les' is definite (the), not indefinite (some)."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What color is 'rouge' in French?",
+    "options": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Red"
+    ],
+    "correctAnswer": "Red",
+    "correctExplanation": "'Rouge' means red in French. It is one of the basic color vocabulary words every French learner must know. It is also internationally recognized from brands like the 'Moulin Rouge' (Red Mill).",
+    "explanationOne": "'Blue' in French is 'bleu' (masculine) or 'bleue' (feminine). 'Rouge' and 'bleu' are completely different colors.",
+    "explanationTwo": "'Green' in French is 'vert' (masculine) or 'verte' (feminine). 'Rouge' (red) and 'vert' (green) are in fact complementary/opposite colors.",
+    "explanationThree": "'Yellow' in French is 'jaune.' It applies to both genders without change, unlike many other French adjectives.",
+    "explanationFour": "This option is correct — 'rouge' means red in French, a fundamental color vocabulary word."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which is the correct way to say 'I am hungry' in French?",
+    "options": [
+      "Je suis faim",
+      "J'ai faim",
+      "Je mange faim",
+      "J'ai mangé"
+    ],
+    "correctAnswer": "J'ai faim",
+    "correctExplanation": "In French, hunger (like age) is expressed using the verb 'avoir' (to have). 'J'ai faim' literally means 'I have hunger' but translates as 'I am hungry.' This is a key idiomatic difference between French and English.",
+    "explanationOne": "'Je suis faim' incorrectly uses 'être' (to be) for hunger. In French, you must use 'avoir' for hunger, thirst, age, and fear — never 'être.'",
+    "explanationTwo": "This option is correct — 'J'ai faim' is the correct French expression for 'I am hungry,' using 'avoir' as required.",
+    "explanationThree": "'Je mange faim' mixes the verb 'manger' (to eat) with 'faim' (hunger) in an incorrect structure. This is not a valid French expression.",
+    "explanationFour": "'J'ai mangé' means 'I have eaten' (past tense), not 'I am hungry.' This is the passé composé of 'manger.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'Où habitez-vous?' mean?",
+    "options": [
+      "What is your job?",
+      "How old are you?",
+      "Where do you live?",
+      "What is your name?"
+    ],
+    "correctAnswer": "Where do you live?",
+    "correctExplanation": "'Où habitez-vous?' means 'Where do you live?' 'Où' means where, 'habitez' is the 'vous' form of 'habiter' (to live/reside), and '-vous' indicates formal or plural you. This is a standard introductory conversation question.",
+    "explanationOne": "'What is your job?' in French is 'Quelle est votre profession?' or 'Qu'est-ce que vous faites?' The verb 'habiter' relates to residence, not profession.",
+    "explanationTwo": "'How old are you?' in French is 'Quel âge avez-vous?' using the verb 'avoir' and the word 'âge.' 'Habiter' means to live somewhere, not to have an age.",
+    "explanationThree": "This option is correct — 'Où habitez-vous?' uses 'où' (where) and 'habiter' (to live) to ask about someone's place of residence.",
+    "explanationFour": "'What is your name?' in French is 'Comment vous appelez-vous?' using the reflexive verb 'appeler.' It has nothing to do with 'habiter.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which sentence uses the correct possessive adjective?",
+    "options": [
+      "C'est mon mère",
+      "C'est ma mère",
+      "C'est mes mère",
+      "C'est ton mère"
+    ],
+    "correctAnswer": "C'est ma mère",
+    "correctExplanation": "'Mère' (mother) is a feminine noun in French. The correct first person singular possessive adjective for a feminine noun is 'ma.' 'C'est ma mère' means 'This is my mother.'",
+    "explanationOne": "'Mon mère' uses the masculine possessive 'mon' before a feminine noun. While 'mon' is used before feminine nouns starting with a vowel (like 'mon amie'), 'mère' starts with 'm,' a consonant, so 'ma' is correct.",
+    "explanationTwo": "This option is correct — 'ma' is the correct feminine singular possessive adjective agreeing with the feminine noun 'mère.'",
+    "explanationThree": "'Mes mère' uses the plural possessive 'mes' with a singular noun. 'Mes' is used for plural nouns regardless of gender.",
+    "explanationFour": "'Ton mère' is the second person singular possessive (your), not the first person (my). Additionally, 'ton' is used before masculine or vowel-starting nouns; the correct feminine form is 'ta.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: 'Nous parlons français à la maison.'",
+    "options": [
+      "We speak French at the market",
+      "They speak French at home",
+      "We speak French at home",
+      "You speak French at home"
+    ],
+    "correctAnswer": "We speak French at home",
+    "correctExplanation": "'Nous parlons' = we speak (first person plural of 'parler'), 'français' = French, 'à la maison' = at home. The full translation is 'We speak French at home.'",
+    "explanationOne": "'At the market' would be 'au marché,' not 'à la maison.' 'La maison' specifically means the house/home.",
+    "explanationTwo": "'They speak' would be 'Ils/elles parlent.' 'Nous parlons' specifically means 'we speak,' using the first person plural.",
+    "explanationThree": "This option is correct — 'nous parlons' = we speak, 'français' = French, 'à la maison' = at home.",
+    "explanationFour": "'You speak' would be 'Vous parlez' or 'Tu parles.' 'Nous parlons' means 'we speak,' not 'you speak.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What is the French word for 'water'?",
+    "options": [
+      "lait",
+      "jus",
+      "eau",
+      "café"
+    ],
+    "correctAnswer": "eau",
+    "correctExplanation": "'Eau' is the French word for water. It is a feminine noun ('une eau' / 'de l'eau') and is one of the most essential vocabulary words for daily life and survival conversations.",
+    "explanationOne": "'Lait' means milk in French — a dairy beverage, not water.",
+    "explanationTwo": "'Jus' means juice in French — a fruit-based drink, not water.",
+    "explanationThree": "This option is correct — 'eau' is the French word for water, pronounced like the English letter 'o.'",
+    "explanationFour": "'Café' means coffee in French — a hot beverage, not water. 'Café' is also the word for the coffee shop or café."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which option correctly translates 'I am a student'?",
+    "options": [
+      "Je suis une étudiant",
+      "Je suis étudiant",
+      "Je suis étudiant(e)",
+      "J'ai étudiant"
+    ],
+    "correctAnswer": "Je suis étudiant(e)",
+    "correctExplanation": "In French, professions and roles after 'être' do not take an article. 'Je suis étudiant' (male) or 'Je suis étudiante' (female) is correct. Since the answer accounts for both genders, 'étudiant(e)' is the most complete answer.",
+    "explanationOne": "'Je suis une étudiant' incorrectly adds the indefinite article 'une.' In French, you never use an article with professions/roles after 'être' unless an adjective is added.",
+    "explanationTwo": "'Je suis étudiant' is correct for a male speaker but does not account for a female speaker. The option 'étudiant(e)' is more complete.",
+    "explanationThree": "This option is correct — 'étudiant(e)' shows both the masculine and feminine forms, and no article is used after 'être' for professions in French.",
+    "explanationFour": "'J'ai étudiant' uses the verb 'avoir' (to have) instead of 'être' (to be). You cannot say 'I have student' — the correct verb is 'être.'"
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What day comes after 'mercredi' in the French week?",
+    "options": [
+      "mardi",
+      "lundi",
+      "jeudi",
+      "vendredi"
+    ],
+    "correctAnswer": "jeudi",
+    "correctExplanation": "The French days of the week in order are: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. 'Jeudi' (Thursday) comes directly after 'mercredi' (Wednesday).",
+    "explanationOne": "'Mardi' (Tuesday) comes before 'mercredi' (Wednesday) in the French week, not after it.",
+    "explanationTwo": "'Lundi' (Monday) is the first day of the French week, two days before 'mercredi.' It does not come after Wednesday.",
+    "explanationThree": "This option is correct — 'jeudi' (Thursday) follows 'mercredi' (Wednesday) in the French week.",
+    "explanationFour": "'Vendredi' (Friday) comes after 'jeudi' (Thursday) — it is two days after 'mercredi,' not one."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which sentence is correct?",
+    "options": [
+      "J'aime le chocolat",
+      "J'aime du chocolat",
+      "J'aime de chocolat",
+      "J'aime un chocolat"
+    ],
+    "correctAnswer": "J'aime le chocolat",
+    "correctExplanation": "In French, when expressing likes and dislikes with verbs like 'aimer,' 'adorer,' or 'détester,' the definite article (le/la/les) is used before the noun. 'J'aime le chocolat' means 'I like chocolate.'",
+    "explanationOne": "This option is correct — 'j'aime le chocolat' correctly uses the definite article 'le' after the verb 'aimer' to express a general like for chocolate.",
+    "explanationTwo": "'J'aime du chocolat' uses the partitive article 'du,' which is used for quantities of uncountable things. With 'aimer' expressing a general preference, the definite article 'le' is required.",
+    "explanationThree": "'J'aime de chocolat' is grammatically incorrect. 'De' alone cannot precede a masculine noun in this context.",
+    "explanationFour": "'J'aime un chocolat' uses the indefinite article, implying 'I like one chocolate' (a specific chocolate bar), not a general preference for chocolate."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What is the meaning of 'Comment vous appelez-vous?'",
+    "options": [
+      "Where do you live?",
+      "How old are you?",
+      "What is your name?",
+      "What do you do?"
+    ],
+    "correctAnswer": "What is your name?",
+    "correctExplanation": "'Comment vous appelez-vous?' is the formal French question meaning 'What is your name?' It literally means 'How do you call yourself?' using the reflexive verb 's'appeler' (to be named/called).",
+    "explanationOne": "'Where do you live?' is 'Où habitez-vous?' in French, using the verb 'habiter' (to live). 'Appeler' means to call/name, not to live somewhere.",
+    "explanationTwo": "'How old are you?' is 'Quel âge avez-vous?' in French, using 'âge' (age) and 'avoir' (to have). It has no connection to 'appeler.'",
+    "explanationThree": "This option is correct — 'Comment vous appelez-vous?' uses the reflexive form of 'appeler' to ask someone's name in a formal context.",
+    "explanationFour": "'What do you do?' is 'Qu'est-ce que vous faites?' using the verb 'faire' (to do). 'Appeler' is about naming, not occupation."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which option correctly translates 'a black cat'?",
+    "options": [
+      "un chat noir",
+      "un noir chat",
+      "une chat noir",
+      "un chat noire"
+    ],
+    "correctAnswer": "un chat noir",
+    "correctExplanation": "'Chat' (cat) is masculine in French, requiring 'un' (masculine indefinite article). Color adjectives follow the noun in French, so 'noir' (black, masculine) comes after 'chat.' The correct phrase is 'un chat noir.'",
+    "explanationOne": "This option is correct — 'un' is the correct masculine article, 'chat' is masculine, and 'noir' (masculine form) follows the noun as required.",
+    "explanationTwo": "'Un noir chat' places the adjective before the noun. Color adjectives in French typically follow the noun they describe.",
+    "explanationThree": "'Une chat noir' uses the feminine article 'une' for the masculine noun 'chat.' 'Chat' is masculine, so 'un' is required.",
+    "explanationFour": "'Un chat noire' uses the feminine form 'noire' for the masculine noun 'chat.' The masculine adjective 'noir' (without the 'e') is correct."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Translate: 'Ils viennent d'Italie.'",
+    "options": [
+      "They go to Italy",
+      "She comes from Italy",
+      "They come from Italy",
+      "He is going to Italy"
+    ],
+    "correctAnswer": "They come from Italy",
+    "correctExplanation": "'Ils viennent' is the third person plural of 'venir' (to come), and 'd'Italie' means 'from Italy.' The complete translation is 'They come from Italy,' expressing the origin of a group.",
+    "explanationOne": "'They go to Italy' would use 'aller' — 'Ils vont en Italie.' 'Venir' (to come) and 'aller' (to go) are opposite verbs of movement.",
+    "explanationTwo": "'She comes from Italy' would be 'Elle vient d'Italie.' 'Ils' is masculine plural (they), not 'elle' (she, singular).",
+    "explanationThree": "This option is correct — 'ils viennent' = they come, 'd'Italie' = from Italy, giving 'They come from Italy.'",
+    "explanationFour": "'He is going to Italy' would be 'Il va en Italie.' This confuses masculine singular 'il' with plural 'ils,' and uses the wrong verb direction."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which option means 'the mother' in French?",
+    "options": [
+      "le père",
+      "la mère",
+      "la sœur",
+      "le frère"
+    ],
+    "correctAnswer": "la mère",
+    "correctExplanation": "'La mère' means 'the mother' in French. 'La' is the feminine definite article, and 'mère' is the French word for mother. It is a core family vocabulary term.",
+    "explanationOne": "'Le père' means 'the father' — the male parent, not the mother. 'Père' and 'mère' are the two direct parental terms in French.",
+    "explanationTwo": "This option is correct — 'la mère' means 'the mother,' combining the feminine article 'la' with the word 'mère.'",
+    "explanationThree": "'La sœur' means 'the sister' — a female sibling, not the mother. While both are feminine, they represent different family relationships.",
+    "explanationFour": "'Le frère' means 'the brother' — a male sibling. It is masculine and refers to a sibling, not a parent."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which question asks about the weather in French?",
+    "options": [
+      "Quel âge as-tu?",
+      "Quel temps fait-il?",
+      "Comment t'appelles-tu?",
+      "D'où viens-tu?"
+    ],
+    "correctAnswer": "Quel temps fait-il?",
+    "correctExplanation": "'Quel temps fait-il?' means 'What is the weather like?' in French. 'Temps' means weather (or time), and 'fait-il' is the inverted form of 'il fait' (it makes/does), used in weather expressions.",
+    "explanationOne": "'Quel âge as-tu?' means 'How old are you?' using 'âge' (age) and 'avoir' (to have). It asks about someone's age, not the weather.",
+    "explanationTwo": "This option is correct — 'Quel temps fait-il?' is the standard French question for asking about the weather.",
+    "explanationThree": "'Comment t'appelles-tu?' means 'What is your name?' using the reflexive verb 'appeler.' It is an identity question, not a weather question.",
+    "explanationFour": "'D'où viens-tu?' means 'Where are you from?' using 'venir' (to come). It asks about origin, not weather conditions."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which is the correct translation of 'every day' in French?",
+    "options": [
+      "tous les jours",
+      "tout le jour",
+      "chaque jours",
+      "les jours tous"
+    ],
+    "correctAnswer": "tous les jours",
+    "correctExplanation": "'Tous les jours' is the correct French expression for 'every day.' 'Tous' is the masculine plural of 'tout' (all/every), 'les' is the plural definite article, and 'jours' is the plural of 'jour' (day).",
+    "explanationOne": "This option is correct — 'tous les jours' is the idiomatic French phrase meaning 'every day,' literally 'all the days.'",
+    "explanationTwo": "'Tout le jour' means 'all day long' (the entire day), not 'every day.' It refers to the full duration of a single day.",
+    "explanationThree": "'Chaque jours' is grammatically incorrect — 'chaque' (each) always takes a singular noun, so it should be 'chaque jour' (each day), not 'chaque jours.'",
+    "explanationFour": "'Les jours tous' uses incorrect French word order. In French, 'tous' must come before 'les jours,' not after."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'pharmacien' mean in English?",
+    "options": [
+      "doctor",
+      "nurse",
+      "pharmacist",
+      "dentist"
+    ],
+    "correctAnswer": "pharmacist",
+    "correctExplanation": "'Pharmacien' is the French word for pharmacist — the health professional who prepares and dispenses medications in a pharmacy ('pharmacie'). The feminine form is 'pharmacienne.'",
+    "explanationOne": "'Doctor' in French is 'médecin' or 'docteur.' A pharmacist and a doctor have different roles — the pharmacist dispenses drugs while the doctor diagnoses and treats.",
+    "explanationTwo": "'Nurse' in French is 'infirmier' (masculine) or 'infirmière' (feminine). A nurse provides patient care, while a pharmacist manages medications.",
+    "explanationThree": "This option is correct — 'pharmacien' is the French word for pharmacist, who works in a 'pharmacie' (pharmacy).",
+    "explanationFour": "'Dentist' in French is 'dentiste.' A dentist specializes in teeth and oral health, while a pharmacist works with medications."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which sentence correctly uses the verb 'avoir' (to have)?",
+    "options": [
+      "Nous avons un professeur excellent",
+      "Nous avez un professeur excellent",
+      "Nous avons des professeur excellent",
+      "Nous avons un excellents professeur"
+    ],
+    "correctAnswer": "Nous avons un professeur excellent",
+    "correctExplanation": "'Nous avons' is the correct first person plural conjugation of 'avoir.' 'Un professeur excellent' uses the singular indefinite article 'un' for the masculine noun 'professeur,' with the adjective correctly placed after the noun.",
+    "explanationOne": "This option is correct — 'avons' correctly conjugates 'avoir' for 'nous,' and all article/adjective agreements are accurate.",
+    "explanationTwo": "'Nous avez' is incorrect — 'avez' is the 'vous' form of 'avoir.' The correct 'nous' form is 'avons.'",
+    "explanationThree": "'Nous avons des professeur excellent' uses the plural article 'des' with the singular noun 'professeur.' The adjective also lacks the plural '-s' and is not placed correctly.",
+    "explanationFour": "'Nous avons un excellents professeur' places 'excellents' (plural) before the singular noun and uses a plural adjective with a singular noun — both are errors."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'Excusez-moi' mean?",
+    "options": [
+      "Thank you",
+      "You're welcome",
+      "Excuse me",
+      "I'm sorry"
+    ],
+    "correctAnswer": "Excuse me",
+    "correctExplanation": "'Excusez-moi' is the formal French expression meaning 'Excuse me.' It is used to politely get someone's attention, to pass through a crowd, or before asking a question. The informal version is 'Excuse-moi.'",
+    "explanationOne": "'Thank you' in French is 'Merci.' It expresses gratitude, whereas 'Excusez-moi' is used to seek attention or apologize mildly.",
+    "explanationTwo": "'You're welcome' in French is 'De rien' or 'Je vous en prie.' 'Excusez-moi' asks for pardon, not acceptance of thanks.",
+    "explanationThree": "This option is correct — 'Excusez-moi' means 'Excuse me' and is used in formal or polite situations.",
+    "explanationFour": "'I'm sorry' (for a more serious apology) is 'Je suis désolé(e)' in French. While 'Excusez-moi' can serve as a mild apology, 'Je suis désolé' expresses deeper regret."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Choose the correct sentence about professions:",
+    "options": [
+      "Elle est une avocate",
+      "Elle est avocate",
+      "Elle a avocate",
+      "Elle fait avocate"
+    ],
+    "correctAnswer": "Elle est avocate",
+    "correctExplanation": "In French, when stating someone's profession after 'être,' no article is used. 'Elle est avocate' means 'She is a lawyer.' Adding 'une' before the profession is only correct when an adjective is added (e.g., 'C'est une bonne avocate').",
+    "explanationOne": "'Elle est une avocate' incorrectly includes the indefinite article 'une.' In French, no article is used directly after 'être' with a profession noun alone.",
+    "explanationTwo": "This option is correct — 'Elle est avocate' follows the French rule of omitting the article after 'être' when stating a profession.",
+    "explanationThree": "'Elle a avocate' uses the verb 'avoir' (to have) instead of 'être' (to be). You cannot say 'she has lawyer' in French.",
+    "explanationFour": "'Elle fait avocate' uses 'faire' (to do/make) instead of 'être.' This structure does not exist in French for describing professions."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What is the French word for 'family'?",
+    "options": [
+      "amitié",
+      "famille",
+      "maison",
+      "société"
+    ],
+    "correctAnswer": "famille",
+    "correctExplanation": "'Famille' is the French word for family. It is a feminine noun ('la famille') and is central to French social vocabulary. French has rich vocabulary for family members: père, mère, frère, sœur, etc.",
+    "explanationOne": "'Amitié' means friendship in French — the bond between friends, not the family unit.",
+    "explanationTwo": "This option is correct — 'famille' is the French word for family, a fundamental social vocabulary term.",
+    "explanationThree": "'Maison' means house or home in French — the physical dwelling where a family may live, but not the family itself.",
+    "explanationFour": "'Société' means society or company in French — a broader social organization or business entity, not the family unit."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "Which option correctly says 'I don't understand' in French?",
+    "options": [
+      "Je comprends",
+      "Je ne comprends pas",
+      "Je ne comprend pas",
+      "Je ne pas comprends"
+    ],
+    "correctAnswer": "Je ne comprends pas",
+    "correctExplanation": "'Je ne comprends pas' means 'I don't understand' in French. 'Comprends' is the correct first person singular conjugation of 'comprendre' (to understand), and 'ne...pas' forms the negation around the verb.",
+    "explanationOne": "'Je comprends' means 'I understand' (positive form). Removing the negation 'ne...pas' gives the opposite meaning.",
+    "explanationTwo": "This option is correct — 'ne' comes before the verb 'comprends' and 'pas' comes after, forming the standard French negation meaning 'I don't understand.'",
+    "explanationThree": "'Je ne comprend pas' is missing the final '-s' on 'comprend.' The first person singular (je) conjugation of 'comprendre' is 'comprends' with an 's.'",
+    "explanationFour": "'Je ne pas comprends' places 'pas' before the verb, which violates French negation rules. 'Pas' must always follow the conjugated verb."
+  },
+  {
+    "courseCode": "FC 181",
+    "courseName": "French For Communication I",
+    "question": "What does 'grand-père' mean in English?",
+    "options": [
+      "uncle",
+      "grandfather",
+      "father",
+      "great-uncle"
+    ],
+    "correctAnswer": "grandfather",
+    "correctExplanation": "'Grand-père' is the French word for grandfather. 'Grand' means big/great and 'père' means father, so 'grand-père' literally means 'great father.' The feminine equivalent for grandmother is 'grand-mère.'",
+    "explanationOne": "'Uncle' in French is 'oncle.' While an uncle is a male family member, he is not the same as a grandfather.",
+    "explanationTwo": "This option is correct — 'grand-père' literally translates as 'grand/great father' and means grandfather in French.",
+    "explanationThree": "'Father' in French is simply 'père.' 'Grand-père' adds the element of 'grand' to indicate the generational difference.",
+    "explanationFour": "'Great-uncle' in French is 'grand-oncle.' While similarly structured, 'grand-père' specifically refers to the grandfather."
+  }
+]

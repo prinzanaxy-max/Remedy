@@ -1,0 +1,1602 @@
+[
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the disciplines below may not be considered as part of Philosophy?",
+    "options": [
+      "Metaphysics",
+      "Aesthetics",
+      "Physics",
+      "Ethics"
+    ],
+    "correctAnswer": "Physics",
+    "correctExplanation": "Physics is a natural science — it studies matter and energy through experiments and observation. It has nothing to do with philosophy. Metaphysics, Aesthetics, and Ethics are all classic branches of philosophical inquiry, dealing with reality, beauty, and moral conduct respectively.",
+    "explanationOne": "Metaphysics is one of the primary branches of philosophy that explores the fundamental nature of reality and existence, unlike physics which is an empirical natural science.",
+    "explanationTwo": "Aesthetics is a standard philosophical discipline that focuses on the nature of beauty, art, and taste, making it an integral part of philosophical study rather than a physical science.",
+    "explanationThree": "Ethics is specifically defined in the sources as the branch of philosophy which deals with the morality of human actions and studies the norms of human behavior within a society."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The totality of the pattern of behaviour of a particular group of people, which includes everything that makes them distinct from any other group may be referred to as:",
+    "options": [
+      "Customs",
+      "Culture",
+      "Traditions",
+      "Religion"
+    ],
+    "correctAnswer": "Culture",
+    "correctExplanation": "Culture is the big umbrella term — it covers everything that makes a group unique: their values, customs, beliefs, social norms, and ways of life. Customs and traditions are parts of culture, not the whole picture. Religion is just one dimension of a much broader cultural identity.",
+    "explanationOne": "Customs refers to specific habits or codes of conduct, often termed 'ethos', which are individual components that exist within the much larger and more complex framework of a culture.",
+    "explanationTwo": "Traditions involve the transmission of beliefs and customs from generation to generation, acting as a vessel for culture rather than the entire totality of a group's behavioral patterns.",
+    "explanationThree": "While religion is a major source for moral codes in traditional Africa, culture is the more comprehensive term used to describe the entire distinct behavioral pattern of a particular people."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following beliefs are shared among the societies of traditional Africa regarding moral codes?",
+    "options": [
+      "Moral codes were sanctioned by the deities and ancestral spirits",
+      "Belief in moral codes were optional",
+      "Moral codes were not sanctioned by deities",
+      "Belief in moral codes were not sanctioned by ancestral spirits"
+    ],
+    "correctAnswer": "Moral codes were sanctioned by the deities and ancestral spirits",
+    "correctExplanation": "Across traditional African societies, moral codes weren't just human rules — they came with divine backing. Ilogu puts it plainly: custom is derived from the deities and sanctioned by the ancestors. That religious authority is what made obedience to moral codes non-negotiable, not optional.",
+    "explanationOne": "Moral codes were never considered optional in traditional Africa because any violation of these principles was believed to result in social disorder and consequences for the entire community.",
+    "explanationTwo": "This is incorrect because the sources explicitly state that traditional customs and moral codes are derived from the deities, giving them a sacred status that ensures community obedience.",
+    "explanationThree": "Ancestors are fundamental authorities in traditional African life who are believed to sanction moral behavior and are responsible for ensuring the community follows established ethical traditions."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional African society, human actions are judged by either:",
+    "options": [
+      "Very Good",
+      "Too Bad",
+      "Right or Wrong",
+      "Laws"
+    ],
+    "correctAnswer": "Right or Wrong",
+    "correctExplanation": "At its core, ethics in traditional Africa comes down to one question: is this right or wrong? That binary moral judgment is the foundation everything else is built on. Ethics literally means well-founded standards of right and wrong that prescribe what humans ought to do.",
+    "explanationOne": "While an action may be described as 'very good,' the formal ethical judgment in traditional society is based on the deeper distinction between what is fundamentally right or wrong.",
+    "explanationTwo": "The term 'too bad' describes a negative reaction to an event, whereas African ethics focuses on the formal differentiation of human actions as being either proper or improper.",
+    "explanationThree": "Laws exist as part of the moral code to maintain community solidarity, but the primary categories used for judging the character of an action remain the principles of right and wrong."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "What is the meaning of the Latin word moralis?",
+    "options": [
+      "Bad behaviour",
+      "Proper behaviour",
+      "Taboos and behaviour",
+      "Moral behaviour"
+    ],
+    "correctAnswer": "Proper behaviour",
+    "correctExplanation": "Morality traces back to the Latin mos (moralis), which Cicero developed to mean 'manner, character, proper behaviour.' So when we talk about morality, we're literally talking about proper behaviour — how a person ought to conduct themselves in society.",
+    "explanationOne": "The term 'moralis' does not mean bad behavior; in fact, the sources define morality as the differentiation of actions between those that are distinguished as proper and those that are improper.",
+    "explanationTwo": "While taboos are sacred religious and social injunctions that guide human behavior, the specific literal translation of the Latin root 'moralis' is character or proper conduct rather than taboos themselves.",
+    "explanationThree": "Although 'moral behaviour' is often used as a modern synonym, the historical Latin root specifically emphasizes the 'manner' and 'character' of a person, focusing on the standard of 'proper' conduct within the community."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The acquisition of culture according to studies may be realised as a result of one of the following:",
+    "options": [
+      "Socialisation process",
+      "Schooling",
+      "Apprenticeship",
+      "Cultural practices"
+    ],
+    "correctAnswer": "Socialisation process",
+    "correctExplanation": "Nobody is born with culture — you absorb it through the socialisation process as you grow up and interact with your community. Schooling and apprenticeship are specific forms of socialisation, but the overarching process through which culture is acquired is socialisation itself.",
+    "explanationOne": "Schooling is a specialized and formal method of learning that takes place in institutions, but it does not represent the full, lifelong socialization process through which an entire culture is absorbed.",
+    "explanationTwo": "Apprenticeship is a targeted form of training used to pass on specific skills or trades, whereas the acquisition of a group's total pattern of behavior requires the broader mechanism of socialization.",
+    "explanationThree": "Cultural practices are the tangible expressions and activities that make up a culture; however, the actual 'acquisition' or learning of these practices is achieved through the social interaction of the socialization process."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The harmony of African society is maintained by one of the following:",
+    "options": [
+      "Customs",
+      "People",
+      "Elders",
+      "Chiefs"
+    ],
+    "correctAnswer": "Customs",
+    "correctExplanation": "Asare Opoku makes this clear — 'the solidarity of the community is maintained by laws, customs, taboos and set forms of behaviour which constitutes the moral code.' Customs are the structural backbone of social harmony in traditional African society, not any single person or authority.",
+    "explanationOne": "While a society is made up of people, their mere presence is not enough to maintain order; it is their collective adherence to 'set forms of behaviour' and customs that prevents social disintegration and chaos.",
+    "explanationTwo": "Elders are highly respected figures who help enforce the moral code, but the objective framework for harmony is found in the 'Customs' and traditions that these elders are responsible for preserving.",
+    "explanationThree": "Chiefs serve as political and social leaders, but the sources emphasize that the smooth running of a traditional society depends most fundamentally on the strict application of moral codes and traditional customs."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Many scholars hold the view that African ethics and morality is derived from:",
+    "options": [
+      "Christianity",
+      "Traditional religion",
+      "Community",
+      "Wise men"
+    ],
+    "correctAnswer": "Traditional religion",
+    "correctExplanation": "The scholarly consensus is clear on this one — African ethics and morality flows from traditional religion. Why? Because all the moral codes were sanctioned by deities and ancestral spirits, giving them a spiritual foundation. Ilogu sums it up well: custom is religious in nature, even though it fulfils social and moral functions.",
+    "explanationOne": "While Christianity has a significant presence in modern Africa, the traditional ethical framework described in the sources is specifically rooted in indigenous deities and ancestral sanctions.",
+    "explanationTwo": "The community is the essential setting where ethics are practiced and maintained, but it serves as the context for moral life rather than the ultimate source from which the codes are derived.",
+    "explanationThree": "Wise men and elders are responsible for the transmission and interpretation of moral traditions, but they do not create the codes, which are believed to be derived from the divine."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The traditional African moral codes set up the relationship that should exist between:",
+    "options": [
+      "People",
+      "Society",
+      "Individual and God",
+      "gods"
+    ],
+    "correctAnswer": "Individual and God",
+    "correctExplanation": "Traditional moral codes operated on two levels — the vertical relationship between the individual and God (deity), and the horizontal relationship between individuals in society. The primary relationship established is the divine one: individual and God.",
+    "explanationOne": "Moral codes certainly regulate how people interact with one another, but the sources emphasize that the codes fundamentally define the sacred vertical relationship between the individual and the divine.",
+    "explanationTwo": "While society as a whole is the beneficiary of a functioning moral code, the specific ethical relationship identified in the sources focuses on the accountability of the individual to the deity.",
+    "explanationThree": "Although traditional African belief includes various spirits and divinities, the sources specifically highlight the relationship with 'God (deity)' in a singular sense as the core of the moral code."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional African society, the solidarity of a community is maintained by:",
+    "options": [
+      "Parents",
+      "Siblings",
+      "Uncles",
+      "Customs and taboos"
+    ],
+    "correctAnswer": "Customs and taboos",
+    "correctExplanation": "Asare Opoku is directly quoted on this: 'the solidarity of the community is maintained by laws, customs, taboos and set forms of behaviour.' It's not held together by family roles — it's the shared system of customs and taboos that acts as the social glue keeping communities intact.",
+    "explanationOne": "Parents are essential for the socialization process and teaching moral values, but the objective framework that maintains community solidarity is the overarching system of customs and laws.",
+    "explanationTwo": "While siblings are part of the social fabric, the sources identify customs and taboos as the specific mechanisms that prevent social disintegration and ensure the long-term stability of the community.",
+    "explanationThree": "Family authorities like uncles hold power within the domestic sphere, but the 'solidarity of the community' is a broader social concept maintained by the strict application of established traditional codes."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which one of the following gestures is considered more abusive than words in traditional Ghanaian society?",
+    "options": [
+      "Thumb standing in horizontal position",
+      "Thumb standing in vertical position",
+      "Thumb folded",
+      "Clapping with one's thumb"
+    ],
+    "correctAnswer": "Thumb standing in vertical position",
+    "correctExplanation": "Sarpong points out that in traditional Ghanaian society, certain gestures actually hit harder than spoken insults. One of those is leaving your thumb standing upright — in a vertical position. This, alongside things like pouting the mouth or clenching the fingers, falls into the category of gestures considered more abusive than words.",
+    "explanationOne": "A horizontal thumb position is not cited in the sources as a specific abusive gesture; rather, the standing vertical thumb is highlighted as a primary sign of disrespect in Ghana.",
+    "explanationTwo": "While clenching fingers is mentioned as an offensive sign, the vertical thumb is specifically identified as a gesture that carries more weight and abuse than many spoken insults.",
+    "explanationThree": "Clapping is a common physical action, but the sources focus on specific non-verbal signs like pouting or the vertical thumb that are intended to disgrace or insult another person."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Taboos are used by traditional people to ensure:",
+    "options": [
+      "The protection of human morality",
+      "The performance of duty",
+      "Sacrifices",
+      "Ethics"
+    ],
+    "correctAnswer": "The protection of human morality",
+    "correctExplanation": "Taboo is defined as a sacred word for religious and social injunctions put in place to ensure the sanctity and protection of human morality, wellbeing and the future of the community. At the heart of it, taboos exist to protect morality — everything else flows from that.",
+    "explanationOne": "While observing taboos can be seen as a duty, their primary purpose is defined as the active 'protection' and 'sanctity' of the community's moral foundations and overall wellbeing.",
+    "explanationTwo": "Sacrifices may occur as a religious response to breaking a taboo, but the taboos themselves are put in place as injunctions to prevent the erosion of morality in the first place.",
+    "explanationThree": "Ethics refers to the entire study or system of conduct, whereas taboos are specific, sacred tools used by traditional societies to practically ensure the protection of that moral system."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Moral values reflect an individual's character and:",
+    "options": [
+      "Morality",
+      "Character",
+      "Spirituality",
+      "God"
+    ],
+    "correctAnswer": "Spirituality",
+    "correctExplanation": "Moral values reflect an individual's character and spirituality. This makes a lot of sense in the African context — since ethics is character-based and rooted in religion, your moral values say something about both who you are and your spiritual standing within the community.",
+    "explanationOne": "While moral values are the building blocks of a moral system, the sources specifically define them as reflections of a person's inner character and spirituality rather than just reflecting morality itself.",
+    "explanationTwo": "Character is part of the original question's premise; the source states that moral values reflect both an individual's character and their spirituality as interconnected aspects of their personal identity.",
+    "explanationThree": "Although traditional African moral codes are sanctioned by God or deities, the specific reflection mentioned in the sources pertains to the individual's internal spirituality and character development."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "One of the following is the meaning of the Latin word dexter:",
+    "options": [
+      "Left hand",
+      "Both hands",
+      "Right hand",
+      "All of the above"
+    ],
+    "correctAnswer": "Right hand",
+    "correctExplanation": "Sarpong references the Latin words to explain hand preference: sinister means left and dexter means right — it's also where the English word dexterity comes from. The right hand is associated with skill, correctness, and respect across many cultures including Ghana.",
+    "explanationOne": "The Latin word for the left hand is actually 'sinister,' which in many traditional contexts carries connotations of being unfavorable or disrespectful compared to the right hand.",
+    "explanationTwo": "The term 'dexter' refers specifically to the right side or right hand; it does not encompass both hands, as the distinction between left and right is culturally significant in traditional practices.",
+    "explanationThree": "This option is incorrect because 'dexter' has a single, specific literal translation in the Latin language, which identifies the right hand as opposed to any other physical orientation."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "All the following lists consist of goods indicated by Kwame Gyekye except:",
+    "options": [
+      "Bullying",
+      "Kindness",
+      "Honesty",
+      "Generosity"
+    ],
+    "correctAnswer": "Bullying",
+    "correctExplanation": "Gyekye's list of goods includes kindness, generosity, honesty, compassion, and hospitality — basically everything that promotes human wellbeing and social harmony. Bullying is the clear odd one out here. It's an anti-social behaviour that contradicts everything African ethics stands for.",
+    "explanationOne": "Kindness is explicitly included in Gyekye's list of goods because it is a worthwhile behavior that contributes significantly to the well-being of others and the harmony of the community.",
+    "explanationTwo": "Honesty, often referred to as 'nokwaredi,' is a central virtue in the African moral system that Gyekye identifies as a necessary good for maintaining trust and social stability.",
+    "explanationThree": "Generosity is considered a primary social good in traditional African ethics as it fosters a sense of communal sharing and supports the welfare of all members within the society."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to Gyekye (1996), included in the list of goods are habits and:",
+    "options": [
+      "Morality",
+      "Custom",
+      "Norm",
+      "Pattern of behaviour"
+    ],
+    "correctAnswer": "Pattern of behaviour",
+    "correctExplanation": "Gyekye says the list of goods includes habits and patterns of behaviour considered worthwhile because of their consequences for human well-being. The emphasis is on patterns of behaviour — not abstract ideas like morality or norms alone, but observable, repeated actions that benefit society.",
+    "explanationOne": "While morality is the general subject of the study, Gyekye's specific technical definition of 'social goods' identifies them as being composed of habits and tangible patterns of behavior.",
+    "explanationTwo": "Customs are the broader social traditions that house these values, but when defining what constitutes a 'good' action, Gyekye focuses specifically on individual habits and behavioral patterns.",
+    "explanationThree": "Norms act as the rules that govern conduct, but the 'goods' themselves are defined as the actual habits and patterns of behavior that result in positive consequences for the community."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Moral values as a set of social rules and norms are intended to guide the conduct of:",
+    "options": [
+      "People in School",
+      "People in Church",
+      "People in Society",
+      "None of the above"
+    ],
+    "correctAnswer": "People in Society",
+    "correctExplanation": "Gyekye defines moral values as a set of social rules and norms intended to guide the conduct of people in a society. It's not limited to school or church — ethics operates at the level of society as a whole, regulating how everyone relates to everyone else.",
+    "explanationOne": "Although schools are important environments for moral education, the sources clarify that moral values are intended for the universal guidance of all individuals within the broader society.",
+    "explanationTwo": "While churches and religions provide the sanctions for many moral codes, the primary purpose of moral values is to guide the social conduct of all people within the entire community.",
+    "explanationThree": "This option is incorrect because the source material provides a very specific and clear target for moral guidance, which is identified as 'people in a society' as a collective whole."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Tradition and custom in African society defined the various aspect of:",
+    "options": [
+      "Traditional activities",
+      "Social activities",
+      "Human behaviour",
+      "Thought"
+    ],
+    "correctAnswer": "Human behaviour",
+    "correctExplanation": "Tradition and custom defined the various aspects of human behaviour — spelling out what was approved and what was prohibited. It's human behaviour that gets regulated: what you do, how you act, what you're forbidden from doing. That's the domain of tradition and custom.",
+    "explanationOne": "Traditional activities are too narrow — tradition and custom don't just govern specific activities but the entirety of how people conduct themselves in all areas of life.",
+    "explanationTwo": "Social activities are a subset of human behaviour, not the full picture. Tradition and custom regulate far more than just social events or gatherings.",
+    "explanationThree": "Thought alone is not what tradition and custom primarily define — it is the outward expression of thought through behaviour that customs and traditions regulate and judge."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional African society, violation or disregard of ethical principles may result in:",
+    "options": [
+      "Disorder",
+      "Respect",
+      "Deprivation of life",
+      "None of the above"
+    ],
+    "correctAnswer": "Disorder",
+    "correctExplanation": "Violating ethical principles leads to disorder and social dislocation. Tempels drives this home — any serious violation of the moral order affects the whole society, because every evil act is essentially an anti-social act with adverse effects on the entire community.",
+    "explanationOne": "Respect is the opposite outcome — it is what you earn by observing ethical principles, not by violating them. Violation destroys the trust and honour that respect is built on.",
+    "explanationTwo": "Deprivation of life could be a consequence in extreme cases, but it is not the primary or general result identified in the source material. Disorder is the broader and more accurate answer.",
+    "explanationThree": "'None of the above' is incorrect because the source material explicitly states that violation of ethical principles results in disorder and social dislocation — so there is indeed a consequence identified."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "African peoples have a deep sense of right and wrong ... this moral sense has produced:",
+    "options": [
+      "Customs",
+      "Traditions",
+      "Taboos",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "African peoples' deep moral sense has produced customs, rules, laws, traditions and taboos — all of them. The moral consciousness of African societies generated an entire ecosystem of social and ethical structures, not just one output.",
+    "explanationOne": "Customs alone is too limited — while customs are one product of the African moral sense, they do not capture the full range of outputs including traditions and taboos that the source material identifies.",
+    "explanationTwo": "Traditions alone is similarly incomplete. Selecting only traditions ignores the equally important role of customs and taboos as products of the African moral consciousness.",
+    "explanationThree": "Taboos alone is insufficient because the source material clearly lists multiple outputs of the African moral sense. Focusing only on taboos misses the broader picture of customs and traditions."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "How would you say that a person 'has no morals' in traditional societies of Africa?",
+    "options": [
+      "The person is not an African",
+      "The person doesn't come from the community",
+      "The person has no character",
+      "The person has no ethics"
+    ],
+    "correctAnswer": "The person has no character",
+    "correctExplanation": "In African thought, morality and character are essentially the same thing. African ethics is character-based — good character is described as the essence of the African moral system, the vital moral value. Saying someone has no morals is the same as saying they have no character.",
+    "explanationOne": "Being or not being African is irrelevant to the moral judgment being made. Traditional African ethics focuses on character and conduct, not ethnic or geographic identity.",
+    "explanationTwo": "Not coming from the community does not equate to having no morals. The judgment is about character and conduct, not community membership or origin.",
+    "explanationThree": "While ethics and morality are related, saying 'the person has no ethics' is a more philosophical or technical statement. In everyday traditional African expression, the condemnation is framed in terms of character, not ethics as a discipline."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Norwell-Smith holds that morality should be concerned with relationship between:",
+    "options": [
+      "Human beings and how they ought to behave towards one another",
+      "Human beings and Animals",
+      "Human beings and their wealth",
+      "Parents and children"
+    ],
+    "correctAnswer": "Human beings and how they ought to behave towards one another",
+    "correctExplanation": "Nowell-Smith's position is that morality is concerned with the relationship between human beings — specifically how they ought to behave towards one another. He focuses on what type of relations between people a society should adopt, making it fundamentally about interpersonal human conduct.",
+    "explanationOne": "The relationship between human beings and animals is not Nowell-Smith's concern. His framework is anthropocentric — centred on how humans should treat and relate to other humans.",
+    "explanationTwo": "Human beings and their wealth introduces an economic dimension that is absent from Nowell-Smith's moral framework, which is focused on interpersonal relations and conduct.",
+    "explanationThree": "Parents and children is far too narrow a scope. Nowell-Smith speaks of human beings broadly and how they ought to behave towards one another — not just within specific family relationships."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional Africa, ethics impose reasonable obligations for people not to engage in behaviours:",
+    "options": [
+      "That promote societal wellbeing",
+      "That bring harmony",
+      "That ensure social order",
+      "That are not worthwhile"
+    ],
+    "correctAnswer": "That are not worthwhile",
+    "correctExplanation": "Ethics imposes obligations to refrain from behaviours that are not worthwhile — things like rape, stealing, murder, assault, slander, and fraud. These are harmful and destructive behaviours that ethics prohibits people from engaging in.",
+    "explanationOne": "Behaviours that promote societal wellbeing are exactly what ethics encourages, not what it prohibits. Ethics obliges people toward these behaviours, not away from them.",
+    "explanationTwo": "Behaviours that bring harmony are desirable and promoted by traditional ethics. Ethics would never impose obligations to avoid harmony — it actively seeks it.",
+    "explanationThree": "Behaviours that ensure social order are also encouraged by traditional ethics, not prohibited. Social order is one of the core goals of the entire African moral framework."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The following lists constitute virtues in traditional ethics and morality except:",
+    "options": [
+      "Compassion",
+      "Generosity",
+      "Stealing",
+      "Hospitality"
+    ],
+    "correctAnswer": "Stealing",
+    "correctExplanation": "Compassion, generosity, and hospitality are all explicitly listed as virtues and goods in African traditional ethics. Stealing, on the other hand, is one of the behaviours that ethics specifically obliges people to refrain from — it is a vice, not a virtue.",
+    "explanationOne": "Compassion is a genuine virtue in African traditional ethics, representing care for others and sensitivity to their suffering. It is explicitly encouraged, not condemned.",
+    "explanationTwo": "Generosity is one of the most celebrated virtues in African communal life — sharing resources and showing kindness to others is central to moral good character.",
+    "explanationThree": "Hospitality is another core virtue in traditional African societies, reflecting the communal spirit and the moral obligation to welcome and care for guests and strangers."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is not a personal and social value that helps individuals to integrate in the society?",
+    "options": [
+      "Covetousness",
+      "Respect for and fear of supernatural realities",
+      "Humanity and justice",
+      "Respect for authority"
+    ],
+    "correctAnswer": "Covetousness",
+    "correctExplanation": "Covetousness — wanting what belongs to others — is a vice that breeds jealousy and conflict, not social integration. All the other options are genuine values that help people live harmoniously in their communities and relate well with others.",
+    "explanationOne": "Respect for and fear of supernatural realities is a core value in traditional African societies, as identified by van der Walt. It anchors moral behaviour and keeps individuals accountable to a higher power.",
+    "explanationTwo": "Humanity and justice are fundamental values — humanity ensures compassion and care for others, while justice ensures fairness. Both are essential for healthy social relations.",
+    "explanationThree": "Respect for authority is a foundational social value that maintains order and hierarchy in traditional African communities. It helps individuals integrate by acknowledging and deferring to legitimate community structures."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "All of the following are not encouraged in traditional African societies except:",
+    "options": [
+      "Showing respect to elderly",
+      "Greeting with left hand",
+      "Singing while bathing",
+      "Whistling in the night"
+    ],
+    "correctAnswer": "Showing respect to elderly",
+    "correctExplanation": "Showing respect to the elderly is one of the core moral values in traditional African society — it honours the living dead, the elderly, and the physical environment to enhance harmonious living. This is actively encouraged as a fundamental ethical obligation.",
+    "explanationOne": "Greeting with the left hand is specifically discouraged in Ghanaian culture because the left hand is associated with filth and impurity. Using it to greet an elder is considered deeply disrespectful.",
+    "explanationTwo": "Singing while bathing may vary by community, but it is not presented in the source material as an encouraged moral behaviour. It does not relate to the ethical framework being studied.",
+    "explanationThree": "Whistling in the night is generally considered inappropriate in many traditional African communities — associated with calling spirits or bad omens — and is therefore discouraged, not encouraged."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "When a child exchanges greetings with an elderly person from a distance, the child is considered to be:",
+    "options": [
+      "Disrespectful",
+      "Highly cultured",
+      "Respectful",
+      "Good child"
+    ],
+    "correctAnswer": "Disrespectful",
+    "correctExplanation": "In traditional Ghanaian society, proper greetings require physical proximity and full deference. Shouting a greeting from afar is seen as disrespectful because it fails to demonstrate the proper reverence owed to an elder. Respect is shown through how you greet, not just that you greet.",
+    "explanationOne": "Being highly cultured implies refined knowledge and practice of cultural norms. Greeting from a distance violates those very norms, so it reflects the opposite of cultural refinement.",
+    "explanationTwo": "Respectful is the opposite of how this behaviour is perceived. True respect in this cultural context requires physical approach, proper posture, and full engagement — not a distant acknowledgment.",
+    "explanationThree": "Calling such a child a 'good child' contradicts the cultural values being described. A good child in this tradition would know to approach the elder properly before offering a greeting."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional African society, people's beliefs about the ... were invoked to enforce morality.",
+    "options": [
+      "Supreme Being and god",
+      "Supreme Being and divinities",
+      "Supreme Being and God",
+      "Supreme Being and people"
+    ],
+    "correctAnswer": "Supreme Being and divinities",
+    "correctExplanation": "In traditional African religion, the Supreme Being works through divinities — lesser deities and spiritual forces — to enforce moral codes. Moral prohibitions were nearly all sanctioned by the deities and ancestral spirits, making the pairing of Supreme Being and divinities the accurate one.",
+    "explanationOne": "'Supreme Being and god' is redundant and imprecise — it does not reflect the specific language used in the source material, which distinguishes the Supreme Being from the lesser divinities that act as moral enforcers.",
+    "explanationTwo": "'Supreme Being and God' conflates the African Supreme Being with the Abrahamic God, which is not the framework being used in traditional African religious and ethical thought.",
+    "explanationThree": "'Supreme Being and people' misattributes moral enforcement to people alone. While the community plays a role through social sanctions, the primary supernatural enforcement comes from divinities and ancestors, not people."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "What is considered morally good in African societies is generally what promotes:",
+    "options": [
+      "Civilisation",
+      "Religion",
+      "Human Beings",
+      "Social Welfare"
+    ],
+    "correctAnswer": "Social Welfare",
+    "correctExplanation": "Gyekye is clear on this — within the Akan ethical framework, what is morally good is what promotes social welfare, solidarity, and harmony in human relationships. Moral value is measured by its consequences for mankind and society. If it benefits the community, it is good.",
+    "explanationOne": "Civilisation is too broad and externally defined a concept. Traditional African ethics is not measured by Western or colonial standards of civilisation but by whether actions benefit the community.",
+    "explanationTwo": "Religion, while deeply intertwined with African ethics, is not the measuring stick for moral goodness. It is social welfare — the actual wellbeing of people — that determines what is morally good.",
+    "explanationThree": "Promoting human beings as individuals misses the communal focus. African ethics is not individualistic — what matters is the welfare of the whole society, not just individual humans in isolation."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional Ghanaian society, the best way to greet at a public gathering is to:",
+    "options": [
+      "Begin from your friend",
+      "Begin from your parents",
+      "Begin from your left",
+      "Begin from your right"
+    ],
+    "correctAnswer": "Begin from your right",
+    "correctExplanation": "Since the left hand carries associations of filth and disrespect in Ghanaian culture, greetings naturally begin from the right. The right side is the side of propriety and respect, and starting from the right at a public gathering is the proper and culturally respectful approach.",
+    "explanationOne": "Beginning from your friend prioritises personal relationships over the cultural protocol of directional greeting etiquette. Proper greetings follow a structural rule, not personal preference.",
+    "explanationTwo": "Beginning from your parents may seem respectful but it is not the protocol described. The rule is about direction — right side first — not about who you are most closely related to.",
+    "explanationThree": "Beginning from your left is specifically discouraged because of the cultural association of the left hand and left side with impurity and disrespect. Starting from the left would be considered improper."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Kudadjie distinguishes between two main types of sanctions:",
+    "options": [
+      "Religious and political",
+      "Religious and social",
+      "Religious and moral",
+      "Religious and ethical"
+    ],
+    "correctAnswer": "Religious and social",
+    "correctExplanation": "Kudadjie identifies two main types of sanctions: religious (enforced by supernatural powers — deities and ancestors) and social (enforced by the community through ostracism, ridicule, or exclusion). These two work together to keep people in line with the moral code of traditional society.",
+    "explanationOne": "Religious and political is not the distinction Kudadjie makes. Political authority is not identified as a separate category of sanction in traditional African ethics — it is the supernatural and the social that form the two pillars.",
+    "explanationTwo": "Religious and moral conflates two things. Morality is what the sanctions are designed to protect, not a type of sanction itself. Kudadjie distinguishes between the mechanisms of enforcement, not moral categories.",
+    "explanationThree": "Religious and ethical similarly confuses the framework. Ethics is the broader study — the sanctions Kudadjie identifies are religious and social in nature, operating as enforcement mechanisms within the ethical system."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The French word estique is translated to mean:",
+    "options": [
+      "to stick",
+      "to believe",
+      "to attack",
+      "to respect"
+    ],
+    "correctAnswer": "to stick",
+    "correctExplanation": "The French word estique means 'to stick' — as in to adhere to a set of principles. This captures what ethics is fundamentally about: holding firm to a code of conduct. It is not just knowing what is right but actually sticking to it in practice.",
+    "explanationOne": "'To believe' reflects a cognitive or faith-based action, but estique is about adherence and practice — the active commitment to principles, not just belief in them.",
+    "explanationTwo": "'To attack' has no linguistic or conceptual connection to the French word estique or to the meaning of ethics. It is a distractor with no basis in the source material.",
+    "explanationThree": "'To respect' while related in spirit to ethical behaviour is not the translation of estique. Respect may be a product of ethical adherence, but the word itself means to stick or adhere."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The following constitute traditional values in African society except:",
+    "options": [
+      "Charity",
+      "Respect for nature",
+      "Decency",
+      "Amoral"
+    ],
+    "correctAnswer": "Amoral",
+    "correctExplanation": "Amoral means having no sense of right or wrong — that is literally the opposite of a traditional value. Charity, respect for nature, and decency are all values that African traditional ethics promotes. Being amoral contradicts the entire spirit of African communal moral life.",
+    "explanationOne": "Charity is an authentic traditional African value — the spirit of giving and caring for others is central to communal ethics and is celebrated as a form of good character.",
+    "explanationTwo": "Respect for nature is a genuine traditional value — African communities maintained a moral and spiritual relationship with the natural environment, treating it with reverence and care.",
+    "explanationThree": "Decency is a core virtue in African traditional ethics, governing proper conduct, dress, speech, and behaviour in social contexts. It is very much a traditional value, not an exception."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Etiquette describes the requirements of behaviours according to:",
+    "options": [
+      "The behaviours of society",
+      "The conventions of society",
+      "The demands of society",
+      "The needs of society"
+    ],
+    "correctAnswer": "The conventions of society",
+    "correctExplanation": "Etiquette is about the requirements of behaviour according to the conventions of society — the agreed-upon social codes for how to act properly. These are unwritten but widely understood and followed rules of proper conduct, such as greeting customs, hand usage, and how to address elders.",
+    "explanationOne": "'The behaviours of society' is circular — etiquette cannot be defined by behaviours if it is itself a guide to behaviour. It is defined by conventions, which are the agreed social standards behind those behaviours.",
+    "explanationTwo": "'The demands of society' implies coercion or force, whereas etiquette is about social convention and expectation. Society does not demand etiquette in the same way laws demand compliance.",
+    "explanationThree": "'The needs of society' relates to social necessities and welfare, not to the formal codes of polite conduct that etiquette describes. Needs are functional; conventions are cultural and social."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The Polynesian word tabu means what?",
+    "options": [
+      "Taboo",
+      "Sacred",
+      "Forbidden",
+      "Wellbeing"
+    ],
+    "correctAnswer": "Forbidden",
+    "correctExplanation": "Taboo comes directly from the Polynesian word tabu, which means forbidden. A taboo is something that is off-limits — prohibited by social or religious authority. The word was adopted broadly across cultures to describe things that are strictly forbidden to do or say.",
+    "explanationOne": "Taboo is what the English word became after borrowing from tabu — it is not the meaning of the original Polynesian word itself, but its anglicised form.",
+    "explanationTwo": "Sacred relates to the holy or divine dimension of taboos, but it is not the literal translation of the word tabu. Something sacred may be taboo, but tabu itself simply means forbidden.",
+    "explanationThree": "Wellbeing has no linguistic connection to the word tabu. While taboos may serve to protect communal wellbeing, that is their function, not their meaning."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Ethics is technically used by philosophers to mean what?",
+    "options": [
+      "Philosophical study of human beings",
+      "Philosophical study of society",
+      "Philosophical study of morality",
+      "Philosophical study of relationships"
+    ],
+    "correctAnswer": "Philosophical study of morality",
+    "correctExplanation": "Technically speaking, ethics is the philosophical study of morality — morality understood as the set of social rules, principles, and norms that guide conduct in society, and beliefs about right and wrong. It is not the study of humans, society, or relationships broadly.",
+    "explanationOne": "The philosophical study of human beings is more accurately described as philosophical anthropology or philosophy of mind. Ethics is specifically focused on morality and moral conduct, not on human nature in general.",
+    "explanationTwo": "The philosophical study of society is sociology or social philosophy. Ethics is narrower — it zeroes in on morality, right conduct, and the principles that should guide human action.",
+    "explanationThree": "While ethics involves relationships insofar as morality governs how people relate to each other, the philosophical study of relationships is too vague. Ethics is specifically defined as the study of morality."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The moral codes of the indigenous African societies put checks on all of the following except:",
+    "options": [
+      "Invocation of curse",
+      "Rape",
+      "Assault",
+      "None of the above"
+    ],
+    "correctAnswer": "None of the above",
+    "correctExplanation": "Traditional moral codes put checks on all three — invocation of curse, rape, and assault. Nothing in the list is an exception. 'None of the above' is therefore the correct answer because all the listed behaviours were indeed regulated and prohibited by traditional moral codes.",
+    "explanationOne": "Invocation of curse was definitely checked by traditional moral codes — misusing spiritual power to harm others was considered a serious moral violation with social and supernatural consequences.",
+    "explanationTwo": "Rape is explicitly listed in the source material as one of the behaviours that ethics obliges people to refrain from. It is very much subject to moral checks in indigenous African societies.",
+    "explanationThree": "Assault is also explicitly identified as a behaviour that the moral code prohibits. All three options are covered by traditional moral checks, making none of them exceptions."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In indigenous Africa, traditional principles are intended to guide:",
+    "options": [
+      "Social and family behaviour",
+      "Social and moral behaviour",
+      "Social and religious behaviour",
+      "Social and custom behaviour"
+    ],
+    "correctAnswer": "Social and moral behaviour",
+    "correctExplanation": "African societies have ethical values, principles, and rules intended to guide social and moral behaviour. That pairing — social and moral — is what traditional ethics is designed for. It is about how people act in society and whether those actions align with what is morally right.",
+    "explanationOne": "Social and family behaviour is too narrow — while family life is part of social behaviour, traditional ethics governs the full range of social interactions in the community, not just family dynamics.",
+    "explanationTwo": "Social and religious behaviour captures part of the picture but misses the specifically moral dimension. Religion is a mechanism of enforcement, but the principles themselves are intended to guide moral conduct.",
+    "explanationThree": "Social and custom behaviour blurs the distinction between ethics and custom. Customs are the vehicles through which moral principles are expressed and preserved, not the target of those principles."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "African system of morals in a given society are preserved through:",
+    "options": [
+      "Customs and ethics",
+      "Customs and conduct",
+      "Customs and tradition",
+      "All of the above"
+    ],
+    "correctAnswer": "Customs and tradition",
+    "correctExplanation": "Every community in Africa had a system of morals preserved in their customs and tradition. These two — customs and tradition — are the vessels through which moral knowledge is passed from generation to generation, keeping the ethical framework alive and relevant across time.",
+    "explanationOne": "Customs and ethics conflates the container with what it contains. Ethics is what customs and traditions preserve — it is not itself the mechanism of preservation alongside customs.",
+    "explanationTwo": "Customs and conduct misidentifies conduct as a preserving mechanism. Conduct is what customs and traditions regulate, not what preserves the moral system alongside customs.",
+    "explanationThree": "'All of the above' is incorrect because the source material is specific: it is customs and tradition that preserve morals. Not all the listed options accurately describe this relationship."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The various aspects of human behaviour in African traditional societies were approved by:",
+    "options": [
+      "African Presidents",
+      "Human Rights courts",
+      "Shrine authorities",
+      "None of the above"
+    ],
+    "correctAnswer": "None of the above",
+    "correctExplanation": "Approved and prohibited behaviours were defined by tradition and custom — not by any single modern-style authority like presidents, courts, or even shrine authorities acting alone. The moral authority came from the collective tradition, sanctioned by deities and ancestors through the entire communal system.",
+    "explanationOne": "African Presidents are a modern political construct entirely absent from the traditional African ethical framework. Traditional moral authority did not rest in individual political leaders of that kind.",
+    "explanationTwo": "Human Rights courts are a Western, modern legal institution. Traditional African ethics predates and operates independently of such formal international legal structures.",
+    "explanationThree": "While shrine authorities played a role in moral enforcement through religious sanction, they did not solely 'approve' behaviours. Approval came from the collective tradition and custom, not from shrine authorities in isolation."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional Africa, ethical principles encourage all of the following except:",
+    "options": [
+      "Slander",
+      "Community",
+      "Loyalty",
+      "Compassion"
+    ],
+    "correctAnswer": "Slander",
+    "correctExplanation": "Ethics specifically obliges people to refrain from slander — it is listed alongside rape, stealing, murder, and fraud as something the moral code prohibits. Community, loyalty, and compassion on the other hand are all virtues that ethics actively enjoins.",
+    "explanationOne": "Community is a core value — African ethics is fundamentally communitarian. The individual exists within and for the community, and ethical behaviour strengthens communal bonds.",
+    "explanationTwo": "Loyalty is an encouraged virtue in African traditional ethics. Faithfulness and reliability within relationships and community structures are considered marks of good character.",
+    "explanationThree": "Compassion is explicitly listed as a virtue in traditional African ethics. Caring for others, showing empathy, and responding to suffering are morally praised qualities."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional ethics, a breach of code of behaviour is considered evil because it is a destruction to the accepted:",
+    "options": [
+      "Community functions",
+      "Way of behaviour",
+      "Traditions",
+      "Social order and peace"
+    ],
+    "correctAnswer": "Social order and peace",
+    "correctExplanation": "Mbiti is direct about this — any breach of the code of behaviour is considered evil because it is an injury or destruction to the accepted social order and peace. Social order and peace are sacred in African societies, so anything that destroys them is not just wrong — it is evil.",
+    "explanationOne": "Community functions are part of social life, but the source material specifically identifies social order and peace as what is destroyed by ethical breaches. Functions is too narrow and operational a term.",
+    "explanationTwo": "Way of behaviour is vague and does not capture the sacred weight of what is being violated. It is not just a way of doing things that is threatened, but the foundational social order and peace.",
+    "explanationThree": "Traditions are important, but they are the means through which social order and peace are maintained. The breach is considered evil because of its impact on order and peace, not merely on traditions."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to J.S. Mbiti, the observance of ... constitutes the moral code and ethics of a given community or society.",
+    "options": [
+      "Elders",
+      "Taboos",
+      "Leaders",
+      "Festivals"
+    ],
+    "correctAnswer": "Taboos",
+    "correctExplanation": "Mbiti writes that laws, customs, set forms of behaviour, regulations, rules, observances, and taboos together constitute the moral code and ethics of a given community. Taboos are the specific ritual prohibitions that formally define what is forbidden — making them central to the moral code.",
+    "explanationOne": "Elders are respected authorities who transmit and enforce the moral code, but observing elders is not what constitutes the moral code itself. It is the observance of taboos and related rules that forms the code.",
+    "explanationTwo": "Leaders play an administrative and sometimes spiritual role in the community, but their observance is not identified by Mbiti as constituting the moral code. The code is formed by taboos and behavioural rules.",
+    "explanationThree": "Festivals are important cultural and spiritual events, but they are not identified in the source material as constituting the moral code. They may reinforce values, but the moral code itself is constituted by taboos and prescribed behavioural norms."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In traditional Africa, there are personal and social values that help individuals to relate well with others in a given society. Such values include:",
+    "options": [
+      "Reliability",
+      "Generosity",
+      "Harmony",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "All three — reliability (faithfulness), generosity (kindness and sharing), and harmony (what promotes social welfare) — are affirmed as traditional African values. They all help individuals integrate and relate well within their communities, so all of the above is the only accurate answer.",
+    "explanationOne": "Reliability alone is insufficient as an answer because the source material confirms multiple values simultaneously. Selecting only reliability ignores generosity and harmony, which are equally valid.",
+    "explanationTwo": "Generosity alone misses the full picture. While it is certainly a genuine and important traditional African value, it does not represent the complete set of values identified in the source material.",
+    "explanationThree": "Harmony alone is incomplete for the same reason. All three values are presented together in the source material, and selecting only one misrepresents the breadth of traditional African personal and social values."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Morality is that which constitutes an absolute pattern for one of the below:",
+    "options": [
+      "Character and customs",
+      "Character and behaviour",
+      "Tradition and culture",
+      "Social Conduct"
+    ],
+    "correctAnswer": "Character and behaviour",
+    "correctExplanation": "The Oxford Dictionary definition is clear: morality constitutes an absolute pattern for character and behaviour. It is the authoritative standard that shapes both who you are (character) and how you act (behaviour) — going deeper than just customs or traditions.",
+    "explanationOne": "Character and customs partially captures the idea, but customs are external social practices, not the internal moral standard. Morality shapes character and behaviour, not character and customs specifically.",
+    "explanationTwo": "Tradition and culture are broader concepts that encompass morality but are not the specific domain morality constitutes a pattern for. Morality is defined in terms of character and behaviour, not tradition and culture.",
+    "explanationThree": "Social conduct is a result of moral character and behaviour, but it is not what morality constitutes an absolute pattern for according to the Oxford Dictionary definition used in the source material."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Social order and peace are recognised by African people as:",
+    "options": [
+      "Tradition",
+      "Rituals",
+      "Sacred",
+      "None of the above"
+    ],
+    "correctAnswer": "Sacred",
+    "correctExplanation": "Mbiti puts it clearly — social order and peace are recognised by African people as essential and sacred. They are not just practical necessities; they have a spiritual and moral status. That is exactly why any breach of the moral code is considered so serious — it threatens something sacred.",
+    "explanationOne": "Tradition is the mechanism through which social order and peace are maintained, but it is not how social order and peace themselves are characterised. The characterisation in the source material is specifically 'sacred.'",
+    "explanationTwo": "Rituals are practices that reinforce and protect sacred values, but social order and peace are not rituals themselves. They are the sacred goals that rituals and moral codes are designed to protect.",
+    "explanationThree": "'None of the above' is incorrect because the source material explicitly states that social order and peace are recognised as sacred. There is a clear, direct answer provided."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to van der Walt (2003), there is respect for authority and fear of ... in traditional societies of Africa.",
+    "options": [
+      "Supernatural realities",
+      "Ancestors",
+      "Chiefs",
+      "Priests"
+    ],
+    "correctAnswer": "Supernatural realities",
+    "correctExplanation": "Van der Walt identifies respect for authority and fear of supernatural realities as key values in traditional African societies. The term 'supernatural realities' is deliberately broad — it covers the full spectrum of divine powers including the Supreme Being, divinities, and ancestors.",
+    "explanationOne": "Ancestors are part of what 'supernatural realities' encompasses, but using only 'ancestors' is too narrow. Van der Walt uses the broader term to capture the full range of spiritual forces that command fear and reverence.",
+    "explanationTwo": "Chiefs represent human authority — they are part of the 'respect for authority' dimension. But fear of chiefs is not the same as fear of supernatural realities, which refers specifically to spiritual and divine powers.",
+    "explanationThree": "Priests are religious intermediaries who interact with supernatural realities, but fear of priests is not what van der Walt identifies. It is supernatural realities themselves — the divine powers — that are feared."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Traditional ethics is also attached to the conceptions of satisfactory social relations and attitudes held by:",
+    "options": [
+      "Traditional chiefs",
+      "Members of the society",
+      "Members of the palace",
+      "Members of the family"
+    ],
+    "correctAnswer": "Members of the society",
+    "correctExplanation": "Ethics is embedded in the conceptions of satisfactory social relations and attitudes held by the members of the society. It is a collective, community-wide thing — reflecting what the whole society believes about how people should relate to each other.",
+    "explanationOne": "Traditional chiefs are important leaders, but ethics is not exclusively attached to their conceptions. It belongs to the entire community, and chiefs themselves are bound by the same ethical framework.",
+    "explanationTwo": "Members of the palace represent a select elite, not the broader community. Ethics in traditional African society is not the exclusive domain of royal or palace members — it is communal and applies to everyone.",
+    "explanationThree": "Members of the family is too narrow — while family is an important social unit, ethics governs the entire society's relations, not just family dynamics. The correct scope is the whole society."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Taboo as a sacred word for religious and social injunctions are to ensure the following except:",
+    "options": [
+      "Sanctity of human morality",
+      "Wellbeing of humans",
+      "Future of the community",
+      "Professional lives"
+    ],
+    "correctAnswer": "Professional lives",
+    "correctExplanation": "Taboos exist to ensure the sanctity of human morality, the wellbeing of humans, and the future of the community. Professional lives are a modern concept with no place in the traditional taboo framework — taboos are about communal survival and spiritual protection, not career development.",
+    "explanationOne": "The sanctity of human morality is precisely what taboos are designed to protect. They define sacred boundaries that, when respected, preserve the moral integrity of the community.",
+    "explanationTwo": "The wellbeing of humans is a central purpose of taboos. By prohibiting harmful behaviours, taboos protect individuals and the community from physical, social, and spiritual harm.",
+    "explanationThree": "The future of the community is a key concern of traditional taboos — they exist to safeguard communal continuity, fertility, and survival for generations to come."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Moral principles that distinguish between right and wrong is termed as:",
+    "options": [
+      "Ethics",
+      "Morality",
+      "Integrity",
+      "Custom"
+    ],
+    "correctAnswer": "Morality",
+    "correctExplanation": "The Oxford Dictionary defines morality as moral principles pertaining to a distinction between right and wrong or good and evil. The term for those principles themselves is morality. Ethics, on the other hand, is the philosophical study of morality — a related but distinct concept.",
+    "explanationOne": "Ethics is the philosophical study of morality, not morality itself. While the terms are often used interchangeably in everyday speech, technically ethics refers to the discipline of studying moral principles, not the principles themselves.",
+    "explanationTwo": "Integrity refers to the quality of having and adhering to strong moral principles — it describes a personal attribute, not the system of principles itself. It is a product of good morality, not a synonym for it.",
+    "explanationThree": "Custom refers to established social practices passed down through generations. While customs often encode moral values, they are not the same as the moral principles that distinguish right from wrong."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The word ethos is derived from the ... background:",
+    "options": [
+      "Latin",
+      "French",
+      "Greek",
+      "Ethiopian"
+    ],
+    "correctAnswer": "Greek",
+    "correctExplanation": "Ethics comes from the Greek word ethos, meaning customs, conduct, tradition, and habit. Greek is the correct answer. This should not be confused with moralis, which is the Latin equivalent from which 'morality' is derived.",
+    "explanationOne": "Latin is the origin of 'morality' — from the Latin moralis. It is not the source of ethos or the word ethics. Confusing Greek and Latin origins is a common error in this course.",
+    "explanationTwo": "French gave us the word estique, which means 'to stick.' While related to the idea of adhering to principles, French is not the origin of the word ethos or ethics.",
+    "explanationThree": "Ethiopian has no linguistic connection to the word ethos or the origin of the term ethics. The classical Greek philosophical tradition is the correct source."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "This philosopher described moral values as a set of social norms to guide the conduct of people:",
+    "options": [
+      "Karl Marx",
+      "Kwame Gyekye",
+      "Tempels",
+      "Max Weber"
+    ],
+    "correctAnswer": "Kwame Gyekye",
+    "correctExplanation": "That is Kwame Gyekye — in his African Cultural Values, he describes moral values as a set of social rules and norms intended to guide the conduct of people in a society. He is the African philosopher most closely associated with this definition in the AFS 161 course material.",
+    "explanationOne": "Karl Marx was a German philosopher and economist focused on class struggle, capitalism, and historical materialism. He is not associated with African ethics or the definition of moral values as social norms in this context.",
+    "explanationTwo": "Tempels was a Belgian missionary who wrote on Bantu philosophy and the concept of vital force. While relevant to African thought, he is not the philosopher who gave the specific definition of moral values described in this question.",
+    "explanationThree": "Max Weber was a German sociologist known for his work on bureaucracy, the Protestant ethic, and social action. He is not the source of the definition of moral values as social norms in African ethical thought."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Individuals' own principles regarding right and wrong is termed as:",
+    "options": [
+      "Morality",
+      "Ethics",
+      "Morals",
+      "Goodwill"
+    ],
+    "correctAnswer": "Morals",
+    "correctExplanation": "Here is the key distinction: ethics refers to rules from an external source — codes of conduct in workplaces or religious principles. Morals refer to an individual's own principles regarding right and wrong. When it is personal and internal, it is morals; when externally codified, it is ethics.",
+    "explanationOne": "Morality refers to the broader system of moral principles in society — it is not the term used specifically for an individual's personal principles. It operates at the collective or systemic level.",
+    "explanationTwo": "Ethics refers to rules provided by an external source or system, such as institutional codes of conduct or philosophical frameworks. It is not the term for personal, individually held principles.",
+    "explanationThree": "Goodwill refers to a benevolent disposition or intention toward others — it is a moral attitude, not a term for an individual's principles of right and wrong. It is more of a character trait than a moral framework."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Well-founded standards of right and wrong that a person ought to do is:",
+    "options": [
+      "Morals",
+      "Responsibility",
+      "Ethics",
+      "Norms"
+    ],
+    "correctAnswer": "Ethics",
+    "correctExplanation": "This is the first and primary definition of ethics: well-founded standards of right and wrong that prescribe what humans ought to do, usually in terms of rights, obligations, benefits to society, fairness, or specific virtues. It is ethics — not just norms or personal morals.",
+    "explanationOne": "Morals refer to an individual's personal principles — they are not the same as well-founded standards that prescribe what people ought to do from an external or systemic standpoint. Ethics is the broader prescriptive framework.",
+    "explanationTwo": "Responsibility refers to the obligation to act in a certain way or be accountable for one's actions. While related to ethics, it is not the definition of well-founded standards of right and wrong.",
+    "explanationThree": "Norms are general social expectations of behaviour — they may reflect ethical standards but are a broader sociological concept. Ethics specifically involves the well-founded, reasoned standards of what one ought to do."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The solidarity of a community constitutes:",
+    "options": [
+      "Responsibility",
+      "Customs",
+      "Community rights",
+      "Tradition"
+    ],
+    "correctAnswer": "Customs",
+    "correctExplanation": "The solidarity of the community is maintained by laws, customs, taboos, and set forms of behaviour which constitute the moral code. Customs are the central mechanism — they hold the community together and give it a shared moral identity that is preserved across generations.",
+    "explanationOne": "Responsibility is a moral quality or obligation but not the mechanism through which community solidarity is constituted. Solidarity is built through shared customs and traditions, not through individual responsibility alone.",
+    "explanationTwo": "Community rights is a modern legal and political concept not found in the traditional African framework being described. The solidarity of traditional communities is constituted by customs, not by rights discourse.",
+    "explanationThree": "Tradition is closely related and works alongside customs, but the source material specifically identifies customs as what constitutes community solidarity. Tradition is the broader cultural context within which customs operate."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The most fundamental attitude that maintains a good quality individual behaviour is:",
+    "options": [
+      "Norms",
+      "Self-respect",
+      "Character-based ethics",
+      "Moral-based ethics"
+    ],
+    "correctAnswer": "Character-based ethics",
+    "correctExplanation": "African ethics is character-based — the quality of one's character is described as the most fundamental thing in moral life. Good character is the essence of the African moral system, the vital moral value. It is not about following rules from outside; it starts from within, from who you are.",
+    "explanationOne": "Norms are external social expectations that guide behaviour, but they are not described as the most fundamental attitude for good behaviour. Character-based ethics goes deeper — it is about the internal disposition that generates good conduct.",
+    "explanationTwo": "Self-respect is an important personal value, but it is not identified in the source material as the most fundamental attitude for good individual behaviour. Character-based ethics encompasses self-respect as part of a broader moral orientation.",
+    "explanationThree": "Moral-based ethics is a vague and redundant term — all ethics is in some sense moral-based. The specific and accurate term used in the source material is character-based ethics, which identifies character as the foundation of moral conduct."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "This is derived from the deities and is sanctioned by the ancestors:",
+    "options": [
+      "Customs",
+      "Ancestory",
+      "Morality",
+      "Virtues"
+    ],
+    "correctAnswer": "Customs",
+    "correctExplanation": "Ilogu settles this one — custom is derived from the deities and sanctioned by the ancestors. It is religious in nature, although it fulfils social, moral, and cultural functions. This divine and ancestral origin is precisely why the community gives it unquestioned obedience.",
+    "explanationOne": "Ancestry is a concept referring to lineage and descent, not a product derived from deities. While ancestors sanction customs, ancestry itself is not what is derived from deities and sanctioned — customs are.",
+    "explanationTwo": "Morality is the broader system of principles governing right and wrong. While morality and customs are deeply connected, morality is not specifically described as being derived from deities and sanctioned by ancestors in the way customs are.",
+    "explanationThree": "Virtues are positive moral qualities like honesty, compassion, and generosity. They are not described as being derived from deities and sanctioned by ancestors — that specific divine-ancestral origin applies to customs."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Any violations on societal principles can lead to:",
+    "options": [
+      "Banishments as a sanction",
+      "Ethnic conflict",
+      "Disorder",
+      "Solidarity"
+    ],
+    "correctAnswer": "Disorder",
+    "correctExplanation": "Violations of societal principles result in disorder and social dislocation. Tempels reinforces this — any serious violation of the moral order affects the whole society, because every evil act is an anti-social act with adverse effects on the entire community. Disorder is the direct, primary consequence.",
+    "explanationOne": "Banishment may be a specific social sanction applied in some cases, but it is not identified as the primary or general consequence of violating societal principles. Disorder is the broader and more fundamental outcome described in the source material.",
+    "explanationTwo": "Ethnic conflict is a possible social outcome in certain contexts but is not what the source material identifies as the consequence of violating ethical principles. The focus is on disorder and social dislocation, not ethnically defined conflict.",
+    "explanationThree": "Solidarity is actually what is maintained when ethical principles are observed, not what results from violating them. Violation produces the opposite of solidarity — it breaks communal bonds and produces disorder."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "What term is used by philosophers to mean a philosophical study of morality?",
+    "options": [
+      "Morals",
+      "Ethics",
+      "Customs",
+      "Norms"
+    ],
+    "correctAnswer": "Ethics",
+    "correctExplanation": "Ethics is the term philosophers use to mean a philosophical study of morality — morality as a set of social rules, principles, and norms guiding conduct in society. It is the academic discipline, while morals are the personal principles it studies and customs are the social practices it examines.",
+    "explanationOne": "Morals refer to an individual's own personal principles regarding right and wrong. They are not a philosophical discipline or field of study — they are what ethics as a discipline examines and analyses.",
+    "explanationTwo": "Customs are established social practices passed down through generations. While they encode moral values, customs are not a philosophical discipline — they are social phenomena that ethics may study as part of its broader inquiry.",
+    "explanationThree": "Norms are general social expectations that guide behaviour in a community. Like customs, they are the subject matter of ethical inquiry, not the discipline of inquiry itself. Ethics is the philosophical study, not the norms being studied."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is a main branch of Ethics?",
+    "options": [
+      "Legal Ethics",
+      "Political Ethics",
+      "Financial Ethics",
+      "None of the above"
+    ],
+    "correctAnswer": "None of the above",
+    "correctExplanation": "The main branches of ethics as a philosophical discipline are Metaethics, Normative Ethics, and Applied Ethics. Legal, political, and financial ethics are applied subfields — specific areas where ethical principles get applied — not core branches of the discipline itself.",
+    "explanationOne": "Legal Ethics is a subfield of Applied Ethics that examines moral issues within the legal profession. It is not a main branch of ethics as a philosophical discipline — it is an application of ethical principles to a specific professional context.",
+    "explanationTwo": "Political Ethics is similarly an applied subfield that examines moral questions in political life and governance. It belongs under Applied Ethics, not as a standalone main branch of the discipline.",
+    "explanationThree": "Financial Ethics deals with moral conduct in financial dealings and institutions. Like legal and political ethics, it is an applied subfield rather than one of the three main branches — Metaethics, Normative Ethics, and Applied Ethics."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "This sets up the relationship that should exist between people and their deities:",
+    "options": [
+      "Norms",
+      "Traditional moral codes",
+      "Societal values",
+      "Respect for Tradition"
+    ],
+    "correctAnswer": "Traditional moral codes",
+    "correctExplanation": "Traditional moral codes set up two fundamental relationships — the one between the individual and God or deity, and the one between individuals in society. It is the moral codes specifically that define and regulate both the divine and the human dimensions of community life.",
+    "explanationOne": "Norms are general social expectations that guide behaviour, but they do not specifically set up the relationship between people and their deities. That function belongs to traditional moral codes, which operate at a deeper religious and moral level.",
+    "explanationTwo": "Societal values are the broader principles a society holds dear, but they are not the specific mechanism identified in the source material for setting up the relationship between people and their deities. Moral codes are the more precise answer.",
+    "explanationThree": "Respect for tradition is an attitude and a value, not a framework that sets up relationships. While it is part of the moral life, it does not itself define what the relationship between people and their deities should look like — that is the function of traditional moral codes."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to ... the solidarity of a community is maintained by taboos and set forms of behaviour:",
+    "options": [
+      "Max Weber",
+      "Kwame Gyekye",
+      "Jonathan Mensah",
+      "J.S. Mbiti"
+    ],
+    "correctAnswer": "J.S. Mbiti",
+    "correctExplanation": "J.S. Mbiti's work African Religions and Philosophy is one of the most cited texts in this course. He specifically discusses how laws, customs, taboos, and set forms of behaviour constitute the moral code that maintains community solidarity. Mbiti is the scholar most closely associated with this argument in AFS 161.",
+    "explanationOne": "Max Weber was a German sociologist known for his work on bureaucracy, rationalisation, and the Protestant ethic. He is not associated with the argument about community solidarity being maintained by taboos and set forms of behaviour in African society.",
+    "explanationTwo": "Kwame Gyekye is associated with African Cultural Values and the description of moral values as social norms. While relevant to the course, he is not the scholar who made the specific argument about taboos maintaining community solidarity — that is Mbiti.",
+    "explanationThree": "Jonathan Mensah does not appear as a cited scholar in the AFS 161 source material. This is a distractor. The correct answer is J.S. Mbiti, whose African Religions and Philosophy directly addresses this point."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The branch of philosophy that deals with the morality of human actions is called:",
+    "options": [
+      "Morals",
+      "Ethics",
+      "Societal values",
+      "Human mentality"
+    ],
+    "correctAnswer": "Ethics",
+    "correctExplanation": "Ethics is the branch of philosophy that deals with the morality of human actions — studying norms of human behaviour, what is right and wrong, and what standards people ought to live by. It is an academic discipline, while morals are the personal principles that individuals hold.",
+    "explanationOne": "Morals refer to an individual's personal principles regarding right and wrong. They are not a branch of philosophy — they are the subject matter that ethics as a discipline examines. Confusing morals with ethics is one of the most common errors in this course.",
+    "explanationTwo": "Societal values are the collective principles and beliefs that a society holds important. While ethics studies these values, societal values themselves are not a branch of philosophy — they are a social phenomenon.",
+    "explanationThree": "Human mentality refers to thought processes and psychological dispositions. This is more in the domain of psychology or philosophy of mind, not the branch of philosophy specifically concerned with morality and human action, which is ethics."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Moralis is derived from the ... background as morality:",
+    "options": [
+      "Greek",
+      "Latin",
+      "French",
+      "Spanish"
+    ],
+    "correctAnswer": "Latin",
+    "correctExplanation": "Morality comes from the Latin word mos, rendered as moralis — developed by Cicero to mean proper behaviour of a person in society. Latin is the correct linguistic origin. This should not be confused with ethos, which is the Greek origin of the word ethics.",
+    "explanationOne": "Greek is the origin of the word ethos, from which we get ethics — not morality. Confusing Greek and Latin origins is a common error. Remember: Greek gives us ethics through ethos, while Latin gives us morality through moralis.",
+    "explanationTwo": "French gave us the word estique, meaning to stick or adhere to principles. While French contributed to the etymology of related concepts, it is not the source of moralis or the word morality.",
+    "explanationThree": "Spanish has no linguistic connection to the origin of moralis or morality. The correct classical language origin for morality is Latin, specifically from Cicero's adaptation of the word mos into moralis."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "'Goodness' and 'rightness' is synonymous to:",
+    "options": [
+      "Ethics",
+      "Norms",
+      "Morality",
+      "Customs"
+    ],
+    "correctAnswer": "Morality",
+    "correctExplanation": "Morality may also be synonymous with goodness or rightness. That pairing — goodness and rightness — is exactly what morality captures as a concept. Ethics is the philosophical study of morality, while norms and customs are related social mechanisms that do not carry the same synonymous relationship with goodness and rightness.",
+    "explanationOne": "Ethics is the discipline that studies morality — it is not itself synonymous with goodness or rightness. Ethics examines and analyses what is good and right, but it is morality that those terms directly describe.",
+    "explanationTwo": "Norms are social expectations that guide behaviour. While they may reflect moral standards, norms are not synonymous with goodness or rightness — they are behavioural benchmarks, not moral qualities in themselves.",
+    "explanationThree": "Customs are established social practices passed down through generations. While customs often encode moral values, they are not synonymous with goodness or rightness. They are the vehicles of tradition, not definitions of moral quality."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Norwell Smith is a philosopher on which specific concept?",
+    "options": [
+      "Traditional codes of conduct",
+      "Ethics",
+      "Morality",
+      "Responsibility"
+    ],
+    "correctAnswer": "Ethics",
+    "correctExplanation": "P.H. Nowell-Smith literally wrote a book called Ethics published by Penguin Books in 1954 — that is what he is cited for in this course. His specific contribution is his view on morality as being concerned with relationships between human beings. He is a philosopher of ethics as a discipline.",
+    "explanationOne": "Traditional codes of conduct are a subject within African ethics but are not what Nowell-Smith is known for. He is a Western analytical philosopher whose book on ethics is cited for his definition of morality as concerning human relationships.",
+    "explanationTwo": "While Nowell-Smith discusses morality within his book on ethics, he is specifically identified as a philosopher of ethics as a discipline — not a philosopher of morality as a standalone concept. His primary contribution to this course is his book titled Ethics.",
+    "explanationThree": "Responsibility is a concept within moral philosophy but is not what Nowell-Smith is associated with in the AFS 161 source material. His contribution is specifically about ethics and the nature of morality as concerning human relationships."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Principles and moral codes that regulate the conduct of individuals in an African society is called:",
+    "options": [
+      "Political Ethics",
+      "Traditional Morality",
+      "Legal Conducts",
+      "Traditional Ethics"
+    ],
+    "correctAnswer": "Traditional Ethics",
+    "correctExplanation": "Traditional Ethics is defined as the norms, precepts, principles, and moral codes which regulate the conduct and actions of individuals in African societies, geared toward maintaining social order and stability. That is the exact definition — not political ethics, not legal conduct, but traditional ethics.",
+    "explanationOne": "Political Ethics deals with moral questions in political life and governance. It is an applied subfield of ethics concerned with political conduct, not a description of the norms and moral codes that regulate all individual conduct in African traditional societies.",
+    "explanationTwo": "Traditional Morality is a related concept, but the source material uses the specific term Traditional Ethics to describe the norms, precepts, and moral codes that regulate individual conduct in African societies. The term morality alone does not capture this institutional and regulatory dimension.",
+    "explanationThree": "Legal Conducts refers to behaviour governed by formal law. Traditional African ethics predates and operates differently from formal legal systems — it is rooted in custom, tradition, and moral codes, not in written legal statutes."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The polite and pleasant expressions towards people is called:",
+    "options": [
+      "Humility",
+      "Courtesy",
+      "Honesty",
+      "Respect"
+    ],
+    "correctAnswer": "Courtesy",
+    "correctExplanation": "Courtesy is defined as a polite and pleasant expression towards others. It is related to hospitality, respect, and humility, and enables one to treat others with kindness and sensitivity. It is the value that specifically governs how you express yourself toward other people in everyday interactions.",
+    "explanationOne": "Humility is characterised by not boasting of achievements and being ready to accept correction. While it overlaps with courtesy in promoting considerate behaviour, humility is about internal disposition and self-regard, not specifically about polite and pleasant expressions toward others.",
+    "explanationTwo": "Honesty is about truthfulness and acting in accordance with truth. It builds trust and reliability but is not the value specifically defined as polite and pleasant expressions toward others — that is courtesy.",
+    "explanationThree": "Respect involves recognising the rights of others, honouring elders, ancestors, and God. While respect and courtesy are related, respect is a broader attitude of deference and recognition, whereas courtesy is specifically about the polite and pleasant manner of expression toward others."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "A situation whereby someone is ready to accept correction and not boast about oneself is called:",
+    "options": [
+      "Humility",
+      "Courtesy",
+      "Hospitality",
+      "Respect"
+    ],
+    "correctAnswer": "Humility",
+    "correctExplanation": "Humility is the value where one does not boast of their achievements and is ready to accept correction and help others. Those two traits — not boasting and accepting correction — are the defining marks of humility as described in the source material.",
+    "explanationOne": "Courtesy is about polite and pleasant expressions toward others. While courteous people may display humility, courtesy itself is not defined by readiness to accept correction or avoiding self-boasting — those are the specific markers of humility.",
+    "explanationTwo": "Hospitality is the generous welcome of visitors and strangers through sharing food, drinks, and shelter. It is an outward act of generosity, not the internal disposition of not boasting and accepting correction that defines humility.",
+    "explanationThree": "Respect involves recognising the rights of others and honouring elders, God, and ancestors. While a humble person is respectful, respect is not specifically defined by readiness to accept correction or avoiding self-promotion — those are the hallmarks of humility."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Ethics is the philosophical discipline that deals with what aspect of human life?",
+    "options": [
+      "Political systems",
+      "Moral conduct",
+      "Religious beliefs",
+      "Economic theories"
+    ],
+    "correctAnswer": "Moral conduct",
+    "correctExplanation": "Ethics is fundamentally concerned with moral conduct — the study of what is right and wrong in human behaviour. It examines principles of good and evil, analyses social norms and values, and prescribes standards for how people ought to act. While ethics may touch on politics, religion, and economics, its primary focus is always moral conduct.",
+    "explanationOne": "Political systems are the subject of political philosophy and political science. While ethics can be applied to politics through political ethics, the primary domain of ethics as a philosophical discipline is moral conduct, not political organisation.",
+    "explanationTwo": "Religious beliefs are studied by theology and philosophy of religion. Ethics and religion intersect deeply, especially in African traditional society, but ethics as a philosophical discipline is defined by its focus on moral conduct, not on religious belief as such.",
+    "explanationThree": "Economic theories are the domain of economics and economic philosophy. While ethics applies to economic behaviour through business ethics and economic justice, the core concern of ethics as a discipline remains moral conduct rather than economic systems."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The Greek word 'ethos' means:",
+    "options": [
+      "Customs, conduct, tradition and habit",
+      "Morality and justice",
+      "Religion and belief",
+      "Law and order"
+    ],
+    "correctAnswer": "Customs, conduct, tradition and habit",
+    "correctExplanation": "The word ethics comes from the Greek word ethos, which means customs, conduct or code of conduct, tradition, and habit. That whole bundle of meanings is what ethics is rooted in. This foundational vocabulary is among the most frequently tested knowledge points in AFS 161.",
+    "explanationOne": "Morality and justice are values and concepts that ethics studies and promotes, but they are not the translation of the Greek word ethos. The meaning of ethos is specifically customs, conduct, tradition, and habit — not morality or justice.",
+    "explanationTwo": "Religion and belief are related to African ethics in practice but have no linguistic connection to the Greek word ethos. The translation of ethos covers social and behavioural concepts — customs, conduct, tradition, and habit — not religious categories.",
+    "explanationThree": "Law and order relate to legal and political frameworks. While moral codes may resemble laws in their regulatory function, the Greek word ethos does not mean law and order — it means customs, conduct, tradition, and habit."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is NOT considered an ethical standard?",
+    "options": [
+      "Honesty",
+      "Compassion",
+      "Fraud",
+      "Loyalty"
+    ],
+    "correctAnswer": "Fraud",
+    "correctExplanation": "Ethics literally imposes obligations to refrain from things like fraud. So fraud can never be an ethical standard — it is what ethical standards are designed to prevent. Honesty, compassion, and loyalty are all explicitly listed as virtues that ethical standards enjoin.",
+    "explanationOne": "Honesty is a genuine ethical standard — it involves truthfulness, reliability, and trustworthiness. It is explicitly promoted as a moral value in African ethics and is expected especially of community leaders.",
+    "explanationTwo": "Compassion is listed as an explicit virtue in African traditional ethics. In Akan it is called mmobrohunu and is one of the goods that Gyekye identifies as part of the African moral system. It is very much an ethical standard.",
+    "explanationThree": "Loyalty is defined as faithfulness to one another, to the family, and to the community. It enables members to support each other and remain together through difficulties. It is clearly an ethical standard, not something to be excluded."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to Nowell-Smith, morality is concerned with:",
+    "options": [
+      "The relationship between human beings and how they ought to behave toward one another",
+      "The relationship between humans and animals",
+      "The relationship between humans and their wealth",
+      "The relationship between humans and nature"
+    ],
+    "correctAnswer": "The relationship between human beings and how they ought to behave toward one another",
+    "correctExplanation": "Nowell-Smith's core argument is that morality is about how human beings relate to and behave toward each other. It is fundamentally interpersonal — focused on what type of relations between people a society should adopt and how individuals ought to treat one another.",
+    "explanationOne": "The relationship between humans and animals is not Nowell-Smith's concern. His moral framework is anthropocentric — centred entirely on how humans should relate to other humans, not on human-animal relationships.",
+    "explanationTwo": "The relationship between humans and their wealth introduces an economic dimension entirely absent from Nowell-Smith's moral framework. His focus is on interpersonal human conduct and relationships, not on material possessions.",
+    "explanationThree": "The relationship between humans and nature belongs more to environmental ethics. Nowell-Smith's framework does not extend to nature — it is focused on the interpersonal dimension of human morality and how people ought to behave toward one another."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "African ethics is described as what type of ethics?",
+    "options": [
+      "Character-based ethics",
+      "Law-based ethics",
+      "Custom-based ethics",
+      "Religion-based ethics"
+    ],
+    "correctAnswer": "Character-based ethics",
+    "correctExplanation": "African ethics is character-based — the quality of one's character is the most fundamental thing in moral life. Good character is described as the essence of the African moral system, the vital moral value. Moral life begins from within, from who you are, not from external rules or laws.",
+    "explanationOne": "Law-based ethics suggests that moral conduct is driven primarily by legal obligations. While African societies have moral codes, African ethics is not characterised as law-based — it is rooted in character, not legal compliance.",
+    "explanationTwo": "Custom-based ethics would suggest that following customs is the primary moral standard. While customs are important in African societies, the source material specifically identifies African ethics as character-based — it is the internal quality of character that matters most.",
+    "explanationThree": "Religion-based ethics would make religion the primary moral standard. While African ethics is deeply connected to religion, the specific description used in the source material is character-based. Religion supports the moral system but character is identified as its essence."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to Mbiti, any breach of the moral code is considered:",
+    "options": [
+      "Evil",
+      "Sacred",
+      "Neutral",
+      "Optional"
+    ],
+    "correctAnswer": "Evil",
+    "correctExplanation": "Mbiti is very direct — any breach of the moral code is considered evil, wrong, or bad because it injures or destroys the accepted social order and peace. Social order is sacred in African societies, so anything that violates the moral code that protects it is automatically considered evil.",
+    "explanationOne": "Sacred describes what is holy and deserving of reverence — it is the status of social order and peace, not the characterisation of a breach of the moral code. A breach is the opposite of sacred; it is evil.",
+    "explanationTwo": "Neutral implies no moral weight or consequence. In traditional African ethics there is no moral neutrality for breaches of the code — every violation has consequences for the individual and the community. A breach is evil, not neutral.",
+    "explanationThree": "Optional implies that observing the moral code is a matter of personal choice with no significant consequence. This directly contradicts Mbiti's position — the moral code is binding, and its breach is not a personal option but a community evil."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following scholars stressed that morality in Africa is always seen in a social context?",
+    "options": [
+      "Tempels",
+      "Kwame Gyekye",
+      "J.S. Mbiti",
+      "Asare Opoku"
+    ],
+    "correctAnswer": "Tempels",
+    "correctExplanation": "Tempels made the specific observation that Africans have traditionally been very conscious of the social dimension of morality. He argued that any serious violation of the moral order has social consequences that affect the whole community — making morality fundamentally a social, not just individual, concern.",
+    "explanationOne": "Kwame Gyekye is associated with African Cultural Values and the definition of moral values as social norms. While he discusses the social nature of ethics, the specific argument about morality always being seen in a social context is attributed to Tempels in the source material.",
+    "explanationTwo": "J.S. Mbiti is most closely associated with the maintenance of community solidarity through taboos and moral codes. While his work also reflects the social dimension of morality, the specific stress on morality always being seen in a social context is attributed to Tempels.",
+    "explanationThree": "Asare Opoku wrote West African Traditional Religion and is cited for his quote on community solidarity being maintained by laws, customs, and taboos. He is not the scholar specifically credited with stressing that morality in Africa is always seen in a social context — that is Tempels."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to Nwosu and Kalu, cultural stability depends on:",
+    "options": [
+      "Members allowing their actions to be governed by dominant values and norms",
+      "Members ignoring traditional norms",
+      "Members following political leaders only",
+      "Members following religious rituals only"
+    ],
+    "correctAnswer": "Members allowing their actions to be governed by dominant values and norms",
+    "correctExplanation": "Nwosu and Kalu argue that a cultural group enjoys stability to the extent that its members allow their actions to be governed by the dominant values and norms. The key word is allow — it is a voluntary alignment with shared values that keeps a community stable and functioning.",
+    "explanationOne": "Members ignoring traditional norms is the exact opposite of what Nwosu and Kalu prescribe. Ignoring dominant values and norms is what leads to instability and disorder — cultural stability requires alignment with, not departure from, shared norms.",
+    "explanationTwo": "Members following political leaders only narrows the basis of cultural stability to political authority alone. Nwosu and Kalu speak of dominant values and norms broadly — cultural stability is not reducible to political obedience.",
+    "explanationThree": "Members following religious rituals only similarly narrows the basis of cultural stability to ritual practice alone. While religious practice is part of the value system, Nwosu and Kalu's argument encompasses the full range of dominant values and norms, not just religious rituals."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is considered a virtue in African ethics?",
+    "options": [
+      "Kindness",
+      "Faithfulness",
+      "Compassion",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "All three — kindness, faithfulness, and compassion — appear in Gyekye's list of goods that African societies consider worthwhile. In Akan, kindness is ayemye, faithfulness is nokwaredi, and compassion is mmobrohunu. These are the building blocks of the moral life in African ethics.",
+    "explanationOne": "Kindness alone is insufficient as an answer because the source material confirms all three as virtues simultaneously. Selecting only kindness ignores faithfulness and compassion, which are equally affirmed as Akan moral values.",
+    "explanationTwo": "Faithfulness alone misses the full picture. While it is a genuine and important traditional African virtue expressed as loyalty and reliability, it does not represent the complete set of virtues identified in this question.",
+    "explanationThree": "Compassion alone is incomplete for the same reason. All three values are explicitly listed in Gyekye's African Cultural Values as goods the Akan moral system considers worthwhile — selecting only one misrepresents the breadth of African ethical virtues."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is considered a vice in African ethics?",
+    "options": [
+      "Stealing",
+      "Rape",
+      "Assault",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "The source material specifically lists rape, stealing, murder, assault, slander, and fraud as the behaviours that ethical standards oblige people to refrain from. Stealing, rape, and assault are all explicitly named vices — anti-social acts that African ethics prohibits. All of the above is the only correct answer.",
+    "explanationOne": "Stealing alone is insufficient because the source material groups stealing with rape and assault as part of the same category of prohibited vices. Selecting only one misses the fact that all three are explicitly condemned by African ethical standards.",
+    "explanationTwo": "Rape alone is similarly incomplete. While rape is clearly a vice in African ethics, the source material names it alongside stealing and assault in the same list of prohibited behaviours, making all of the above the accurate answer.",
+    "explanationThree": "Assault alone also misses the full picture. All three — stealing, rape, and assault — are listed in the source material as behaviours that ethics obliges people to refrain from. They are all vices in African traditional ethics."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "In greetings, who greets first when one visits another's house in traditional Ghanaian society?",
+    "options": [
+      "The visitor",
+      "The host",
+      "The elder",
+      "The younger person"
+    ],
+    "correctAnswer": "The visitor",
+    "correctExplanation": "Sarpong explains that greetings in Ghanaian society are about who meets or comes across whom, not about age or status. When you visit someone in their house, you are the one who has come across them — so the visitor greets first. It is a simple but important rule of Ghanaian etiquette.",
+    "explanationOne": "The host receiving a visitor has not gone anywhere or come across anyone — the visitor has come to them. According to the principle that the person who comes across another greets first, it is the visitor, not the host, who initiates the greeting.",
+    "explanationTwo": "The elder does not automatically greet first in Ghanaian society — the principle is about who crosses whose path, not about hierarchical status. Even an elder who is the visitor would be expected to greet the host first under this rule.",
+    "explanationThree": "The younger person does not automatically greet first based on age alone. While young people are expected to be respectful, the rule Sarpong describes is about who comes across whom — and in a visit, that is always the visitor, regardless of age."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is a key purpose of moral values in African society?",
+    "options": [
+      "To build good relationships only",
+      "To promote spirituality only",
+      "To promote social harmony only",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "Moral values serve a triple purpose — they build good relationships, promote spirituality, and promote social harmony. The lecture notes say moral values help in building good relationships in personal, social, and professional lives, and they reflect both character and spirituality. All three purposes are affirmed.",
+    "explanationOne": "Building good relationships alone is too narrow. While it is one genuine purpose of moral values, the source material identifies spirituality and social harmony as equally important purposes. Selecting only relationships understates the full function of moral values.",
+    "explanationTwo": "Promoting spirituality alone similarly understates the role of moral values. Moral values do reflect and promote spirituality in the African context, but they also build relationships and promote social harmony. All three purposes are identified in the source material.",
+    "explanationThree": "Promoting social harmony alone is incomplete. Social harmony is a key goal of African ethics, but it is not the only purpose of moral values. The source material also identifies building good relationships and promoting spirituality as purposes — making all of the above the accurate answer."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is a moral value most associated with generosity in African ethics?",
+    "options": [
+      "Sharing",
+      "Honesty",
+      "Integrity",
+      "Loyalty"
+    ],
+    "correctAnswer": "Sharing",
+    "correctExplanation": "Sharing is defined as the giving of oneself, time, and resources to the community for its welfare — giving according to one's abilities and receiving according to one's needs. It is the most direct expression of generosity in African ethics, promoting unity and a sense of belonging.",
+    "explanationOne": "Honesty is about truthfulness and acting in accordance with truth. While it builds trust and reliability, honesty is not the value most directly associated with generosity. Sharing is the value that most directly expresses generosity in the source material.",
+    "explanationTwo": "Integrity involves always behaving according to one's moral principles — it is about consistency and moral reliability. While a person of integrity may be generous, integrity itself is not defined by generosity. Sharing is the value specifically associated with generous giving.",
+    "explanationThree": "Loyalty is defined as faithfulness to one another, the family, and the community. It enables members to support each other, but loyalty is about commitment and fidelity, not about giving resources and time generously. Sharing is the correct match for generosity."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is a moral value most associated with politeness?",
+    "options": [
+      "Courtesy",
+      "Humility",
+      "Respect",
+      "Integrity"
+    ],
+    "correctAnswer": "Courtesy",
+    "correctExplanation": "Courtesy is literally defined as a polite and pleasant expression towards others. That definition is the textbook answer for politeness. It enables one to treat others with kindness and sensitivity and is directly associated with the polite manner of expressing oneself toward people.",
+    "explanationOne": "Humility involves not boasting of achievements and accepting correction. While humble people tend to be polite, humility is about one's internal disposition and self-regard, not specifically about polite and pleasant expressions toward others — that is courtesy.",
+    "explanationTwo": "Respect involves recognising the rights of others and honouring elders, God, and ancestors. While respectful behaviour overlaps with courtesy, respect is a broader attitude of deference and recognition, not specifically defined as polite and pleasant expression.",
+    "explanationThree": "Integrity is about always behaving according to one's moral principles consistently. It is about moral reliability and consistency, not about the specific quality of polite and pleasant expression toward others that defines courtesy."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which moral value is most associated with truthfulness?",
+    "options": [
+      "Honesty",
+      "Loyalty",
+      "Integrity",
+      "Respect"
+    ],
+    "correctAnswer": "Honesty",
+    "correctExplanation": "Honesty is defined as the practice of telling and acting truthfully. It facilitates mutual trust and makes an individual reliable and trustworthy. Truthfulness is the core defining feature of honesty as a moral value — the direct match in the source material.",
+    "explanationOne": "Loyalty is defined as faithfulness to one another, the family, and the community. While a loyal person may be honest, loyalty is specifically about faithfulness and commitment — not about the practice of telling and acting truthfully that defines honesty.",
+    "explanationTwo": "Integrity involves always behaving according to the moral principles one believes in. It is about consistent moral conduct across situations. While integrity includes honesty, integrity itself is broader and is not specifically defined as the practice of telling and acting truthfully.",
+    "explanationThree": "Respect involves recognising the rights of others and honouring elders, God, and ancestors. While a respectful person may be honest, respect is not defined by truthfulness. Honesty is the value specifically and directly associated with truthfulness in the source material."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which moral value is most associated with faithfulness to family and community?",
+    "options": [
+      "Loyalty",
+      "Humility",
+      "Courtesy",
+      "Hospitality"
+    ],
+    "correctAnswer": "Loyalty",
+    "correctExplanation": "Loyalty is defined as the ability of an individual to be faithful to one another, the family, and the community. It enables members to support, work for, and remain together even in difficult times. Faithfulness to family and community is the direct and explicit definition of loyalty in the source material.",
+    "explanationOne": "Humility is about not boasting of achievements and accepting correction. While a humble person may be loyal, humility is defined by internal disposition and self-regard, not by faithfulness to family and community — that is loyalty.",
+    "explanationTwo": "Courtesy is about polite and pleasant expression toward others. While courteous people contribute to community harmony, courtesy is not defined by faithfulness to family and community. That specific quality belongs to loyalty.",
+    "explanationThree": "Hospitality involves the generous welcome of visitors and strangers through sharing food, drinks, and shelter. While it strengthens community bonds, hospitality is an outward act of generosity, not a commitment of faithfulness to family and community that defines loyalty."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is a moral value associated with humility in African ethics?",
+    "options": [
+      "Not boasting of achievements",
+      "Accepting correction",
+      "Helping others",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "Humility in African ethics covers all three — not boasting of your achievements, being ready to accept correction, and helping others. These three elements together make up what the lecture notes define as humility. When all three components are listed as options, the answer is always all of the above.",
+    "explanationOne": "Not boasting of achievements alone captures only part of what humility means in the source material. While it is one defining feature, humility also encompasses accepting correction and helping others — selecting only this option gives an incomplete picture.",
+    "explanationTwo": "Accepting correction alone is similarly incomplete. It is one of the key characteristics of humility but does not represent the full definition, which also includes not boasting and helping others.",
+    "explanationThree": "Helping others alone does not fully capture humility either. While helping others flows from a humble disposition, the definition of humility in the source material requires all three qualities — not boasting, accepting correction, and helping others — to be fully expressed."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following is a moral value associated with respect in African societies?",
+    "options": [
+      "Recognizing the rights of others",
+      "Honouring God and ancestors",
+      "Honouring the elderly",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "Respect in African ethics is rich and multi-directional. It involves recognising other people's rights and institutions, honouring God, the living dead or ancestors, the elderly, and the physical environment — all to enhance harmonious living. All three options listed are components of respect in the source material.",
+    "explanationOne": "Recognising the rights of others alone captures only one dimension of respect in African ethics. The full definition of respect extends to honouring God, ancestors, and the elderly as well — making all of the above the accurate and complete answer.",
+    "explanationTwo": "Honouring God and ancestors alone is also incomplete. While this spiritual dimension of respect is important, the source material defines respect as encompassing rights recognition, honouring elders, and environmental reverence as well.",
+    "explanationThree": "Honouring the elderly alone misses the other dimensions. Respect in African ethics is broader than intergenerational deference — it includes recognising rights and honouring spiritual powers. All three options together form the complete picture."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following best describes hospitality as a moral value in African ethics?",
+    "options": [
+      "Generosity to visitors and strangers through sharing food, drinks and shelter",
+      "Respecting elders in public gatherings",
+      "Greeting strangers with the right hand",
+      "Performing rituals for community members"
+    ],
+    "correctAnswer": "Generosity to visitors and strangers through sharing food, drinks and shelter",
+    "correctExplanation": "Hospitality is specifically promoted through sharing food, drinks, and shelter with others as a sign of generosity and kindness to visitors and strangers. That full package — food, drinks, shelter, generosity, and kindness to strangers — is the definition given in the source material. Hospitality goes beyond just greeting; it is material generosity.",
+    "explanationOne": "Respecting elders in public gatherings is a form of respect, not hospitality. While both are moral values, they are distinct — respect is about deference and recognition of status, while hospitality is specifically about generous provision for visitors and strangers.",
+    "explanationTwo": "Greeting strangers with the right hand is an aspect of etiquette and respectful greeting practice. While it is related to hospitality in spirit, it does not constitute the full definition of hospitality, which requires generosity through sharing food, drinks, and shelter.",
+    "explanationThree": "Performing rituals for community members is a religious or spiritual practice. While rituals may express communal solidarity, they are not the definition of hospitality as a moral value. Hospitality is specifically about material generosity toward visitors and strangers."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following correctly describes honesty in African ethics?",
+    "options": [
+      "Truthfulness, reliability, and trustworthiness",
+      "Wealth accumulation and fairness",
+      "Political power and status",
+      "Religious ritual observance"
+    ],
+    "correctAnswer": "Truthfulness, reliability, and trustworthiness",
+    "correctExplanation": "Honesty involves telling the truth, acting truthfully, and facilitating mutual trust — making you reliable and trustworthy. All three qualities — truthfulness, reliability, and trustworthiness — flow directly from the definition of honesty in the source material. It is also one of the values community leaders are specifically expected to uphold.",
+    "explanationOne": "Wealth accumulation and fairness introduces economic concepts unrelated to the definition of honesty. Honesty is about truth-telling and trustworthiness, not about how wealth is acquired or distributed.",
+    "explanationTwo": "Political power and status have no connection to the definition of honesty as a moral value. Honesty is about integrity in truth-telling and conduct, not about social or political standing.",
+    "explanationThree": "Religious ritual observance is a form of spiritual practice and devotion. While African ethics is connected to religion, honesty as a moral value is defined by truthfulness, reliability, and trustworthiness — not by ritual observance."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following correctly describes sharing as a moral value?",
+    "options": [
+      "Giving according to abilities and receiving according to needs",
+      "Giving only when there is surplus",
+      "Receiving without giving",
+      "Distributing wealth to chiefs only"
+    ],
+    "correctAnswer": "Giving according to abilities and receiving according to needs",
+    "correctExplanation": "Sharing is defined as giving according to one's abilities and receiving according to one's needs. It is a communal principle where everyone contributes what they can and receives what they need — promoting unity and a sense of belonging in the community.",
+    "explanationOne": "Giving only when there is surplus contradicts the communal spirit of sharing in African ethics. The definition of sharing does not condition giving on having excess — it requires contributing according to one's ability, regardless of surplus.",
+    "explanationTwo": "Receiving without giving is the opposite of sharing as a moral value. Sharing requires both giving and receiving — it is a reciprocal communal practice, not a one-sided act of taking from the community without contributing.",
+    "explanationThree": "Distributing wealth to chiefs only introduces a hierarchical limitation that is absent from the definition of sharing. Sharing in African ethics is communal and egalitarian — it is about giving to and receiving from the whole community according to ability and need, not distributing exclusively to elites."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following correctly describes integrity as a moral value in African ethics?",
+    "options": [
+      "Always behaving according to the moral principles one believes in",
+      "Behaving according to political rules",
+      "Behaving according to religious rituals only",
+      "Behaving according to customs alone"
+    ],
+    "correctAnswer": "Always behaving according to the moral principles one believes in",
+    "correctExplanation": "Integrity is the quality of always behaving according to the moral principles you believe in — not just when it is convenient or when others are watching. The key word is always — consistency is what makes integrity integrity. It promotes respect and trust because others can rely on you.",
+    "explanationOne": "Behaving according to political rules reduces integrity to political compliance. Integrity is about moral principles, not political rules — and political rules may not always align with moral principles. Integrity requires adherence to one's own moral convictions, not to political authority.",
+    "explanationTwo": "Behaving according to religious rituals only narrows integrity to ritual practice. While religion informs African ethics, integrity is broader — it is about consistent moral conduct in all areas of life, not only in religious ritual observance.",
+    "explanationThree": "Behaving according to customs alone also narrows integrity to external social practices. Integrity involves internalised moral principles that guide behaviour consistently — it goes deeper than simply following social customs and extends to one's personal moral convictions."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which of the following words should never be used in Ghanaian society according to Sarpong?",
+    "options": [
+      "Foolish, silly, or stupid",
+      "Elder or chief",
+      "Taboo or custom",
+      "Traditional or cultural"
+    ],
+    "correctAnswer": "Foolish, silly, or stupid",
+    "correctExplanation": "Sarpong is clear on this — words like foolish, silly, and stupid should never be used in Ghanaian society. And calling someone a beast, especially specifying which animal such as goat, sheep, or pig, is an extreme disgrace. These are serious verbal violations of Ghanaian etiquette and moral norms.",
+    "explanationOne": "Elder and chief are terms of respect and status in Ghanaian society. They are titles of honour, not prohibited words. Using these terms appropriately is actually part of respectful social conduct in traditional Ghanaian culture.",
+    "explanationTwo": "Taboo and custom are important cultural and ethical concepts with no negative connotation in Ghanaian society. They are analytical and descriptive terms used to describe social and religious prohibitions and practices — not insults.",
+    "explanationThree": "Traditional and cultural are neutral descriptive terms with no offensive meaning in Ghanaian society. They describe important aspects of social identity and heritage and are not words that Sarpong identifies as prohibited."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to Sarpong, which of the following gestures is considered abusive in Ghanaian society?",
+    "options": [
+      "Pouting the mouth, leaving the thumb standing, and clenching the fingers",
+      "Waving with both hands",
+      "Clapping during a ceremony",
+      "Nodding the head in agreement"
+    ],
+    "correctAnswer": "Pouting the mouth, leaving the thumb standing, and clenching the fingers",
+    "correctExplanation": "Sarpong identified specific non-verbal insults in Ghanaian traditional society — pouting the mouth, leaving one's thumb standing vertically, clenching the fingers, and winking the eyes in a special way. These gestures are considered more abusive than words, demonstrating that body language carries serious moral weight.",
+    "explanationOne": "Waving with both hands is generally a friendly and welcoming gesture in most cultural contexts, including Ghana. It is not identified by Sarpong as an abusive non-verbal act — it signals openness and greeting, not insult.",
+    "explanationTwo": "Clapping during a ceremony is a form of appreciation and participation in communal events. It is a socially acceptable and often encouraged behaviour, not an abusive gesture in Ghanaian cultural etiquette.",
+    "explanationThree": "Nodding the head in agreement is a universal gesture of affirmation and acknowledgment. It is a polite and respectful non-verbal communication — not an abusive act in Ghanaian traditional society."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "The Latin word 'sinister' refers to which hand?",
+    "options": [
+      "Left hand",
+      "Right hand",
+      "Both hands",
+      "Neither hand"
+    ],
+    "correctAnswer": "Left hand",
+    "correctExplanation": "Sarpong uses Latin to explain hand associations — sinister means left, while dexter means right, from which we get the English word dexterity. In many cultures including Ghana, the left is associated with negativity. The English word sinister now means evil — reflecting how the left has historically been viewed as the problematic side.",
+    "explanationOne": "Right hand is referred to by the Latin word dexter, not sinister. Dexter is associated with skill, agility, and propriety — the positive side. Sinister specifically means left, which carries negative connotations in this cultural and linguistic tradition.",
+    "explanationTwo": "Both hands is incorrect — sinister is a specific directional term referring only to the left side. Latin used distinct words for each hand: sinister for left and dexter for right, with clear cultural associations attached to each.",
+    "explanationThree": "Neither hand is incorrect — sinister is a real and specific Latin term that directly translates to left. It is not a vague or non-referential term but a precise directional word with well-documented cultural associations."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which scholar wrote the book 'African Religions and Philosophy'?",
+    "options": [
+      "J.S. Mbiti",
+      "Kwame Gyekye",
+      "Asare Opoku",
+      "P.K. Sarpong"
+    ],
+    "correctAnswer": "J.S. Mbiti",
+    "correctExplanation": "J.S. Mbiti is the author of African Religions and Philosophy published by Heinemann in London in 1969. It is one of the most cited texts in AFS 161 and is the source of his famous arguments about laws, customs, taboos, and moral codes maintaining community solidarity.",
+    "explanationOne": "Kwame Gyekye wrote African Cultural Values: An Introduction. While he is a major scholar in this course, his key text is African Cultural Values, not African Religions and Philosophy. These two scholars and their texts should not be confused.",
+    "explanationTwo": "Asare Opoku wrote West African Traditional Religion. He is cited for arguments about community solidarity being maintained by laws, customs, and taboos, but his specific text is different from Mbiti's African Religions and Philosophy.",
+    "explanationThree": "P.K. Sarpong wrote Ghana in Retrospect: Some Aspects of Ghanaian Culture. He is the scholar associated with Ghanaian etiquette, hand customs, greetings, and abusive gestures — not the author of African Religions and Philosophy."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which scholar wrote 'African Cultural Values: An Introduction'?",
+    "options": [
+      "Kwame Gyekye",
+      "J.S. Mbiti",
+      "Asare Opoku",
+      "Tempels"
+    ],
+    "correctAnswer": "Kwame Gyekye",
+    "correctExplanation": "Kwame Gyekye wrote African Cultural Values: An Introduction published by Sankofa Publishing Company in Accra in 1996. It is in this work that he describes moral values as social rules and norms intended to guide conduct and lists the Akan goods such as kindness, faithfulness, and compassion.",
+    "explanationOne": "J.S. Mbiti wrote African Religions and Philosophy, not African Cultural Values. While both are major texts in AFS 161, they are by different scholars with different primary contributions. Mbiti focuses on religion and moral codes; Gyekye focuses on cultural values and moral philosophy.",
+    "explanationTwo": "Asare Opoku wrote West African Traditional Religion. He is not the author of African Cultural Values. His contribution to the course centres on community solidarity and traditional religion in West Africa.",
+    "explanationThree": "Tempels was a Belgian missionary who wrote Bantu Philosophy, which introduced the concept of vital force in African thought. He is not the author of African Cultural Values — that work belongs to Kwame Gyekye."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which scholar wrote 'West African Traditional Religion'?",
+    "options": [
+      "K.A. Asare Opoku",
+      "J.S. Mbiti",
+      "Kwame Gyekye",
+      "P.K. Sarpong"
+    ],
+    "correctAnswer": "K.A. Asare Opoku",
+    "correctExplanation": "K.A. Opoku wrote West African Traditional Religion published by FEP International in Singapore in 1978. His famous line about how the solidarity of the community is maintained by laws, customs, taboos, and set forms of behaviour comes from this book. Opoku equals West African Traditional Religion.",
+    "explanationOne": "J.S. Mbiti wrote African Religions and Philosophy. While Mbiti also discusses community solidarity and moral codes, his text is different from Opoku's West African Traditional Religion. The two scholars have complementary but distinct contributions.",
+    "explanationTwo": "Kwame Gyekye wrote African Cultural Values. He is associated with moral values as social norms and Akan ethical goods. His work is distinct from Opoku's, which focuses specifically on West African traditional religion.",
+    "explanationThree": "P.K. Sarpong wrote Ghana in Retrospect. He is the scholar cited for Ghanaian cultural etiquette, hand customs, and abusive gestures — not for West African traditional religion. His focus is specifically on Ghanaian cultural practices."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "Which scholar wrote 'Ghana in Retrospect: Some Aspects of Ghanaian Culture'?",
+    "options": [
+      "P.K. Sarpong",
+      "Kwame Gyekye",
+      "J.S. Mbiti",
+      "Asare Opoku"
+    ],
+    "correctAnswer": "P.K. Sarpong",
+    "correctExplanation": "P.K. Sarpong wrote Ghana in Retrospect: Some Aspects of Ghanaian Culture published by Ghana Publishing Corporation in Tema in 1974. He is the scholar cited for insights on Ghanaian etiquette — abusive gestures, hand customs, greeting protocols, and verbal insults that violate cultural norms.",
+    "explanationOne": "Kwame Gyekye wrote African Cultural Values. While he also addresses Ghanaian and Akan culture, his specific text is about cultural values broadly, not a retrospective examination of Ghanaian cultural aspects. Sarpong is the scholar associated with Ghana in Retrospect.",
+    "explanationTwo": "J.S. Mbiti wrote African Religions and Philosophy. His focus is on African religious thought and the moral codes that maintain community solidarity — not a specific examination of Ghanaian cultural etiquette as found in Sarpong's work.",
+    "explanationThree": "Asare Opoku wrote West African Traditional Religion. His focus is on religious traditions across West Africa — not the specific Ghanaian cultural practices, etiquette, and gestural norms that Sarpong addresses in Ghana in Retrospect."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "What does the Latin word 'dexter' mean?",
+    "options": [
+      "Right hand",
+      "Left hand",
+      "Both hands",
+      "Skill and talent"
+    ],
+    "correctAnswer": "Right hand",
+    "correctExplanation": "Sarpong uses Latin to explain hand preference — dexter means right, and from it we get the English word dexterity, meaning skill or agility. The right hand is associated with propriety, skill, and respect across many cultures, which is why you always use your right hand to greet, give, and receive in Ghana.",
+    "explanationOne": "Left hand is referred to by the Latin word sinister, not dexter. The two Latin words are opposites — dexter for right and sinister for left. Confusing them is a common error, but the course material is clear on this distinction.",
+    "explanationTwo": "Both hands is incorrect — dexter is a specific term referring only to the right side. Latin maintained separate vocabulary for each hand with distinct cultural meanings: dexter for right and sinister for left.",
+    "explanationThree": "Skill and talent is actually derived from dexter through the English word dexterity, but it is not the primary translation of dexter itself. The direct meaning of dexter is right hand — dexterity is a secondary English derivation from the positive associations of the right hand."
+  },
+  {
+    "courseCode": "AFS 161",
+    "courseName": "Ethics In Traditional African Society",
+    "question": "According to the lecture notes, moral values reflect an individual's character and what else?",
+    "options": [
+      "Spirituality",
+      "Wealth",
+      "Political influence",
+      "Educational background"
+    ],
+    "correctAnswer": "Spirituality",
+    "correctExplanation": "The lecture notes are explicit — moral values reflect an individual's character and spirituality. This makes perfect sense in the African context where ethics is deeply tied to religion and the spiritual dimension of life. Your moral values reveal not just who you are in character but also your spiritual standing within the community.",
+    "explanationOne": "Wealth is not identified in the source material as what moral values reflect alongside character. In African ethics, moral standing is not measured by material wealth — it is measured by character and spirituality. Wealth may even be morally suspect if not shared generously.",
+    "explanationTwo": "Political influence is not identified as what moral values reflect. Political authority and moral character are separate things in the source material — a person can have political power without moral values, and moral values are not defined by political standing.",
+    "explanationThree": "Educational background is a modern concept not identified in the source material as what moral values reflect. Traditional African ethics is not contingent on formal education — it is about character formation through communal moral training, not academic credentials."
+  }
+]

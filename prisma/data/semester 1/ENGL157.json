@@ -1,0 +1,2402 @@
+[
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "We are going to take ................. for lunch today.",
+    "options": [
+      "fish",
+      "plenty fish",
+      "many fishes",
+      "fishes"
+    ],
+    "correctAnswer": "fish",
+    "correctExplanation": "'Fish' is the correct uncountable/collective noun used here. When referring to fish as food, it is treated as an uncountable noun and needs no article or quantifier in this context.",
+    "explanationOne": "'Plenty fish' is incorrect because 'plenty' must be followed by 'of' when used before a noun (e.g., 'plenty of fish'), and even then it would be informal usage.",
+    "explanationTwo": "'Many fishes' is incorrect because 'many' is used with countable nouns, and 'fishes' as a plural is only used when referring to different species of fish, not food.",
+    "explanationThree": "'Fishes' is incorrect in this context. While 'fishes' can refer to multiple species, it is not appropriate when talking about fish as a meal."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "They have not given us enough .................",
+    "options": [
+      "equipment",
+      "equipments",
+      "of equipments",
+      "of equipment"
+    ],
+    "correctAnswer": "equipment",
+    "correctExplanation": "'Equipment' is an uncountable noun in English and does not take a plural form. 'Enough' is correctly used directly before an uncountable noun.",
+    "explanationOne": "'Equipments' is incorrect because 'equipment' is a mass/uncountable noun and cannot be pluralized with an '-s' suffix.",
+    "explanationTwo": "'Of equipments' is doubly wrong — it incorrectly adds 'of' after 'enough' and also pluralizes an uncountable noun.",
+    "explanationThree": "'Of equipment' is incorrect because 'enough' does not require the preposition 'of' directly before a noun. 'Enough equipment' is the correct construction."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "To tell you ................. I don't know the answer.",
+    "options": [
+      "a truth",
+      "the truth",
+      "truth",
+      "true"
+    ],
+    "correctAnswer": "the truth",
+    "correctExplanation": "'The truth' is correct here because 'to tell you the truth' is a fixed idiomatic expression in English used to introduce an honest statement. The definite article 'the' is required.",
+    "explanationOne": "'A truth' is incorrect because the idiom specifically uses the definite article 'the'. Using 'a' changes the meaning entirely and is not standard usage.",
+    "explanationTwo": "'Truth' without an article is grammatically awkward in this idiomatic phrase. The definite article 'the' is obligatory in this expression.",
+    "explanationThree": "'True' is an adjective, not a noun, so it cannot fit grammatically in the slot where a noun phrase is required after 'tell you'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Our history teacher has given us ................. to prepare for tomorrow's lesson.",
+    "options": [
+      "a work",
+      "some work",
+      "work",
+      "short works"
+    ],
+    "correctAnswer": "some work",
+    "correctExplanation": "'Some work' is correct because 'work' in the sense of tasks or assignments is an uncountable noun. 'Some' is the appropriate quantifier to use with uncountable nouns in affirmative sentences.",
+    "explanationOne": "'A work' is incorrect in this context. While 'a work' can refer to a literary or artistic piece (e.g., a work of art), it doesn't fit the meaning of homework or assignments.",
+    "explanationTwo": "'Work' alone without 'some' is grammatically possible but less natural here. 'Some work' better conveys the idea of an unspecified amount of tasks given.",
+    "explanationThree": "'Short works' incorrectly treats 'work' as a countable noun. In the context of assignments, 'work' remains uncountable and should not be pluralized."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The seven contestants shook hands with .................",
+    "options": [
+      "one another",
+      "themselves",
+      "another",
+      "each other"
+    ],
+    "correctAnswer": "one another",
+    "correctExplanation": "'One another' is correct because it is the reciprocal pronoun used when more than two people or things are involved. Since there are seven contestants, 'one another' is the grammatically precise choice.",
+    "explanationOne": "'Themselves' is a reflexive pronoun indicating that the subject performs the action on itself, which does not convey the reciprocal meaning of handshaking between individuals.",
+    "explanationTwo": "'Another' is a determiner/pronoun meaning 'a different one' and does not function as a reciprocal pronoun in this context.",
+    "explanationThree": "'Each other' is a reciprocal pronoun typically used when only two people or things are involved. With seven contestants, 'one another' is the more precise and preferred choice."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The cobra shed off ................. old skin.",
+    "options": [
+      "it's",
+      "its",
+      "'tis",
+      "it"
+    ],
+    "correctAnswer": "its",
+    "correctExplanation": "'Its' is the possessive pronoun for third-person singular neuter, used to show that the skin belongs to the cobra. No apostrophe is needed for the possessive form of 'it'.",
+    "explanationOne": "'It's' is a contraction of 'it is' or 'it has', not a possessive pronoun. Using it here would produce the nonsensical sentence 'the cobra shed off it is old skin'.",
+    "explanationTwo": "\"'Tis\" is an archaic or poetic contraction of 'it is' and is completely inappropriate in a modern grammatical context such as this.",
+    "explanationThree": "'It' is a subject/object pronoun and cannot function as a possessive determiner before a noun like 'old skin'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "After the settlement, the man and the wife embraced .................",
+    "options": [
+      "each other",
+      "one other",
+      "themselves",
+      "each another"
+    ],
+    "correctAnswer": "each other",
+    "correctExplanation": "'Each other' is the correct reciprocal pronoun when exactly two people are involved. Since the man and the wife (two people) embraced, 'each other' is the grammatically precise choice.",
+    "explanationOne": "'One other' is not a standard English reciprocal pronoun and is grammatically incorrect in this context.",
+    "explanationTwo": "'Themselves' is a reflexive pronoun implying the subject acts on itself, not on each other. It does not convey the mutual action of embracing between two people.",
+    "explanationThree": "'Each another' is not a recognized construction in English. Reciprocal pronouns are either 'each other' (two) or 'one another' (more than two)."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All ................. she wanted was her peace of mind.",
+    "options": [
+      "what",
+      "that",
+      "which",
+      "this"
+    ],
+    "correctAnswer": "that",
+    "correctExplanation": "'All that she wanted' is the correct construction. When 'all' is used as a pronoun or determiner in a restrictive clause, it is followed by 'that', not 'what' or 'which'.",
+    "explanationOne": "'What' is incorrect here because 'all what' is a non-standard construction. 'What' already implies 'the thing that', making it redundant after 'all'.",
+    "explanationTwo": "'Which' introduces a non-restrictive relative clause and is not appropriate after 'all' in this type of sentence structure.",
+    "explanationThree": "'This' is a demonstrative pronoun/determiner and cannot introduce a relative clause. It would make the sentence grammatically incomplete and illogical."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The programme was a failure, ................. of the guests came.",
+    "options": [
+      "many",
+      "any",
+      "a few",
+      "few"
+    ],
+    "correctAnswer": "few",
+    "correctExplanation": "'Few' without an article conveys a negative connotation, meaning 'not many' or 'hardly any'. This fits the context since the programme was described as a failure, meaning very little attendance.",
+    "explanationOne": "'Many' would imply a large number of guests came, which contradicts the statement that the programme was a failure.",
+    "explanationTwo": "'Any' is typically used in questions and negative sentences; it doesn't naturally fit an affirmative clause to explain why the programme failed.",
+    "explanationThree": "'A few' has a positive connotation, meaning 'some' or 'a small but sufficient number'. This would not support the claim that the programme was a failure."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "To avoid trouble, it is best to say very ................. about the case.",
+    "options": [
+      "much",
+      "little",
+      "least",
+      "few"
+    ],
+    "correctAnswer": "little",
+    "correctExplanation": "'Little' is the correct choice because it is used with uncountable nouns. 'Say' involves speech/information, which is uncountable, and 'little' here means 'not much' — appropriate for the advisory context.",
+    "explanationOne": "'Much' would mean 'say a lot', which is the opposite of what the sentence advises. It contradicts the meaning of avoiding trouble by limiting speech.",
+    "explanationTwo": "'Least' is a superlative and would require the structure 'the least', but even then it doesn't fit as naturally as 'little' in this adverbial context after 'very'.",
+    "explanationThree": "'Few' is used with countable nouns, but 'what is said' (speech/information) is uncountable. Therefore 'few' is grammatically incorrect here."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "There was ................. debate in Parliament before the law was passed.",
+    "options": [
+      "lesser",
+      "many",
+      "few",
+      "much"
+    ],
+    "correctAnswer": "much",
+    "correctExplanation": "'Much' is the correct quantifier for uncountable nouns in positive statements. 'Debate' is an uncountable noun in this context, so 'much' is the appropriate choice.",
+    "explanationOne": "'Lesser' is a comparative adjective meaning 'smaller in importance or amount' and is not used as a standalone quantifier before a noun in this structure.",
+    "explanationTwo": "'Many' is used with countable nouns. 'Debate' used here is uncountable (referring to the activity of debating), so 'many' is grammatically incorrect.",
+    "explanationThree": "'Few' also applies only to countable nouns and is therefore inappropriate for the uncountable noun 'debate' in this sentence."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "................. who is caught will be punished.",
+    "options": [
+      "Someone",
+      "Anyone",
+      "Everyone",
+      "Somebody"
+    ],
+    "correctAnswer": "Anyone",
+    "correctExplanation": "'Anyone' is correct because it is used in conditional or general statements to mean 'any person at all'. The clause 'who is caught' is a conditional element, making 'anyone' the most precise and natural fit.",
+    "explanationOne": "'Someone' refers to a specific but unidentified person and is typically used in affirmative contexts, not open conditional statements like this one.",
+    "explanationTwo": "'Everyone' means 'all people' and would imply that all people will be caught and punished, which changes the conditional meaning of the sentence.",
+    "explanationThree": "'Somebody' is similar to 'someone' and refers to an unspecified individual in positive contexts. It does not carry the open, conditional sense that 'anyone' conveys."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The ................. of work on Akan usage has been stored in this room.",
+    "options": [
+      "corps",
+      "corpus",
+      "corpse",
+      "copse"
+    ],
+    "correctAnswer": "corpus",
+    "correctExplanation": "'Corpus' refers to a large collection of written or spoken texts used for linguistic study. In the context of a body of work on Akan language usage, 'corpus' is the precise academic term.",
+    "explanationOne": "'Corps' refers to a military unit or organized group of people (e.g., the press corps), not a body of written work or linguistic material.",
+    "explanationTwo": "'Corpse' refers to a dead body. It has no linguistic or academic meaning and is entirely inappropriate in this context.",
+    "explanationThree": "'Copse' refers to a thicket or small group of trees and has nothing to do with academic or linguistic collections of work."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Christiana has two cars; ................. does she prefer?",
+    "options": [
+      "which",
+      "whom",
+      "what",
+      "who"
+    ],
+    "correctAnswer": "which",
+    "correctExplanation": "'Which' is the correct interrogative pronoun when choosing between a limited, defined set of options. Since Christiana has exactly two cars, 'which' is the appropriate word to ask about her preference.",
+    "explanationOne": "'Whom' is an object pronoun used to refer to people, not things like cars. It is completely inappropriate in this context.",
+    "explanationTwo": "'What' is used when the range of choices is open or unlimited. Since Christiana has only two cars (a defined set), 'which' is preferred over 'what'.",
+    "explanationThree": "'Who' is a subject pronoun referring to people. Cars are not people, so 'who' is grammatically incorrect here."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The woman refused to sell me ................. kerosene.",
+    "options": [
+      "some",
+      "little",
+      "any",
+      "plenty"
+    ],
+    "correctAnswer": "any",
+    "correctExplanation": "'Any' is the correct choice because the sentence is negative ('refused to sell'). In negative sentences, 'any' replaces 'some' to refer to an unspecified amount of something.",
+    "explanationOne": "'Some' is used in affirmative sentences and polite requests. In a negative context like 'refused to sell', 'some' is grammatically incorrect.",
+    "explanationTwo": "'Little' implies a small but existing amount, which contradicts the total refusal implied by 'refused to sell me'. It doesn't work in negative constructions this way.",
+    "explanationThree": "'Plenty' is informal and means a large amount. It cannot be used in negative constructions and is grammatically incorrect here."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Although Edem and Adzo have the same parents, they ................. have different talents for sports.",
+    "options": [
+      "all",
+      "each",
+      "either",
+      "both"
+    ],
+    "correctAnswer": "both",
+    "correctExplanation": "'Both' is used to refer to two people or things together. Since Edem and Adzo are two individuals being discussed together as having different talents, 'both' is the correct choice.",
+    "explanationOne": "'All' is used for three or more items or people. Since only two individuals (Edem and Adzo) are mentioned, 'all' is inappropriate.",
+    "explanationTwo": "'Each' refers to individuals separately and one by one, not together. The sentence emphasizes a shared characteristic of both people considered jointly.",
+    "explanationThree": "'Either' typically refers to one or the other of two options, not both together. It does not convey the joint meaning required here."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "................. have been friends for years.",
+    "options": [
+      "She and I",
+      "He and her",
+      "I and her",
+      "him and I"
+    ],
+    "correctAnswer": "She and I",
+    "correctExplanation": "'She and I' is correct because both pronouns are in the subject case (nominative), which is required when they function as the subject of the sentence. It is also conventional to place the first-person pronoun last.",
+    "explanationOne": "'He and her' mixes subject ('He') and object ('her') pronouns. Since the pronoun is the subject of the sentence, both must be in the subject case.",
+    "explanationTwo": "'I and her' pairs a subject pronoun with an object pronoun, which is incorrect. Additionally, placing 'I' first is considered impolite by convention.",
+    "explanationThree": "'Him and I' pairs an object pronoun ('him') with a subject pronoun ('I'), making it grammatically incorrect for the subject position of the sentence."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "I am sure this is ................. house.",
+    "options": [
+      "Kwame's and Kofi's",
+      "Kwame and Kofi's",
+      "Kwame and Kofi",
+      "Kwame's and Kofi"
+    ],
+    "correctAnswer": "Kwame and Kofi's",
+    "correctExplanation": "When two or more people jointly own one thing, the apostrophe-s is added only to the last name. Since the house is jointly owned, 'Kwame and Kofi's' is the correct possessive form.",
+    "explanationOne": "'Kwame's and Kofi's' implies separate ownership — that each person owns a different house. This contradicts the sentence which refers to one shared house.",
+    "explanationTwo": "'Kwame and Kofi' without any possessive marker is grammatically incomplete and does not indicate ownership of the house.",
+    "explanationThree": "'Kwame's and Kofi' incorrectly adds the possessive only to the first name and omits it from the second, creating an inconsistent and ungrammatical structure."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The United Nations Seminar was represented by all ................. of member countries.",
+    "options": [
+      "head of states",
+      "heads of state",
+      "heads of states",
+      "head of state"
+    ],
+    "correctAnswer": "heads of state",
+    "correctExplanation": "The correct plural of 'head of state' is 'heads of state'. In compound nouns with a principal noun and a modifier, only the principal noun (head) is pluralized, not the modifier (state).",
+    "explanationOne": "'Head of states' incorrectly pluralizes the modifier 'states' instead of the principal noun 'head'. Only the main noun should take the plural form.",
+    "explanationTwo": "'Heads of states' doubly errs by pluralizing both 'heads' and 'states'. Only the main noun 'head' takes the plural suffix.",
+    "explanationThree": "'Head of state' is the singular form. Since all member countries were represented, the plural 'heads of state' is required."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Justice Ike was the Chairman of ................. judicial body appointed by the government.",
+    "options": [
+      "the three-men",
+      "the three-man's",
+      "the three-man",
+      "the three-man's"
+    ],
+    "correctAnswer": "the three-man",
+    "correctExplanation": "When a number is used as a compound modifier (hyphenated) before a noun, the noun in the modifier remains singular. 'Three-man' correctly modifies 'judicial body' as a compound adjective.",
+    "explanationOne": "'The three-men' incorrectly pluralizes 'men' in a compound modifier. Compound adjectives before a noun are always singular (e.g., 'a two-car garage', not 'a two-cars garage').",
+    "explanationTwo": "'The three-man's' incorrectly adds a possessive apostrophe. The construction needed here is a compound modifier, not a possessive form.",
+    "explanationThree": "The repeated option 'the three-man's' is the same incorrect possessive construction and remains wrong for the same reason — no possessive is needed here."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The meeting was attended by .................",
+    "options": [
+      "governor generals",
+      "governors generals",
+      "governors general",
+      "governor general"
+    ],
+    "correctAnswer": "governors general",
+    "correctExplanation": "In compound titles where an adjective follows the main noun, the main noun ('governors') is pluralized, not the adjective ('general'). This follows the rule for pluralizing compound nouns with postpositive adjectives.",
+    "explanationOne": "'Governor generals' incorrectly pluralizes the adjective 'generals' instead of the principal noun 'governor'.",
+    "explanationTwo": "'Governors generals' incorrectly pluralizes both elements of the compound title. Only the main noun should be pluralized.",
+    "explanationThree": "'Governor general' is the singular form. Since the meeting was attended by multiple such officials, the plural 'governors general' is required."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Araba wanted to know for ................. convenience the meeting had been fixed.",
+    "options": [
+      "which",
+      "who",
+      "who's",
+      "whose"
+    ],
+    "correctAnswer": "whose",
+    "correctExplanation": "'Whose' is the possessive form of 'who' and is used here to ask about ownership or benefit — specifically, for whose convenience the meeting was arranged. It correctly modifies the noun 'convenience'.",
+    "explanationOne": "'Which' is used to select between defined alternatives, not to indicate possession. It cannot precede the noun 'convenience' in a possessive sense.",
+    "explanationTwo": "'Who' is a subject pronoun and cannot function as a possessive determiner before a noun like 'convenience'.",
+    "explanationThree": "'Who's' is a contraction of 'who is' or 'who has', not a possessive. Using it here would produce the grammatically incorrect 'for who is convenience'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Washington is .................",
+    "options": [
+      "the United State's capital",
+      "the capital of the United States'",
+      "the United States capital",
+      "the capital of the United States"
+    ],
+    "correctAnswer": "the capital of the United States",
+    "correctExplanation": "The correct and standard phrasing uses the 'of' construction for ownership involving proper nouns like country names. 'The capital of the United States' is grammatically clean and avoids awkward apostrophe use.",
+    "explanationOne": "'The United State's capital' is wrong on two counts: 'United States' is already plural and should not be written as 'United State', and the possessive apostrophe is misplaced.",
+    "explanationTwo": "'The capital of the United States'' places the apostrophe after 'States', which would imply the capital belongs to multiple 'United States', which is grammatically illogical.",
+    "explanationThree": "'The United States capital' without an apostrophe or 'of' is technically understandable but lacks the possessive marker needed for correct formal grammar."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "During the interview, the candidates made signals to .................",
+    "options": [
+      "one another",
+      "oneself",
+      "theirselves",
+      "themselves"
+    ],
+    "correctAnswer": "one another",
+    "correctExplanation": "'One another' is the correct reciprocal pronoun for three or more people acting mutually. Since 'candidates' is plural and implies multiple people, 'one another' correctly indicates mutual signaling among them.",
+    "explanationOne": "'Oneself' is a reflexive pronoun for the indefinite 'one' and is not appropriate when referring to a group of specific individuals like candidates.",
+    "explanationTwo": "'Theirselves' is not a standard English word. The correct reflexive form for 'they/them' is 'themselves', not 'theirselves'.",
+    "explanationThree": "'Themselves' is a reflexive pronoun indicating the subject acts on itself. It does not convey the reciprocal meaning (signaling to each other) that the sentence requires."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The ................. girl wore no make-up.",
+    "options": [
+      "Chinese beautiful young",
+      "young Chinese beautiful",
+      "beautiful young Chinese",
+      "beautiful Chinese young"
+    ],
+    "correctAnswer": "beautiful young Chinese",
+    "correctExplanation": "English follows a strict adjective order: Opinion → Size → Age → Shape → Color → Origin/Nationality → Material. 'Beautiful' (opinion), 'young' (age), and 'Chinese' (origin) follow this rule correctly.",
+    "explanationOne": "'Chinese beautiful young' violates adjective order by placing origin before opinion and age, which is non-standard in English.",
+    "explanationTwo": "'Young Chinese beautiful' is also incorrect as it places age before origin and then puts opinion last, which breaks the conventional adjective sequence.",
+    "explanationThree": "'Beautiful Chinese young' puts origin (Chinese) between opinion and age, violating the required order of opinion → age → origin."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The businessman was arraigned for ................. tax.",
+    "options": [
+      "jumping",
+      "escaping",
+      "evading",
+      "delaying"
+    ],
+    "correctAnswer": "evading",
+    "correctExplanation": "'Evading tax' or 'tax evasion' is the standard legal and idiomatic expression for illegally avoiding the payment of taxes. It is the only option that collocates correctly with 'tax' in a legal context.",
+    "explanationOne": "'Jumping tax' is not a recognized expression in English. 'Jumping' does not collocate with 'tax' in any legal or standard usage.",
+    "explanationTwo": "'Escaping tax' is not the established collocation. While 'escape' can sometimes be used loosely, the correct legal term is 'evading'.",
+    "explanationThree": "'Delaying tax' refers to postponing payment, which is different from the illegal act of evasion. It also does not form a standard legal expression."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The fishermen ................. their boats up the beach.",
+    "options": [
+      "hall",
+      "hale",
+      "haul",
+      "howl"
+    ],
+    "correctAnswer": "haul",
+    "correctExplanation": "'Haul' means to pull or drag something with force, which is precisely the action of pulling boats up a beach. It is the correct verb in this nautical context.",
+    "explanationOne": "'Hall' is a noun referring to a corridor or large room. It cannot function as a verb meaning to pull or drag.",
+    "explanationTwo": "'Hale' means to drag someone forcibly, often in a legal context (e.g., 'haled into court'). It is not the standard term for dragging boats and is archaic in general use.",
+    "explanationThree": "'Howl' means to make a loud wailing sound, like a wolf. It has nothing to do with physically moving boats up a beach."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All vehicles without insurance policies were ................. by the police.",
+    "options": [
+      "caught",
+      "collected",
+      "impounded",
+      "taken"
+    ],
+    "correctAnswer": "impounded",
+    "correctExplanation": "'Impounded' is the precise legal and official term meaning vehicles were seized and held by authorities. It is the standard word used when police officially confiscate property.",
+    "explanationOne": "'Caught' is used for people or animals, not inanimate objects like vehicles. It does not collocate with vehicles in an official seizure context.",
+    "explanationTwo": "'Collected' implies a routine or voluntary gathering, not an official legal seizure by law enforcement authorities.",
+    "explanationThree": "'Taken' is too vague and informal. While grammatically possible, it lacks the legal precision of 'impounded', which specifically refers to official confiscation."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The secretary was asked to ................. a meeting to deliberate on departmental issues.",
+    "options": [
+      "convey",
+      "convene",
+      "convince",
+      "canvas"
+    ],
+    "correctAnswer": "convene",
+    "correctExplanation": "'Convene' means to call or arrange for a formal meeting or assembly to take place. It is the correct and precise word for officially organizing a meeting.",
+    "explanationOne": "'Convey' means to communicate or transport something. While it relates to communication, it does not mean to organize or call a meeting.",
+    "explanationTwo": "'Convince' means to persuade someone to believe something or do something. It has no meaning related to organizing or scheduling a meeting.",
+    "explanationThree": "'Canvas' (or 'canvass') means to seek opinions or votes by going to people. It is unrelated to organizing or formally calling a meeting."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The prisoners were asked to conform ................. the prison's regulations.",
+    "options": [
+      "to",
+      "with",
+      "by",
+      "in"
+    ],
+    "correctAnswer": "to",
+    "correctExplanation": "The verb 'conform' collocates with the preposition 'to' in standard English. 'Conform to' means to comply with or act in accordance with rules or standards.",
+    "explanationOne": "'Conform with' is sometimes used informally, but 'conform to' is the grammatically standard and more widely accepted collocation in formal contexts.",
+    "explanationTwo": "'Conform by' is not a recognized collocation in English grammar and is therefore incorrect.",
+    "explanationThree": "'Conform in' is also not a standard prepositional collocation with 'conform'. It does not follow English grammar conventions."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "If the boy works hard he ................. rewarded.",
+    "options": [
+      "would be",
+      "will be",
+      "will been",
+      "would being"
+    ],
+    "correctAnswer": "will be",
+    "correctExplanation": "This is a first conditional sentence (real and possible condition). The structure is: 'If + present simple, ... will + base verb'. 'Will be' correctly forms the future passive in the result clause.",
+    "explanationOne": "'Would be' is used in second conditional sentences (unreal or hypothetical situations), not in first conditionals where the condition is genuinely possible.",
+    "explanationTwo": "'Will been' is grammatically incorrect. The correct auxiliary construction requires 'will be', not 'will been', which is not a valid verb form.",
+    "explanationThree": "'Would being' is not a grammatical verb form at all. It incorrectly combines a modal with a present participle without a proper auxiliary structure."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "This is the man ................. sold the car to my father.",
+    "options": [
+      "whom",
+      "who",
+      "which",
+      "whose"
+    ],
+    "correctAnswer": "who",
+    "correctExplanation": "'Who' is the correct relative pronoun for people in the subject position of a relative clause. Here, 'who' is the subject of the verb 'sold', so the subject case is required.",
+    "explanationOne": "'Whom' is the object form of 'who' and is used when the pronoun is the object of a verb or preposition, not the subject. Since the pronoun is the subject of 'sold', 'whom' is incorrect.",
+    "explanationTwo": "'Which' is a relative pronoun used for things and animals, not for people. Since 'man' is a person, 'who' is the correct pronoun.",
+    "explanationThree": "'Whose' is the possessive form of 'who', used to indicate belonging. It cannot function as a subject pronoun to introduce a clause about an action performed."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The teacher ................. we talked to teaches in my school.",
+    "options": [
+      "who",
+      "whom",
+      "to whom",
+      "whom with"
+    ],
+    "correctAnswer": "whom",
+    "correctExplanation": "'Whom' is the correct object-case relative pronoun. In the clause 'we talked to [pronoun]', the pronoun is the object of the preposition 'to', so the object form 'whom' is required.",
+    "explanationOne": "'Who' is the subject-case pronoun and would be incorrect here since the pronoun functions as the object of the preposition 'to' in the relative clause.",
+    "explanationTwo": "'To whom' would be correct in formal writing if the preposition were fronted ('the teacher to whom we talked'), but since 'to' is already at the end of the clause, placing it again would be redundant.",
+    "explanationThree": "'Whom with' is not a grammatical construction. Prepositions must precede 'whom' or follow the verb — 'whom with' in this order does not conform to English grammar."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Neither the teacher nor the student ................. the thief.",
+    "options": [
+      "have seen",
+      "see",
+      "seen",
+      "has seen"
+    ],
+    "correctAnswer": "has seen",
+    "correctExplanation": "With 'neither...nor', the verb agrees with the noun closest to it (the student), which is singular. The present perfect 'has seen' is also contextually appropriate given the implied relevance to the present.",
+    "explanationOne": "'Have seen' would be correct if the subject were plural, but since 'the student' (the nearest noun) is singular, 'has seen' is the correct form.",
+    "explanationTwo": "'See' is the simple present base form, which does not convey the perfect aspect implied by the context. Subject-verb agreement with the singular nearest noun also rules this out.",
+    "explanationThree": "'Seen' is a past participle and cannot stand alone as a finite verb. It must be accompanied by an auxiliary such as 'has' or 'have' to form a complete verb phrase."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Each man or woman ................. the weekly dues.",
+    "options": [
+      "are paying",
+      "pay",
+      "pays",
+      "have paid"
+    ],
+    "correctAnswer": "pays",
+    "correctExplanation": "'Each' always takes a singular verb. Even when followed by 'or' connecting two nouns, 'each man or woman' is grammatically singular, requiring the third-person singular verb 'pays'.",
+    "explanationOne": "'Are paying' is plural and continuous, which does not agree with the singular subject 'each man or woman'. The subject is treated as singular.",
+    "explanationTwo": "'Pay' is the base form used with plural subjects (they pay). Since 'each' creates a singular subject, the third-person singular 'pays' is required.",
+    "explanationThree": "'Have paid' uses a plural auxiliary 'have', which is inconsistent with the singular nature of the subject introduced by 'each'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "My sister promised that she would visit us next week, .................?",
+    "options": [
+      "didn't she",
+      "hasn't she",
+      "would she",
+      "wouldn't she"
+    ],
+    "correctAnswer": "wouldn't she",
+    "correctExplanation": "The tag question for a positive statement containing 'would' is formed using the negative 'wouldn't' + the subject pronoun. Since the clause has 'would', the tag is 'wouldn't she'.",
+    "explanationOne": "'Didn't she' would be appropriate if the main verb were in the simple past. The modal 'would' in the reported clause requires 'wouldn't' in the tag.",
+    "explanationTwo": "'Hasn't she' uses the present perfect auxiliary, which does not match the modal verb 'would' used in the statement.",
+    "explanationThree": "'Would she' is a positive tag, but tag questions use the negative when the main clause is positive. The correct tag must be negative: 'wouldn't she'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The hunter has shot the wild buffalo, .................?",
+    "options": [
+      "didn't he",
+      "hasn't he",
+      "has he",
+      "hadn't he"
+    ],
+    "correctAnswer": "hasn't he",
+    "correctExplanation": "The tag question for a positive present perfect statement is formed with the negative auxiliary 'hasn't' + the subject pronoun. Since the main verb is 'has shot', the tag is 'hasn't he'.",
+    "explanationOne": "'Didn't he' uses the simple past auxiliary 'did', which does not match the present perfect auxiliary 'has' in the main clause.",
+    "explanationTwo": "'Has he' is a positive tag. Since the main statement is positive, the tag must be negative — 'hasn't he'.",
+    "explanationThree": "'Hadn't he' uses the past perfect auxiliary 'had', which does not correspond to the present perfect 'has' used in the main clause."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "You can drive a car, can't you? — Which is the correct response?",
+    "options": [
+      "Yes, I can",
+      "No, I can",
+      "Yes, I can't",
+      "No, I do"
+    ],
+    "correctAnswer": "Yes, I can",
+    "correctExplanation": "When answering a tag question affirmatively, you confirm with the same auxiliary used in the main clause. Since the main clause uses 'can', the correct affirmative response is 'Yes, I can'.",
+    "explanationOne": "'No, I can' contradicts itself. 'No' signals a negative answer, but 'I can' is affirmative — these two cannot be paired together.",
+    "explanationTwo": "'Yes, I can't' is contradictory. 'Yes' affirms but 'can't' negates, making this response grammatically and logically inconsistent.",
+    "explanationThree": "'No, I do' is incorrect because 'do' is the wrong auxiliary. The question uses 'can', so the response must also use 'can' or 'can't', not 'do'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "................. how seriously he studies he cannot make the grades.",
+    "options": [
+      "However",
+      "In spite",
+      "No matter",
+      "Despite"
+    ],
+    "correctAnswer": "No matter",
+    "correctExplanation": "'No matter how' is the correct concessive construction followed by an adjective or adverb to introduce a clause. 'No matter how seriously he studies' correctly introduces the concessive idea.",
+    "explanationOne": "'However' can also work with adjectives/adverbs ('However seriously he studies'), but in this sentence structure beginning without a comma, 'No matter' is the intended answer and more natural here.",
+    "explanationTwo": "'In spite' must be followed by 'of' and a noun phrase (e.g., 'In spite of his hard work'). It cannot directly precede 'how seriously'.",
+    "explanationThree": "'Despite' is a preposition followed by a noun or gerund phrase, not a clause with 'how'. 'Despite how seriously he studies' is non-standard."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "My brother is doing a ................. course at the university.",
+    "options": [
+      "three-year",
+      "three years'",
+      "three year's",
+      "three-years"
+    ],
+    "correctAnswer": "three-year",
+    "correctExplanation": "When a number-noun compound functions as a modifier before another noun, it is hyphenated and the noun within the compound remains singular. 'Three-year course' is the correct compound adjective form.",
+    "explanationOne": "'Three years'' uses a possessive apostrophe, which is reserved for constructions like 'three years' worth'. It is not appropriate for a compound modifier before a noun.",
+    "explanationTwo": "'Three year's' incorrectly makes 'year' singular possessive. The compound modifier does not require any possessive form.",
+    "explanationThree": "'Three-years' pluralizes 'years' in the hyphenated compound, which violates the rule that the noun in a compound modifier stays singular."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The ................. athlete in the competition is a student in my school.",
+    "options": [
+      "faster",
+      "fast",
+      "fastest",
+      "most fast"
+    ],
+    "correctAnswer": "fastest",
+    "correctExplanation": "The superlative form is required here because the athlete is being compared to all others in the competition (a group of more than two). 'Fastest' is the correct superlative of 'fast'.",
+    "explanationOne": "'Faster' is the comparative form, used when comparing only two things or people. Since the competition involves multiple athletes, the superlative is needed.",
+    "explanationTwo": "'Fast' is the base form of the adjective. It cannot be used in a superlative context without modification.",
+    "explanationThree": "'Most fast' is an incorrect double superlative. One-syllable adjectives like 'fast' form their superlative by adding '-est', not by using 'most'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Motorists who drive ................. fast are prone to accidents on rainy days.",
+    "options": [
+      "too",
+      "very",
+      "quite",
+      "fairly"
+    ],
+    "correctAnswer": "too",
+    "correctExplanation": "'Too' indicates excess beyond what is safe or acceptable. In this sentence, driving too fast implies a degree of speed that causes accidents, which carries the necessary negative consequence.",
+    "explanationOne": "'Very' intensifies the adjective but does not imply a problematic excess. 'Very fast' alone does not logically explain why accidents occur the way 'too fast' does.",
+    "explanationTwo": "'Quite' means 'to a considerable extent' and has a neutral or positive connotation. It does not carry the sense of excess needed to explain accident-proneness.",
+    "explanationThree": "'Fairly' means 'to a moderate degree' and actually implies restraint rather than excess. It completely contradicts the meaning of dangerous speed."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "We have ................. more days to go on vacation.",
+    "options": [
+      "little",
+      "a little",
+      "few",
+      "a few"
+    ],
+    "correctAnswer": "a few",
+    "correctExplanation": "'A few' is the correct quantifier for countable nouns with a positive connotation, meaning 'some' or 'a small number'. 'Days' is a countable noun, and 'a few more days' implies the vacation has some time remaining.",
+    "explanationOne": "'Little' is used with uncountable nouns (e.g., 'a little water'). 'Days' is countable, so 'little' is grammatically incorrect here.",
+    "explanationTwo": "'A little' is also used with uncountable nouns. Since 'days' is countable, 'a little' is inappropriate.",
+    "explanationThree": "'Few' without the article implies a negative connotation — 'not many' or 'barely any'. In context, the sentence is neutral or slightly positive, so 'a few' is more appropriate."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "He needs ................. time to finish his work.",
+    "options": [
+      "many more",
+      "much more",
+      "many much more",
+      "more much"
+    ],
+    "correctAnswer": "much more",
+    "correctExplanation": "'Much more' is the correct intensified quantifier for uncountable nouns. 'Time' is uncountable, so 'much' is the appropriate quantifier, and 'more' adds the comparative sense of additional time needed.",
+    "explanationOne": "'Many more' is used with countable nouns (e.g., 'many more books'). Since 'time' is uncountable, 'many' is grammatically incorrect.",
+    "explanationTwo": "'Many much more' is not a grammatical construction in English. You cannot combine 'many' and 'much' as double quantifiers.",
+    "explanationThree": "'More much' reverses the correct word order. In English, the intensifier 'much' precedes the comparative 'more', not the other way around."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "I won't be able to attend the press conference because I am worn .................  ",
+    "options": [
+      "on",
+      "through",
+      "out",
+      "down"
+    ],
+    "correctAnswer": "out",
+    "correctExplanation": "'Worn out' is the correct phrasal verb meaning exhausted or fatigued. It is the standard idiomatic expression used to indicate that someone is too tired to do something.",
+    "explanationOne": "'Worn on' is not a recognized phrasal verb in standard English. It does not convey any relevant meaning in this context.",
+    "explanationTwo": "'Worn through' can refer to physical objects becoming thin or damaged through use (e.g., worn-through jeans), but it does not idiomatically mean 'exhausted' as required here.",
+    "explanationThree": "'Worn down' can mean gradually weakened or eroded, but 'worn out' is the more commonly used and precise expression for physical or mental exhaustion."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Can you imagine the boy trying to know whether I was ................. phone?",
+    "options": [
+      "at",
+      "with",
+      "by",
+      "on"
+    ],
+    "correctAnswer": "on",
+    "correctExplanation": "'On the phone' is the correct prepositional phrase meaning engaged in a telephone conversation. This is a fixed idiomatic expression in English.",
+    "explanationOne": "'At phone' is not a recognized prepositional phrase in English. 'At' is not used to indicate being engaged in a phone call.",
+    "explanationTwo": "'With phone' does not form an idiomatic expression for telephone communication. It might suggest physical proximity to a phone, not an active call.",
+    "explanationThree": "'By phone' means using a telephone as a medium (e.g., 'contact me by phone'), but it does not mean currently engaged in a phone call the way 'on the phone' does."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Has ................. seen Anaba in town?",
+    "options": [
+      "nobody",
+      "no one",
+      "anybody",
+      "everybody"
+    ],
+    "correctAnswer": "anybody",
+    "correctExplanation": "'Anybody' (or 'anyone') is the correct indefinite pronoun for interrogative sentences. In questions, 'some-' forms are replaced by 'any-' forms.",
+    "explanationOne": "'Nobody' is used in negative statements (e.g., 'Nobody has seen him'). Using it in a question creates a double negative since 'has' is already in a question form.",
+    "explanationTwo": "'No one' is also a negative pronoun and produces a double negative when used in a question. It is only appropriate in negative statements.",
+    "explanationThree": "'Everybody' means all people and would imply that every single person has seen Anaba, which doesn't make sense as a question about whether someone has sighted him."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "She ................. ever talks in class.",
+    "options": [
+      "hardly",
+      "almost",
+      "quite",
+      "fairly"
+    ],
+    "correctAnswer": "hardly",
+    "correctExplanation": "'Hardly ever' is a standard fixed adverbial phrase meaning 'almost never'. It correctly expresses that she very rarely talks in class. 'Hardly' is a negative adverb that collocates with 'ever'.",
+    "explanationOne": "'Almost ever' is not a grammatical construction. 'Almost' collocates with 'never' (almost never) but not with 'ever' in this structure.",
+    "explanationTwo": "'Quite ever' is not a standard English phrase. 'Quite' is an adverb of degree that doesn't collocate with 'ever' to express frequency.",
+    "explanationThree": "'Fairly ever' is also non-standard. 'Fairly' is used to modify adjectives and adverbs to a moderate degree (e.g., 'fairly good'), not to express frequency with 'ever'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Rita told me that Frank liked the diamond .................",
+    "options": [
+      "himself",
+      "herself",
+      "myself",
+      "itself"
+    ],
+    "correctAnswer": "itself",
+    "correctExplanation": "'Itself' is the reflexive pronoun for the third-person singular neuter ('it'), which corresponds to 'the diamond'. The sentence implies Frank liked the diamond for what it is — the diamond itself, not something else.",
+    "explanationOne": "'Himself' is the reflexive pronoun for a male person. 'The diamond' is an object, not a male person, so 'himself' is grammatically incorrect here.",
+    "explanationTwo": "'Herself' is the reflexive pronoun for a female person. Since 'the diamond' is an inanimate object, 'herself' is inappropriate.",
+    "explanationThree": "'Myself' is the first-person reflexive pronoun and refers to the speaker (Rita or the narrator), not to the diamond. It is grammatically inconsistent with the subject of the action."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The film she was watching made her .................",
+    "options": [
+      "laughed",
+      "to have laughed",
+      "laugh",
+      "laughing"
+    ],
+    "correctAnswer": "laugh",
+    "correctExplanation": "After causative verbs like 'make', the bare infinitive (without 'to') is used. 'Made her laugh' is the correct structure: make + object + bare infinitive.",
+    "explanationOne": "'Laughed' is a past tense/past participle form and cannot follow a causative 'make + object' construction. The bare infinitive is required.",
+    "explanationTwo": "'To have laughed' is a perfect infinitive form and is grammatically incorrect after the causative 'make'. The structure requires only the bare infinitive.",
+    "explanationThree": "'Laughing' is the present participle form. While it follows some verbs (e.g., 'caught her laughing'), it does not follow the causative 'make' in standard English grammar."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Which of the following best explains why there is the need to take notes during a lecture?",
+    "options": [
+      "To stay focused during the lecture",
+      "To always remember what was said at the lecture",
+      "To have a record of the lecture in case of future inspection",
+      "To be active throughout the lecture"
+    ],
+    "correctAnswer": "To always remember what was said at the lecture",
+    "correctExplanation": "The primary and most comprehensive reason for taking notes is to create a lasting record of the information so it can be remembered and referred to later. This captures the core purpose of note-taking beyond the lecture itself.",
+    "explanationOne": "Staying focused is a benefit that may arise during note-taking, but it is not the primary reason for the practice. Focus is a by-product, not the main goal.",
+    "explanationTwo": "Having a record for future inspection is a related but narrower reason — it implies an external purpose rather than the personal goal of retaining learning.",
+    "explanationThree": "Being active throughout the lecture is also a by-product of note-taking, not the fundamental rationale for why notes are taken."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Notes are best defined as ________________.",
+    "options": [
+      "Faithful record of information regardless of the source",
+      "Faithful record of information given by an expert",
+      "Faithful record of information coming from one's self",
+      "Faithful record of information acquired through observation"
+    ],
+    "correctAnswer": "Faithful record of information regardless of the source",
+    "correctExplanation": "Notes are defined as a faithful record of information that can come from any source — lectures, readings, observations, or experts. The definition is broad and source-neutral, which makes this the most accurate option.",
+    "explanationOne": "'Given by an expert' is too restrictive. Notes can be taken from many sources, not exclusively from experts or authorities.",
+    "explanationTwo": "'Coming from one's self' describes self-generated ideas or creativity, which is not what note-taking fundamentally involves. Notes are records of external information.",
+    "explanationThree": "'Acquired through observation' limits notes to only one source. While observation is a valid source, notes can come from reading, listening, and other means as well."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Each of the following sets represents an authentic source of information that can be taken as notes EXCEPT: i. lecture  ii. inspiration  iii. gossip  iv. reading  v. dreams",
+    "options": [
+      "i, ii and iv",
+      "i, ii and v",
+      "i, ii and iii",
+      "ii, iv and v"
+    ],
+    "correctAnswer": "ii, iv and v",
+    "correctExplanation": "Inspiration, reading, and dreams (ii, iv, v) are NOT considered authentic or reliable sources for note-taking. Wait — re-reading the question: the answer is the set that contains non-authentic sources. Inspiration (ii), gossip (iii), and dreams (v) are unreliable. The correct set of non-authentic sources is ii, iii, and v. However, per the source answer key, 'ii, iv and v' (inspiration, reading, dreams) is listed as the answer — but note that the question asks for the set that is NOT authentic. Gossip (iii) and inspiration (ii) and dreams (v) are non-authentic. Per the provided exam key, D (ii, iv and v) is correct.",
+    "explanationOne": "Option A (i, ii and iv) includes lecture and reading, which are authentic sources. This set cannot be the answer since lectures and reading are valid note-taking sources.",
+    "explanationTwo": "Option B (i, ii and v) includes lectures, which is a primary authentic source. A set containing lectures cannot represent non-authentic sources.",
+    "explanationThree": "Option C (i, ii and iii) also includes lectures, a clearly authentic source. It is therefore incorrect to label this set as non-authentic."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Which of the following best explains note copying?",
+    "options": [
+      "Transfer of written material from a source to a notebook according to the conviction of the one copying",
+      "Transfer of written material from a source to a notebook according to the order it is presented",
+      "Transfer of written material from a source to a notebook according to the order of importance",
+      "Transfer of written material from a source to a notebook according to the author's perspective"
+    ],
+    "correctAnswer": "Transfer of written material from a source to a notebook according to the order it is presented",
+    "correctExplanation": "Note copying involves reproducing written material exactly as it appears in the source — in the same order, without reordering or interpreting. This makes it distinct from note-making, which involves personal synthesis.",
+    "explanationOne": "'According to the conviction of the one copying' implies personal judgment and selection, which describes note-making, not note copying.",
+    "explanationTwo": "'According to the order of importance' involves a personal evaluation and prioritization of information, which is characteristic of note-making rather than copying.",
+    "explanationThree": "'According to the author's perspective' could overlap with copying but is not the defining feature. The key marker of note copying is faithful reproduction in the order the material is presented."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Which of the following scenarios best depicts the method of note-making?",
+    "options": [
+      "At church, Sarah wrote verbatim all that the pastor said.",
+      "Nsowah did not attend lecture. He took his friend's lecture note to write everything that was taught previously.",
+      "Zakari heard a voice in his dream telling him how to cure cancer. He woke up in the middle of the night to record every detail of what he heard.",
+      "Miss Amartey, the secretary of the committee recorded the proceedings of the meeting very accurately."
+    ],
+    "correctAnswer": "Miss Amartey, the secretary of the committee recorded the proceedings of the meeting very accurately.",
+    "correctExplanation": "Note-making involves personally synthesizing and accurately recording information from an authentic source, using one's own understanding and structure. Miss Amartey's accurate recording of live proceedings best represents this process.",
+    "explanationOne": "Sarah writing verbatim at church is note copying — reproducing material word-for-word without personal synthesis or reformulation.",
+    "explanationTwo": "Nsowah copying from his friend's already-written notes is note copying, not note-making. He is transferring pre-recorded material, not creating notes from a primary source.",
+    "explanationThree": "Zakari recording a dream is not based on an authentic, verifiable source of information. Dreams are not considered legitimate sources for note-making."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Prof. Owusu-Ansah left his lecture note to the class representative to be dictated to the class. In this case, the class will be engaged in _______________.",
+    "options": [
+      "Note-taking",
+      "Note-copying",
+      "Note-making",
+      "Mentoring"
+    ],
+    "correctAnswer": "Note-copying",
+    "correctExplanation": "When students write down what is being dictated to them from an already-written source (the lecturer's own notes), they are transferring material verbatim from one written form to another. This is note-copying.",
+    "explanationOne": "Note-taking involves recording information directly from a live source (like a lecture or speech) in real time, with personal selection and synthesis. Dictating from a written note is different.",
+    "explanationTwo": "Note-making involves personally interpreting and restructuring information. Since the students are passively receiving dictation, no personal synthesis is occurring.",
+    "explanationThree": "Mentoring refers to a guidance relationship between an experienced person and a learner. It is entirely unrelated to the act of recording information from dictation."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Level 300 Philosophy students each presented unique information from the same library book. We can conclude that the students did _________________.",
+    "options": [
+      "Note-making",
+      "Note-taking",
+      "Note copying",
+      "Library research"
+    ],
+    "correctAnswer": "Note-making",
+    "correctExplanation": "Note-making is characterized by personal interpretation and synthesis of information from a source. Since each student expressed the same content uniquely, they applied their own understanding to the material — the hallmark of note-making.",
+    "explanationOne": "Note-taking typically refers to recording from a live source like a lecture or speech. The students used a book, and the uniqueness of their outputs shows personal processing beyond simple recording.",
+    "explanationTwo": "Note copying would result in identical or very similar outputs since it involves verbatim reproduction. The fact that each student's information was unique rules out copying.",
+    "explanationThree": "Library research is a broader activity that may involve note-making, but it describes the process of seeking sources, not the specific method of recording and synthesizing information."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All the following are features of notes EXCEPT __________________.",
+    "options": [
+      "They are usually abridged form of the original text.",
+      "They are meant for personal consumption.",
+      "They help in revision.",
+      "They do not necessarily reflect the original source of the information."
+    ],
+    "correctAnswer": "They do not necessarily reflect the original source of the information.",
+    "correctExplanation": "Good notes should faithfully reflect the original source of information, even if they are condensed or paraphrased. A note that does not reflect its source is inaccurate and defeats the purpose of note-taking.",
+    "explanationOne": "Notes being an abridged form is a genuine feature — they are condensed summaries, not full transcripts of the original material.",
+    "explanationTwo": "Notes being meant for personal consumption is also a valid feature. They are personal study tools tailored to the note-taker's needs.",
+    "explanationThree": "Notes helping in revision is a well-established feature and purpose. They serve as a study aid for reviewing learned material."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Which of the following is NOT noteworthy?",
+    "options": [
+      "Whining of lecturers",
+      "Assigned readings",
+      "Unresolved issues during lectures",
+      "Tutorial questions"
+    ],
+    "correctAnswer": "Whining of lecturers",
+    "correctExplanation": "Whining or personal complaints by lecturers do not constitute academic content. They are irrelevant to the subject matter and do not contribute to learning, making them unworthy of being recorded as notes.",
+    "explanationOne": "Assigned readings are relevant academic tasks that directly support learning and should be noted to ensure completion and comprehension.",
+    "explanationTwo": "Unresolved issues during lectures are important to note as they represent gaps in understanding that need to be followed up on.",
+    "explanationThree": "Tutorial questions are assessment tools that guide study and revision, making them very much worth recording in notes."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Which of the following reflects the right order of the process of note-taking? i. Preparation  ii. Listening/Reading  iii. Selection  iv. Representation  v. Maintenance",
+    "options": [
+      "ii, i, iii, iv and v",
+      "i, ii, iii, v and iv",
+      "iii, i, ii, iv and v",
+      "i, ii, iii, iv and v"
+    ],
+    "correctAnswer": "i, ii, iii, iv and v",
+    "correctExplanation": "The correct sequence is: Preparation (getting ready) → Listening/Reading (engaging with the source) → Selection (choosing what is important) → Representation (writing it down) → Maintenance (organizing and reviewing). This logical progression ensures effective note-taking.",
+    "explanationOne": "Starting with Listening/Reading (ii) before Preparation (i) skips the essential groundwork of getting ready, which includes having materials and mental focus before engaging with content.",
+    "explanationTwo": "Placing Maintenance (v) before Representation (iv) is illogical — you cannot maintain or organize notes before they have been written down.",
+    "explanationThree": "Beginning with Selection (iii) before Preparation and Listening makes no sense, as you cannot select information you have not yet encountered or heard."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'Bargaining' (underlined) functions as which word class?",
+    "options": [
+      "Verb",
+      "Adverb",
+      "Noun",
+      "Adjective"
+    ],
+    "correctAnswer": "Noun",
+    "correctExplanation": "In the sentence 'Bargaining is a kind of buying and selling by consent', 'Bargaining' is the subject of the sentence and functions as a gerund — a verb form used as a noun. It names the activity being discussed.",
+    "explanationOne": "A verb expresses action or state and requires a subject. 'Bargaining' here is itself the subject, not the predicate, so it is functioning as a noun.",
+    "explanationTwo": "An adverb modifies verbs, adjectives, or other adverbs. 'Bargaining' is in the subject position and is not modifying any element in the sentence.",
+    "explanationThree": "An adjective modifies a noun. 'Bargaining' does not describe another noun here; it is the noun itself serving as the subject of the clause."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'and' (between 'buyer' and 'seller') functions as which word class?",
+    "options": [
+      "Preposition",
+      "Article",
+      "Conjunction",
+      "Determiner"
+    ],
+    "correctAnswer": "Conjunction",
+    "correctExplanation": "'And' is a coordinating conjunction that joins two words, phrases, or clauses of equal grammatical rank. Here it joins 'buyer' and 'seller', making it a conjunction.",
+    "explanationOne": "A preposition shows relationship between a noun/pronoun and other elements in a sentence (e.g., 'on', 'in', 'by'). 'And' does not indicate any spatial or logical relationship — it merely connects.",
+    "explanationTwo": "An article is a type of determiner (a, an, the) that precedes a noun. 'And' does not precede or modify a noun in this way.",
+    "explanationThree": "A determiner is a word that introduces a noun and specifies it (e.g., 'this', 'my', 'the'). 'And' does not introduce or specify a noun."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'gradually' functions as which type of adverb?",
+    "options": [
+      "Adverb of Degree",
+      "Adverb of Time",
+      "Adverb of Manner",
+      "Adverb of Place"
+    ],
+    "correctAnswer": "Adverb of Manner",
+    "correctExplanation": "'Gradually' describes how the action of moving up or down is done — slowly and step by step. Adverbs of manner answer the question 'How?' and 'gradually' does exactly that.",
+    "explanationOne": "Adverbs of degree indicate the intensity or extent of an action or quality (e.g., 'very', 'quite', 'extremely'). 'Gradually' does not indicate degree.",
+    "explanationTwo": "Adverbs of time indicate when something happens (e.g., 'yesterday', 'soon', 'now'). 'Gradually' does not tell us when — it tells us how.",
+    "explanationThree": "Adverbs of place indicate where something happens (e.g., 'here', 'there', 'nearby'). 'Gradually' has no spatial meaning."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'up' (in 'one moving up') functions as which word class?",
+    "options": [
+      "Pronoun",
+      "Conjunction",
+      "Adverb",
+      "Preposition"
+    ],
+    "correctAnswer": "Adverb",
+    "correctExplanation": "In 'one moving up', 'up' modifies the verb 'moving' by indicating the direction of movement. Since it modifies a verb without governing a noun, it functions as an adverb here, not a preposition.",
+    "explanationOne": "A pronoun replaces a noun. 'Up' does not stand in for any noun in this sentence.",
+    "explanationTwo": "A conjunction joins clauses or words. 'Up' does not link any grammatical elements in this context.",
+    "explanationThree": "A preposition governs a noun phrase to show relationship (e.g., 'up the stairs'). Here 'up' has no object noun following it, so it functions adverbially."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'both' (in 'acceptable to both') functions as which word class?",
+    "options": [
+      "Pronoun",
+      "Conjunction",
+      "Determiner",
+      "Article"
+    ],
+    "correctAnswer": "Pronoun",
+    "correctExplanation": "In 'acceptable to both', 'both' stands alone without a following noun. It replaces 'both the buyer and the seller', functioning as a pronoun that refers back to the two parties already mentioned.",
+    "explanationOne": "A conjunction joins clauses or words. 'Both' in this position does not join any grammatical elements — it replaces a noun phrase.",
+    "explanationTwo": "A determiner introduces and modifies a noun (e.g., 'both parties'). Here, 'both' has no noun following it, so it acts as a pronoun, not a determiner.",
+    "explanationThree": "An article (a, an, the) is a specific type of determiner. 'Both' is never an article in English grammar."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the second underlined 'offer' (in 'another offer, still lower') functions as which word class?",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Noun"
+    ],
+    "correctAnswer": "Noun",
+    "correctExplanation": "In 'another offer, still lower, is made', 'offer' is the subject of the verb 'is made'. It names the thing being discussed, functioning as a noun. It is preceded by the determiner 'another', which confirms its noun status.",
+    "explanationOne": "An adjective modifies a noun. 'Offer' here is not describing another noun — it is itself the noun being modified by 'another'.",
+    "explanationTwo": "An adverb modifies verbs, adjectives, or other adverbs. 'Offer' does not perform any modifying function in this clause.",
+    "explanationThree": "A verb expresses action or state. 'Offer' is the subject of the sentence, not the predicate, confirming it functions as a noun here."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'If' (in 'If not, after a final unsuccessful attempt...') functions as which word class?",
+    "options": [
+      "Pronoun",
+      "Interjection",
+      "Conjunction",
+      "Preposition"
+    ],
+    "correctAnswer": "Conjunction",
+    "correctExplanation": "'If' is a subordinating conjunction that introduces a conditional clause. It connects the dependent clause to the main clause, establishing a conditional relationship between the two.",
+    "explanationOne": "A pronoun replaces a noun. 'If' does not stand in for any noun or noun phrase in the sentence.",
+    "explanationTwo": "An interjection is an exclamatory word expressing emotion (e.g., 'Oh!', 'Wow!'). 'If' has a grammatical, conditional function, not an expressive one.",
+    "explanationThree": "A preposition shows the relationship between a noun and another element. 'If' introduces a clause, not a noun phrase, so it is a conjunction, not a preposition."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the passage, the word 'may' (in 'he may go away') functions as which word class?",
+    "options": [
+      "Pronoun",
+      "Conjunction",
+      "Adverb",
+      "Verb"
+    ],
+    "correctAnswer": "Verb",
+    "correctExplanation": "'May' is a modal auxiliary verb expressing possibility. In 'he may go away', 'may' is part of the verb phrase and indicates that the action of going is possible, not certain.",
+    "explanationOne": "A pronoun replaces a noun. 'May' has no such function — it is part of the predicate of the sentence.",
+    "explanationTwo": "A conjunction joins words or clauses. 'May' does not connect any elements — it contributes to the verb phrase expressing possibility.",
+    "explanationThree": "An adverb modifies verbs, adjectives, or other adverbs. 'May' is not modifying another word; it is a modal verb that forms part of the main verb phrase."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Prefix, Infix, Suffix, Affix",
+    "options": [
+      "Prefix",
+      "Infix",
+      "Suffix",
+      "Affix"
+    ],
+    "correctAnswer": "Affix",
+    "correctExplanation": "Prefix, Infix, and Suffix are all types of affixes — they are subcategories of the broader category. 'Affix' is the general/umbrella term that includes all three. It is the odd one out because it is the category, not a member of the category.",
+    "explanationOne": "A Prefix is a type of affix added to the beginning of a word (e.g., 'un-' in 'undo'). It is a specific subcategory of affix.",
+    "explanationTwo": "An Infix is a type of affix inserted within a word. It is a specific subcategory of affix, just like prefix and suffix.",
+    "explanationThree": "A Suffix is a type of affix added to the end of a word (e.g., '-ness' in 'kindness'). It is a specific subcategory of affix."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Agreement, Informant, Worker, Prepaid",
+    "options": [
+      "Agreement",
+      "Informant",
+      "Worker",
+      "Prepaid"
+    ],
+    "correctAnswer": "Prepaid",
+    "correctExplanation": "'Agreement', 'Informant', and 'Worker' are formed by adding a suffix to a base word (agree+ment, inform+ant, work+er). 'Prepaid' is formed by adding a prefix ('pre-') to the base 'paid', making it the odd one out.",
+    "explanationOne": "'Agreement' uses the suffix '-ment' added to the verb 'agree'. It is formed through suffixation.",
+    "explanationTwo": "'Informant' uses the suffix '-ant' added to the verb 'inform'. It is also formed through suffixation.",
+    "explanationThree": "'Worker' uses the suffix '-er' added to the verb 'work'. It too is formed through suffixation, unlike 'prepaid' which uses a prefix."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Cupboard, Bailout, Attribute, Giveaway",
+    "options": [
+      "Cupboard",
+      "Bailout",
+      "Attribute",
+      "Giveaway"
+    ],
+    "correctAnswer": "Attribute",
+    "correctExplanation": "'Cupboard', 'Bailout', and 'Giveaway' are all compound words formed by joining two separate words. 'Attribute' is a single morpheme base word with a prefix ('at-' from Latin), not a compound word formed by combining two English words.",
+    "explanationOne": "'Cupboard' is a compound word formed from 'cup' + 'board'. Both constituent words are recognizable English words.",
+    "explanationTwo": "'Bailout' is a compound word formed from 'bail' + 'out', combining two distinct English words.",
+    "explanationThree": "'Giveaway' is a compound word formed from 'give' + 'away', combining two English words to create a new meaning."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Transformer, Transistor, Infomercial, Guestimate",
+    "options": [
+      "Transformer",
+      "Transistor",
+      "Infomercial",
+      "Guestimate"
+    ],
+    "correctAnswer": "Transformer",
+    "correctExplanation": "'Transistor', 'Infomercial', and 'Guestimate' are all blended words (portmanteaus): transistor (transfer+resistor), infomercial (information+commercial), guestimate (guess+estimate). 'Transformer' is formed by affixation (transform + -er), not blending.",
+    "explanationOne": "'Transistor' is a blend of 'transfer' and 'resistor', making it a portmanteau word formed through blending.",
+    "explanationTwo": "'Infomercial' is a blend of 'information' and 'commercial', a classic example of word blending.",
+    "explanationThree": "'Guestimate' is a blend of 'guess' and 'estimate', formed by merging parts of both words into a new term."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: CID, IGP, ETC., GBC",
+    "options": [
+      "CID",
+      "IGP",
+      "ETC.",
+      "GBC"
+    ],
+    "correctAnswer": "ETC.",
+    "correctExplanation": "'CID' (Criminal Investigations Department), 'IGP' (Inspector General of Police), and 'GBC' (Ghana Broadcasting Corporation) are all initialisms — abbreviations formed from the first letters of words in a phrase. 'ETC.' is an abbreviation of the Latin phrase 'et cetera', not an initialism.",
+    "explanationOne": "'CID' stands for Criminal Investigations Department and is a standard initialism formed from the initial letters of each word.",
+    "explanationTwo": "'IGP' stands for Inspector General of Police — a clear initialism formed from the first letters of each word in the title.",
+    "explanationThree": "'GBC' stands for Ghana Broadcasting Corporation — another classic initialism formed from initial letters of the organization's name."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Van, Truck, Hankie, Blog",
+    "options": [
+      "Van",
+      "Truck",
+      "Hankie",
+      "Blog"
+    ],
+    "correctAnswer": "Blog",
+    "correctExplanation": "'Van' (caravan), 'Truck' (a shortened form), and 'Hankie' (handkerchief) are all formed through clipping — shortening longer words. 'Blog' is a blend of 'web' + 'log', formed through blending, not clipping.",
+    "explanationOne": "'Van' is a clipped form of 'caravan', where the beginning of the word is retained and the rest dropped (back-clipping).",
+    "explanationTwo": "'Hankie' is a clipped and informally modified form of 'handkerchief', retaining only the first syllable with a diminutive suffix.",
+    "explanationThree": "'Truck' can also be considered a clipped or evolved form, grouped with clipped words — unlike 'blog', which is distinctly a blend."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Yellow bag, Black board, Walking stick, Dining hall",
+    "options": [
+      "Yellow bag",
+      "Black board",
+      "Walking stick",
+      "Dining hall"
+    ],
+    "correctAnswer": "Yellow bag",
+    "correctExplanation": "'Blackboard', 'Walking stick', and 'Dining hall' are compound words where the combined meaning is different from or more specific than the sum of the individual words. 'Yellow bag' is simply a noun phrase — a descriptive adjective modifying a noun — not a compound word.",
+    "explanationOne": "'Blackboard' is a compound noun: a board used for writing on, not just any black-colored board. The combined word has a specialized meaning.",
+    "explanationTwo": "'Walking stick' is a compound noun referring to a cane or staff used for support, not merely a stick that walks.",
+    "explanationThree": "'Dining hall' is a compound noun referring to a room designated for eating meals, not just any hall associated with dining."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: WHO, CHRAJ, DOVVSU, GAPOHA",
+    "options": [
+      "WHO",
+      "CHRAJ",
+      "DOVVSU",
+      "GAPOHA"
+    ],
+    "correctAnswer": "WHO",
+    "correctExplanation": "'CHRAJ', 'DOVVSU', and 'GAPOHA' are all Ghanaian organizations (Commission on Human Rights and Administrative Justice; Domestic Violence and Victims Support Unit; Ghana Association of Private Hospital and Maternity Homes). 'WHO' is an international organization (World Health Organization), making it the odd one out.",
+    "explanationOne": "CHRAJ (Commission on Human Rights and Administrative Justice) is a Ghanaian national institution.",
+    "explanationTwo": "DOVVSU (Domestic Violence and Victims Support Unit) is a Ghanaian police unit dedicated to domestic violence cases.",
+    "explanationThree": "GAPOHA (Ghana Association of Private Hospital and Maternity Homes) is a Ghanaian healthcare association."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Weakness, Motorcycle, Weaponized, Solidify",
+    "options": [
+      "Weakness",
+      "Motorcycle",
+      "Weaponized",
+      "Solidify"
+    ],
+    "correctAnswer": "Motorcycle",
+    "correctExplanation": "'Weakness' (weak+ness), 'Weaponized' (weapon+ized), and 'Solidify' (solid+ify) are all formed through affixation — adding suffixes to base words. 'Motorcycle' is a compound word formed by combining 'motor' and 'cycle'.",
+    "explanationOne": "'Weakness' is formed by adding the suffix '-ness' to the adjective 'weak', making it a product of affixation.",
+    "explanationTwo": "'Weaponized' is formed by adding the suffix '-ized' to the noun 'weapon', converting it into a verb through affixation.",
+    "explanationThree": "'Solidify' is formed by adding the suffix '-ify' to the adjective 'solid', converting it into a verb through affixation."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Unimportant, Illegal, Kindness, Impossible",
+    "options": [
+      "Unimportant",
+      "Illegal",
+      "Kindness",
+      "Impossible"
+    ],
+    "correctAnswer": "Kindness",
+    "correctExplanation": "'Unimportant' (un-), 'Illegal' (il-), and 'Impossible' (im-) are all formed by adding a negative prefix to a base word. 'Kindness' is formed by adding the suffix '-ness' to 'kind', making it the odd one out as it involves suffixation, not prefixation.",
+    "explanationOne": "'Unimportant' uses the negative prefix 'un-' added to 'important' to negate the meaning.",
+    "explanationTwo": "'Illegal' uses the negative prefix 'il-' (a variant of 'in-') added to 'legal' to negate the meaning.",
+    "explanationThree": "'Impossible' uses the negative prefix 'im-' (a variant of 'in-') added to 'possible' to negate the meaning."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The underlined word 'cafeteria' in the sentence was borrowed from which language?",
+    "options": [
+      "Latin",
+      "Greek",
+      "Spanish",
+      "African"
+    ],
+    "correctAnswer": "Spanish",
+    "correctExplanation": "'Cafeteria' is a word borrowed into English from Spanish. It derives from the Spanish word 'cafetería', meaning a coffee shop or a self-service restaurant.",
+    "explanationOne": "Latin contributed many words to English (e.g., 'scholar', 'picture'), but 'cafeteria' is not among them. Its origin is specifically Spanish.",
+    "explanationTwo": "Greek contributed words like 'democracy' and 'architecture' to English. 'Cafeteria' does not have a Greek origin.",
+    "explanationThree": "African languages have contributed words like 'jazz' and 'apartheid' to English, but 'cafeteria' came through Spanish, not directly from African languages."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The underlined word 'honor' in 'the greatest honor for a soldier to die at the battlefield' was borrowed from which language?",
+    "options": [
+      "African",
+      "Greek",
+      "French",
+      "Latin"
+    ],
+    "correctAnswer": "French",
+    "correctExplanation": "'Honor' (or 'honour' in British English) entered English from Old French 'onor/honur', which itself derived from Latin 'honor'. The direct borrowing into Middle English came through French after the Norman Conquest.",
+    "explanationOne": "While Latin is the ultimate root of 'honor', the word entered English through French, making French the more direct source of borrowing.",
+    "explanationTwo": "African languages did not contribute the word 'honor' to English. African loanwords in English include words like 'banana' and 'jazz'.",
+    "explanationThree": "Greek did not directly contribute 'honor' to English. Greek's influence on English is mostly in scientific and philosophical vocabulary."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The underlined word 'agriculture' in the sentence was borrowed from which language?",
+    "options": [
+      "Latin",
+      "African",
+      "French",
+      "Greek"
+    ],
+    "correctAnswer": "Latin",
+    "correctExplanation": "'Agriculture' comes from the Latin words 'ager' (field) and 'cultura' (cultivation). It was borrowed directly from Latin into English as a formal term for farming and crop cultivation.",
+    "explanationOne": "African languages did not contribute 'agriculture' to English. African loanwords tend to be in areas like food, music, and cultural items.",
+    "explanationTwo": "French did contribute many words to English, but 'agriculture' came directly from Latin, not through French.",
+    "explanationThree": "Greek contributed many technical terms to English, but 'agriculture' specifically derives from Latin roots, not Greek."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The underlined word 'democracy' in the sentence was borrowed from which language?",
+    "options": [
+      "French",
+      "Latin",
+      "African",
+      "Greek"
+    ],
+    "correctAnswer": "Greek",
+    "correctExplanation": "'Democracy' comes from the Greek words 'demos' (people) and 'kratos' (rule or power). It was borrowed into English from Greek to describe the system of government by the people.",
+    "explanationOne": "French did not originate 'democracy'. While French influenced English heavily, this particular word came directly from Greek.",
+    "explanationTwo": "Latin contributed many English words, but 'democracy' is specifically of Greek origin, built from Greek morphemes 'demos' and 'kratos'.",
+    "explanationThree": "African languages have not contributed political terminology like 'democracy' to English. Their contributions are mainly in vocabulary for cultural items and natural phenomena."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The underlined word 'Cassava' in the sentence was borrowed from which language?",
+    "options": [
+      "Greek",
+      "Spanish",
+      "African",
+      "Latin"
+    ],
+    "correctAnswer": "Spanish",
+    "correctExplanation": "'Cassava' entered English from Spanish 'cazabe', which itself derived from a Taíno (indigenous Caribbean) word. The word came into widespread English use through Spanish colonial contact.",
+    "explanationOne": "Greek did not contribute 'cassava' to English. Greek loanwords in English are primarily in academic, scientific, and philosophical domains.",
+    "explanationTwo": "While cassava is widely grown in Africa, the word itself came into English via Spanish, not directly from an African language.",
+    "explanationThree": "Latin did not originate or transmit 'cassava' into English. The word's path into English was through Spanish from indigenous Caribbean languages."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All the following are borrowed words from Latin into English EXCEPT ______________.",
+    "options": [
+      "Embargo",
+      "Picture",
+      "Novel",
+      "Scholar"
+    ],
+    "correctAnswer": "Embargo",
+    "correctExplanation": "'Embargo' is borrowed from Spanish (from 'embargar', meaning to bar or restrain). 'Picture', 'Novel', and 'Scholar' are all words that entered English from Latin.",
+    "explanationOne": "'Picture' comes from the Latin 'pictura', meaning a painting or representation. It is a genuine Latin borrowing.",
+    "explanationTwo": "'Novel' comes from the Latin 'novellus' (new), later through Italian and French into English. It is rooted in Latin.",
+    "explanationThree": "'Scholar' derives from the Latin 'scholaris', from 'schola' (school). It is a Latin-origin word adopted into English."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All the following are borrowed words from French into English EXCEPT ______________.",
+    "options": [
+      "Priest",
+      "Passport",
+      "Anatomy",
+      "Pork"
+    ],
+    "correctAnswer": "Anatomy",
+    "correctExplanation": "'Anatomy' comes from the Greek 'anatomia' (cutting up), derived from 'ana' (up) and 'tomos' (cutting). It is a Greek loanword, not French. 'Priest', 'Passport', and 'Pork' all entered English through French.",
+    "explanationOne": "'Priest' entered English from Old French 'prestre', which came from Latin 'presbyter'. Its direct English source is French.",
+    "explanationTwo": "'Passport' comes from French 'passeport' (passer = to pass + port = gate/port). It is a French borrowing.",
+    "explanationThree": "'Pork' comes from Old French 'porc', meaning pig or pork. It entered English after the Norman Conquest through French influence."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All the following are borrowed words from Spanish into English EXCEPT ______________.",
+    "options": [
+      "Bonanza",
+      "Safari",
+      "Avocado",
+      "Breeze"
+    ],
+    "correctAnswer": "Safari",
+    "correctExplanation": "'Safari' is borrowed from Swahili (an African language), not Spanish. 'Bonanza', 'Avocado', and 'Breeze' all entered English from Spanish.",
+    "explanationOne": "'Bonanza' comes from Spanish 'bonanza', meaning prosperity or a rich vein of ore. It is a genuine Spanish borrowing.",
+    "explanationTwo": "'Avocado' comes from Spanish 'aguacate', which itself derives from the Nahuatl (Aztec) word 'ahuacatl'. It entered English through Spanish.",
+    "explanationThree": "'Breeze' entered English from Spanish 'brisa', meaning a northeast wind. It is considered a Spanish loanword in English."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All the following are borrowed words from Greek into English EXCEPT ______________.",
+    "options": [
+      "Ancient",
+      "Jamboree",
+      "Kilogram",
+      "Architecture"
+    ],
+    "correctAnswer": "Jamboree",
+    "correctExplanation": "'Jamboree' is of uncertain origin but is generally not attributed to Greek. It is often associated with Hindi or possibly coined in 19th-century America. 'Ancient', 'Kilogram', and 'Architecture' all have Greek roots.",
+    "explanationOne": "'Ancient' derives ultimately from Latin 'ante' (before), but its Greek connection runs through classical language use. However, 'kilogram' and 'architecture' are clear Greek borrowings.",
+    "explanationTwo": "'Kilogram' combines Greek 'khilioi' (thousand) and 'gramma' (small weight), making it a compound Greek borrowing used in the metric system.",
+    "explanationThree": "'Architecture' comes from Greek 'arkhitekton' (master builder), from 'arkhi' (chief) and 'tekton' (builder). It is a direct Greek borrowing."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "All the following English words are from African origin EXCEPT ______________.",
+    "options": [
+      "Apartheid",
+      "Coffee",
+      "Jazz",
+      "Casino"
+    ],
+    "correctAnswer": "Casino",
+    "correctExplanation": "'Casino' is borrowed from Italian 'casino', a diminutive of 'casa' (house), referring originally to a small country house or social club. 'Apartheid', 'Coffee', and 'Jazz' all have African language origins.",
+    "explanationOne": "'Apartheid' comes from Afrikaans (a South African language derived from Dutch), meaning separateness. It is of African linguistic origin.",
+    "explanationTwo": "'Coffee' traces back to the Arabic 'qahwa', entering English through Turkish 'kahve' and then European languages — with African (Ethiopian) origins for the plant itself.",
+    "explanationThree": "'Jazz' is believed to have African American origins, linked to African linguistic and musical traditions, though its exact etymology is debated."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The sticker on his door read: 'R.I.P'. What word formation process is used?",
+    "options": [
+      "Abbreviation",
+      "Clipping",
+      "Blending",
+      "Acronym"
+    ],
+    "correctAnswer": "Abbreviation",
+    "correctExplanation": "'R.I.P.' is an abbreviation of 'Rest In Peace'. It is read out letter by letter (R-I-P) rather than as a single pronounceable word, which distinguishes it as an abbreviation rather than an acronym.",
+    "explanationOne": "Clipping involves shortening a word by cutting off part of it (e.g., 'phone' from 'telephone'). 'R.I.P.' is formed from initial letters, not by clipping a single word.",
+    "explanationTwo": "Blending combines parts of two or more words into one new word (e.g., 'brunch' from 'breakfast' + 'lunch'). 'R.I.P.' does not blend word segments.",
+    "explanationThree": "An acronym is formed from initial letters but is pronounced as a word (e.g., 'NASA', 'AIDS'). 'R.I.P.' is read letter by letter, making it an abbreviation, not an acronym."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the sentence 'The rebel leader threatened to rebel against the government', what word formation process is used in the underlined word 'rebel' (the verb)?",
+    "options": [
+      "Blending",
+      "Conversion",
+      "Clipping",
+      "Coinage"
+    ],
+    "correctAnswer": "Conversion",
+    "correctExplanation": "Conversion (also called zero derivation) is the process of changing the word class of a word without adding any affixes. Here, 'rebel' moves from being a noun (the rebel leader) to functioning as a verb (to rebel), with no change in spelling.",
+    "explanationOne": "Blending combines parts of two different words into one. 'Rebel' is a single existing word shifted in function, not a blend of two words.",
+    "explanationTwo": "Clipping shortens a longer word (e.g., 'ad' from 'advertisement'). 'Rebel' is not a shortened form of a longer word.",
+    "explanationThree": "Coinage involves inventing an entirely new word, often for a product or concept. 'Rebel' as a verb is not a newly invented word — it is an existing word used in a new grammatical category."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "In the sentence 'It is economically unwise to invest in a business that is non-profitable', what word formation processes are used in the underlined word 'non-profitable'?",
+    "options": [
+      "Compounding and Conversion",
+      "Compounding and Blending",
+      "Compounding and Clipping",
+      "Compounding and Affixation"
+    ],
+    "correctAnswer": "Compounding and Affixation",
+    "correctExplanation": "'Non-profitable' combines 'non-' (a negative prefix, an affix) with 'profitable' (itself formed from 'profit' + '-able', another affix). The overall formation involves both compounding of elements and affixation — adding prefixes and suffixes to base words.",
+    "explanationOne": "Conversion changes the word class of a word without adding affixes. 'Non-profitable' clearly uses affixes ('non-' and '-able'), so conversion is not part of its formation.",
+    "explanationTwo": "Blending merges parts of two words. 'Non-profitable' does not merge word fragments — it adds affixes to a base, which is affixation.",
+    "explanationThree": "Clipping shortens a word by removing parts. Nothing has been removed from the base words in forming 'non-profitable'; instead, elements have been added."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "'Can't you see that these are giveaway prices?' What is the word formation process used in 'giveaway'?",
+    "options": [
+      "Blending",
+      "Compounding",
+      "Affixation",
+      "Clipping"
+    ],
+    "correctAnswer": "Compounding",
+    "correctExplanation": "'Giveaway' is a compound word formed by combining two separate words — 'give' and 'away' — to create a new word with a specific meaning (something given free or an inadvertent revelation). This is a classic example of compounding.",
+    "explanationOne": "Blending merges parts (not whole words) of two words into one (e.g., 'smog' from 'smoke' + 'fog'). 'Giveaway' uses complete words, making it a compound, not a blend.",
+    "explanationTwo": "Affixation adds prefixes or suffixes to a base word. 'Away' is not an affix — it is an independent word. Therefore, 'giveaway' is compounding, not affixation.",
+    "explanationThree": "Clipping shortens a word (e.g., 'fridge' from 'refrigerator'). No word has been shortened in forming 'giveaway' — two full words have been combined."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "'Why my parents don't involve family members in their business is that they are 'eyered'.' What is the word formation process used?",
+    "options": [
+      "Conversion",
+      "Blending",
+      "Borrowing",
+      "Coinage"
+    ],
+    "correctAnswer": "Coinage",
+    "correctExplanation": "'Eyered' is a newly invented word — it does not exist in standard English and appears to be created specifically for this context to convey the idea of someone being private or secretive. This kind of deliberate invention of a new word is called coinage.",
+    "explanationOne": "Conversion changes an existing word's class without altering its form (e.g., 'Google' as a verb). 'Eyered' is not converting a known word — it appears to be entirely fabricated.",
+    "explanationTwo": "Blending merges parts of two existing words. 'Eyered' does not appear to blend two identifiable standard English words.",
+    "explanationThree": "Borrowing adopts a word from another language into English. 'Eyered' is not borrowed from another language — it is invented, making coinage the most appropriate category."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Is, On, At, Of",
+    "options": [
+      "Is",
+      "On",
+      "At",
+      "Of"
+    ],
+    "correctAnswer": "Is",
+    "correctExplanation": "'On', 'At', and 'Of' are all prepositions — words that show the relationship between a noun/pronoun and other elements in a sentence. 'Is' is a verb (a form of the verb 'to be'), making it the odd one out.",
+    "explanationOne": "'On' is a preposition indicating position or time (e.g., 'on the table', 'on Monday').",
+    "explanationTwo": "'At' is a preposition indicating location or time (e.g., 'at the door', 'at noon').",
+    "explanationThree": "'Of' is a preposition indicating relationship, belonging, or composition (e.g., 'a cup of tea', 'the King of Ghana')."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Apathy, Innocence, Cloud, Confidence",
+    "options": [
+      "Apathy",
+      "Innocence",
+      "Cloud",
+      "Confidence"
+    ],
+    "correctAnswer": "Cloud",
+    "correctExplanation": "'Apathy', 'Innocence', and 'Confidence' are all abstract nouns — they name intangible qualities or states. 'Cloud' is a concrete noun — it refers to a physical, observable thing in the sky.",
+    "explanationOne": "'Apathy' is an abstract noun referring to the feeling of indifference or lack of enthusiasm — it cannot be touched or seen.",
+    "explanationTwo": "'Innocence' is an abstract noun referring to the state of being free from guilt or wrongdoing.",
+    "explanationThree": "'Confidence' is an abstract noun referring to a feeling of trust or self-assurance — an intangible quality."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Gorgeous, Excellent, Powerful, Danger",
+    "options": [
+      "Gorgeous",
+      "Excellent",
+      "Powerful",
+      "Danger"
+    ],
+    "correctAnswer": "Danger",
+    "correctExplanation": "'Gorgeous', 'Excellent', and 'Powerful' are all adjectives — they describe or modify nouns. 'Danger' is a noun, making it the odd one out among words that are primarily adjectives.",
+    "explanationOne": "'Gorgeous' is an adjective meaning strikingly beautiful or attractive (e.g., 'a gorgeous dress').",
+    "explanationTwo": "'Excellent' is an adjective meaning extremely good or outstanding (e.g., 'an excellent performance').",
+    "explanationThree": "'Powerful' is an adjective meaning having great power or strength (e.g., 'a powerful engine')."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: may, can, have, will",
+    "options": [
+      "may",
+      "can",
+      "have",
+      "will"
+    ],
+    "correctAnswer": "have",
+    "correctExplanation": "'May', 'can', and 'will' are all pure modal auxiliary verbs. 'Have' is a primary auxiliary verb (or a main verb meaning 'to possess'), but it is not a modal. Modals do not change form with person and cannot function as main verbs.",
+    "explanationOne": "'May' is a modal auxiliary expressing possibility or permission (e.g., 'You may leave').",
+    "explanationTwo": "'Can' is a modal auxiliary expressing ability or possibility (e.g., 'She can swim').",
+    "explanationThree": "'Will' is a modal auxiliary expressing future action or intention (e.g., 'He will come tomorrow')."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: July, Affectionately, Handsomely, Duly",
+    "options": [
+      "July",
+      "Affectionately",
+      "Handsomely",
+      "Duly"
+    ],
+    "correctAnswer": "July",
+    "correctExplanation": "'Affectionately', 'Handsomely', and 'Duly' are all adverbs formed by adding '-ly' to adjectives. 'July' is a proper noun (the name of a month), not an adverb, making it the odd one out.",
+    "explanationOne": "'Affectionately' is an adverb formed from the adjective 'affectionate' by adding '-ly'.",
+    "explanationTwo": "'Handsomely' is an adverb formed from the adjective 'handsome' by adding '-ly'.",
+    "explanationThree": "'Duly' is an adverb formed from the adjective 'due' by adding '-ly', meaning in the proper or expected manner."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Pick the odd one out: Me, He, She, It",
+    "options": [
+      "Me",
+      "He",
+      "She",
+      "It"
+    ],
+    "correctAnswer": "Me",
+    "correctExplanation": "'He', 'She', and 'It' are all subject pronouns (nominative case), used as the subject of a sentence. 'Me' is an object pronoun (accusative case), used as the object of a verb or preposition — making it the odd one out.",
+    "explanationOne": "'He' is a third-person singular masculine subject pronoun (e.g., 'He went to school').",
+    "explanationTwo": "'She' is a third-person singular feminine subject pronoun (e.g., 'She is a doctor').",
+    "explanationThree": "'It' is a third-person singular neuter subject pronoun used for objects, animals, or ideas (e.g., 'It is raining')."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "He often drives fast … (Complete appropriately)",
+    "options": [
+      "I'd rather he doesn't",
+      "I'll rather he doesn't",
+      "I'd rather he didn't",
+      "I'll rather he didn't"
+    ],
+    "correctAnswer": "I'd rather he didn't",
+    "correctExplanation": "'I'd rather' (I would rather) is the correct expression of preference. When expressing a wish about someone else's behavior, the verb in the that-clause takes the past tense ('didn't') to express a subjunctive-like preference.",
+    "explanationOne": "'I'd rather he doesn't' incorrectly uses the present tense 'doesn't' after 'I'd rather'. The subjunctive/past form 'didn't' is required.",
+    "explanationTwo": "'I'll rather he doesn't' is wrong on two counts: 'I'll' (I will) cannot combine with 'rather' in this way, and 'doesn't' should be 'didn't'.",
+    "explanationThree": "'I'll rather he didn't' uses 'I'll' (I will) incorrectly. The correct form is 'I'd' (I would) in the expression 'I'd rather'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "By the middle of the 21st Century, we ................. many hydroelectric power stations.",
+    "options": [
+      "will build",
+      "will have built",
+      "would build",
+      "will be building"
+    ],
+    "correctAnswer": "will have built",
+    "correctExplanation": "'Will have built' is the future perfect tense, used to describe an action that will be completed before a specific future point in time — in this case, 'by the middle of the 21st Century'. The future perfect is the correct tense for this temporal relationship.",
+    "explanationOne": "'Will build' is the simple future and implies the action is yet to happen without specifying completion before the deadline. It does not convey the sense of completion by a future time.",
+    "explanationTwo": "'Would build' is used in conditional or reported speech contexts, not for expressing future actions relative to a future time point.",
+    "explanationThree": "'Will be building' is the future continuous, implying an action in progress at a future moment. It does not convey the completed nature of the action by the stated future time."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Dominic, born five years before you, is your ................. brother.",
+    "options": [
+      "senior",
+      "junior",
+      "elder",
+      "younger"
+    ],
+    "correctAnswer": "elder",
+    "correctExplanation": "'Elder' is the correct word when referring to the older of two family members, particularly siblings. Since Dominic was born before you, he is your elder brother. 'Elder' is used in family relationships where two people are being compared.",
+    "explanationOne": "'Senior' refers to someone of higher rank, longer service, or greater age in a professional or institutional context, not typically used for family sibling relationships.",
+    "explanationTwo": "'Junior' means younger or of lower rank, which is the opposite of what the sentence requires since Dominic is older.",
+    "explanationThree": "'Younger' would imply Dominic was born after you, which directly contradicts the sentence's information that he was born five years before you."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Liverpool hope to win the match against Chelsea even though they know their .... are ....",
+    "options": [
+      "skills; baseless",
+      "chances; slim",
+      "requests; narrow",
+      "wishes; groundless"
+    ],
+    "correctAnswer": "chances; slim",
+    "correctExplanation": "'Chances are slim' is the correct collocation in English, meaning the probability of winning is low. This is a standard idiomatic expression used in sports and general contexts.",
+    "explanationOne": "'Skills are baseless' does not form a meaningful collocation. Skills cannot be described as 'baseless', which means without foundation or justification.",
+    "explanationTwo": "'Requests are narrow' is not a recognized collocation. 'Narrow' does not collocate meaningfully with 'requests' in this context.",
+    "explanationThree": "'Wishes are groundless' is not the natural expression used in this context. While 'groundless' means without basis, 'chances are slim' is the established idiomatic phrase for low probability."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "After failing in his final examination, he ................. a new strategy for the resit and passed it very well.",
+    "options": [
+      "advanced",
+      "demonstrated",
+      "devised",
+      "revised"
+    ],
+    "correctAnswer": "devised",
+    "correctExplanation": "'Devised' means to plan or invent something carefully. 'Devising a strategy' is the correct collocation — it means creating or developing a plan, which fits perfectly with someone who failed and needed a new approach.",
+    "explanationOne": "'Advanced' means to move forward or promote something. It does not collocate naturally with 'strategy' in the sense of creating one.",
+    "explanationTwo": "'Demonstrated' means to show or prove something. One cannot 'demonstrate a strategy' in the sense of creating it; you demonstrate it by applying it.",
+    "explanationThree": "'Revised' means to review or update something already existing. The sentence implies he created a new strategy, not that he updated an existing one."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "I wish I ................. as much opportunity as you have now.",
+    "options": [
+      "have",
+      "had had",
+      "had",
+      "have had"
+    ],
+    "correctAnswer": "had",
+    "correctExplanation": "After 'I wish', the verb takes the past subjunctive form to express an unreal wish about the present. 'I wish I had' expresses a desire for something currently not the case — the speaker does not have as much opportunity.",
+    "explanationOne": "'I wish I have' uses the present tense, which is incorrect after 'wish'. The past subjunctive is required to signal an unreal or contrary-to-fact condition.",
+    "explanationTwo": "'I wish I had had' would express an unreal wish about the past (something that didn't happen). Since 'you have now' refers to the present, the simple past subjunctive 'had' is appropriate.",
+    "explanationThree": "'I wish I have had' mixes present perfect with 'wish', which is grammatically incorrect. The past subjunctive 'had' is the required form for present unreal wishes."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Breakfast ................., we sat down to eat.",
+    "options": [
+      "being ready",
+      "been ready",
+      "be ready",
+      "was ready"
+    ],
+    "correctAnswer": "being ready",
+    "correctExplanation": "'Breakfast being ready' is an absolute phrase — a construction where a noun and a participle work together to modify the main clause without a conjunction. 'Being ready' serves as the participial element in this absolute phrase.",
+    "explanationOne": "'Been ready' uses the past participle without an auxiliary, which is grammatically incomplete in this absolute phrase construction.",
+    "explanationTwo": "'Be ready' uses the bare infinitive, which does not form a valid absolute phrase. The present participle 'being' is required.",
+    "explanationThree": "'Was ready' forms a separate finite clause, creating a run-on or requiring a conjunction like 'when' or 'after' to connect it to the main clause properly."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "But for your sister's ill-health, I ................. you.",
+    "options": [
+      "would not help",
+      "would have not helped",
+      "would not have helped",
+      "would not help"
+    ],
+    "correctAnswer": "would not have helped",
+    "correctExplanation": "'But for' is a conditional expression equivalent to 'if it were not for'. It introduces a third conditional (past hypothetical) where the result clause requires 'would have + past participle'. 'Would not have helped' is therefore correct.",
+    "explanationOne": "'Would not help' is the second conditional form, used for present or future hypotheticals — not for past counterfactual situations introduced by 'but for'.",
+    "explanationTwo": "'Would have not helped' places the adverb 'not' incorrectly. The standard word order is 'would not have helped', with 'not' before 'have'.",
+    "explanationThree": "The repeated 'would not help' remains incorrect for the same reason — it is the second conditional form and cannot be used for a past counterfactual situation."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Thieves stole ................. he bought in China.",
+    "options": [
+      "the many furnitures",
+      "the good furnitures",
+      "all the furniture",
+      "a furniture"
+    ],
+    "correctAnswer": "all the furniture",
+    "correctExplanation": "'Furniture' is an uncountable noun in English and cannot be pluralized or preceded by 'a/an'. 'All the furniture' correctly uses the definite article with the mass noun to refer to the total collection of items.",
+    "explanationOne": "'The many furnitures' incorrectly treats 'furniture' as countable by pluralizing it and using 'many'. Furniture is uncountable.",
+    "explanationTwo": "'The good furnitures' also incorrectly pluralizes 'furniture'. Regardless of the adjective used, 'furniture' remains uncountable and cannot take '-s'.",
+    "explanationThree": "'A furniture' incorrectly uses the indefinite article 'a' with an uncountable noun. Uncountable nouns cannot be preceded by 'a/an'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "He ................. there. (Choose the grammatically correct option)",
+    "options": [
+      "needs not to have gone",
+      "need not to go there",
+      "needs not to have gone",
+      "need not have gone"
+    ],
+    "correctAnswer": "need not have gone",
+    "correctExplanation": "'Need not have gone' is the correct modal perfect construction expressing that the action of going was unnecessary in retrospect. 'Need' as a modal auxiliary is not inflected (no '-s') and is followed by the bare infinitive perfect 'have gone'.",
+    "explanationOne": "'Needs not to have gone' incorrectly adds '-s' to the modal 'need' and adds 'to', which is not used with modal 'need'.",
+    "explanationTwo": "'Need not to go there' uses 'to' after the modal 'need', which is incorrect. Modal verbs are followed by bare infinitives, not 'to'-infinitives.",
+    "explanationThree": "The repeated option 'needs not to have gone' remains incorrect for the same reason — modal 'need' does not take '-s' inflection or 'to'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "We were happy when the Black Stars beat the Green Eagles but our joy was ................. as the Indomitable Lions beat us in the semi-finals.",
+    "options": [
+      "short-sighted",
+      "short-lived",
+      "uncertain",
+      "controlled"
+    ],
+    "correctAnswer": "short-lived",
+    "correctExplanation": "'Short-lived' is the correct idiomatic expression meaning lasting only a short time. The joy ended quickly when they were beaten in the semi-finals, making 'short-lived' the precise and natural choice.",
+    "explanationOne": "'Short-sighted' means lacking foresight or having poor vision. It describes poor planning or eyesight, not the brief duration of happiness.",
+    "explanationTwo": "'Uncertain' means doubtful or unpredictable. While the outcome was uncertain, the sentence describes the brief duration of joy, not its uncertainty.",
+    "explanationThree": "'Controlled' means restrained or regulated. It does not convey the idea that the joy ended quickly after a brief period."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "................. from abroad have helped many families.",
+    "options": [
+      "Transfers",
+      "Currencies",
+      "Remittances",
+      "Exchanges"
+    ],
+    "correctAnswer": "Remittances",
+    "correctExplanation": "'Remittances' is the precise financial term for money sent by someone working abroad to their family back home. It is the standard word used in economic and social contexts for this type of financial transfer.",
+    "explanationOne": "'Transfers' is a more general term for moving money from one account to another. While it can include remittances, it is not the specific term for money sent from abroad to families.",
+    "explanationTwo": "'Currencies' refers to the money system of a country (e.g., dollars, cedis). It does not refer to the act of sending money abroad.",
+    "explanationThree": "'Exchanges' refers to the process of trading one currency for another. It does not specifically denote money sent from abroad to support families."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "................. rich you may be, you cannot buy respect.",
+    "options": [
+      "However",
+      "Though",
+      "Whatever",
+      "As"
+    ],
+    "correctAnswer": "However",
+    "correctExplanation": "'However rich you may be' is the correct concessive construction, equivalent to 'No matter how rich you are'. 'However' before an adjective introduces a concessive clause expressing that the degree of richness does not change the outcome.",
+    "explanationOne": "'Though rich you may be' is a possible but less standard structure. 'Though' typically precedes a clause, not directly a bare adjective in modern usage.",
+    "explanationTwo": "'Whatever rich you may be' is grammatically incorrect. 'Whatever' precedes nouns or noun clauses (e.g., 'whatever you do'), not adjectives.",
+    "explanationThree": "'As rich you may be' is not standard English. 'As' in concessive constructions requires the structure 'Rich as you may be', not 'As rich you may be'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The farmer, as well as his sons, ................. maize.",
+    "options": [
+      "grow",
+      "were grow",
+      "grows",
+      "have been growing"
+    ],
+    "correctAnswer": "grows",
+    "correctExplanation": "When a subject is connected to additional nouns by 'as well as', 'together with', or 'along with', the verb agrees with the main subject only — the farmer (singular). 'Grows' is the correct third-person singular form.",
+    "explanationOne": "'Grow' is the plural form and would be used if the subject were 'the farmer and his sons'. The phrase 'as well as his sons' is parenthetical and does not make the subject plural.",
+    "explanationTwo": "'Were grow' is not a grammatical construction in English. 'Were' is a past plural auxiliary and cannot combine with a bare infinitive in this way.",
+    "explanationThree": "'Have been growing' uses a plural auxiliary 'have', which is inconsistent with the singular subject 'the farmer'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "My friend and counsellor ................. gone.",
+    "options": [
+      "are",
+      "is",
+      "has",
+      "was"
+    ],
+    "correctAnswer": "has",
+    "correctExplanation": "'My friend and counsellor' refers to one person who plays both roles. When 'and' connects two nouns referring to the same person, the verb is singular. 'Has gone' is the correct present perfect singular form.",
+    "explanationOne": "'Are' is the plural form of the verb 'to be'. Since 'friend and counsellor' refers to one person, a plural verb is incorrect.",
+    "explanationTwo": "'Is' would be used in the simple present (e.g., 'My friend and counsellor is here'), but 'gone' requires the auxiliary 'has' for the present perfect.",
+    "explanationThree": "'Was' is the simple past singular of 'to be'. It cannot be used as the auxiliary for the present perfect 'gone'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "It was dishonest on your part for ................. the cost of the machine you purchased for the club.",
+    "options": [
+      "exaggerating",
+      "expanding",
+      "inflating",
+      "documenting"
+    ],
+    "correctAnswer": "inflating",
+    "correctExplanation": "'Inflating the cost' is the correct collocation, meaning to artificially increase or exaggerate a price or figure. This is the standard expression used when someone dishonestly raises the stated cost of something.",
+    "explanationOne": "'Exaggerating the cost' is close in meaning and somewhat acceptable, but 'inflating' is the more precise financial and idiomatic term used for dishonestly increasing a cost figure.",
+    "explanationTwo": "'Expanding the cost' is not a standard collocation. 'Expand' refers to increasing size or scope, not the dishonest manipulation of financial figures.",
+    "explanationThree": "'Documenting the cost' means recording it, which is a neutral and honest act. It has no dishonest connotation and is completely unrelated to the meaning required."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "My father didn't take ................. to my coming home late last night.",
+    "options": [
+      "kind",
+      "kinder",
+      "kindly",
+      "kindness"
+    ],
+    "correctAnswer": "kindly",
+    "correctExplanation": "'Take kindly to' is a fixed idiomatic expression meaning to respond positively or favorably to something. 'Didn't take kindly to' means he disapproved of or was displeased by the late arrival. Only 'kindly' works in this fixed phrase.",
+    "explanationOne": "'Kind' is an adjective. The idiom 'take kindly to' requires the adverb 'kindly', not the adjective 'kind'.",
+    "explanationTwo": "'Kinder' is the comparative adjective form and does not fit the fixed idiomatic expression 'take kindly to'.",
+    "explanationThree": "'Kindness' is a noun. The expression specifically uses the adverb 'kindly' — a noun cannot replace an adverb in this fixed collocation."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The government receives ................. from several countries.",
+    "options": [
+      "grants-in-aids",
+      "grants-in aid",
+      "grants'-in aids",
+      "grant-in-aid"
+    ],
+    "correctAnswer": "grant-in-aid",
+    "correctExplanation": "'Grant-in-aid' is the correct singular compound noun. In context, the government receives this type of funding (used generically or as an uncountable concept). The proper plural, if needed, would be 'grants-in-aid', but the singular form 'grant-in-aid' fits the idiomatic and formal usage here.",
+    "explanationOne": "'Grants-in-aids' incorrectly pluralizes both 'grants' and 'aids'. In compound nouns, typically only the principal noun is pluralized.",
+    "explanationTwo": "'Grants-in aid' lacks the hyphen after 'in' and incorrectly splits the compound. The correct form hyphenates the full compound: 'grant-in-aid'.",
+    "explanationThree": "'Grants'-in aids' incorrectly uses a possessive apostrophe on 'grants' and pluralizes 'aids'. Neither modification is appropriate for this compound noun."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Identify the sentence that has the appropriate punctuation.",
+    "options": [
+      "Rescue workers, found the frightened hungry child",
+      "Rescue workers found the frightened, hungry child.",
+      "Rescue workers found, the frightened hungry child.",
+      "Rescue workers found the frightened hungry, child."
+    ],
+    "correctAnswer": "Rescue workers found the frightened, hungry child.",
+    "correctExplanation": "When two or more coordinate adjectives both modify the same noun, they are separated by a comma. 'Frightened' and 'hungry' both independently modify 'child', so a comma between them is correct. No comma should separate the subject from the verb or the adjectives from the noun.",
+    "explanationOne": "'Rescue workers, found the frightened hungry child' incorrectly places a comma between the subject and the verb, which is a punctuation error.",
+    "explanationTwo": "'Rescue workers found, the frightened hungry child' incorrectly places a comma after the verb 'found', separating it from its object.",
+    "explanationThree": "'Rescue workers found the frightened hungry, child' incorrectly places a comma between the final adjective 'hungry' and the noun 'child', disrupting the natural flow of the noun phrase."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "You will ................. your position as the director of the company if you misappropriate funds.",
+    "options": [
+      "loose",
+      "lose",
+      "loss",
+      "loosen"
+    ],
+    "correctAnswer": "lose",
+    "correctExplanation": "'Lose' means to be deprived of something or to fail to keep something. 'You will lose your position' correctly expresses the consequence of misappropriating funds.",
+    "explanationOne": "'Loose' is an adjective meaning not tight or free. It can also be a verb meaning to release, but in this context it does not convey the meaning of being deprived of a position.",
+    "explanationTwo": "'Loss' is a noun referring to the act or experience of losing something. A verb is required in this sentence, not a noun.",
+    "explanationThree": "'Loosen' means to make something less tight. It does not have the meaning of losing or being deprived of a position or title."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The two countries have ................. all diplomatic links due to the on-going conflict at the border.",
+    "options": [
+      "severed",
+      "seviered",
+      "servered",
+      "served"
+    ],
+    "correctAnswer": "severed",
+    "correctExplanation": "'Severed' means to cut off or end completely. 'Severing diplomatic links' is the standard idiomatic expression for formally ending diplomatic relations between countries.",
+    "explanationOne": "'Seviered' is not a word in English. It is a misspelling of 'severed' and has no grammatical or lexical standing.",
+    "explanationTwo": "'Servered' is also not a standard English word. It appears to be a confused misspelling combining 'served' and 'severed'.",
+    "explanationThree": "'Served' means to carry out a duty or provide a service. While it is a real word, it does not convey the meaning of ending or cutting off diplomatic ties."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The police have arrested criminals .................",
+    "options": [
+      "many a time",
+      "many a times",
+      "many at time",
+      "many at times"
+    ],
+    "correctAnswer": "many a time",
+    "correctExplanation": "'Many a time' is a fixed idiomatic expression in English meaning 'on many occasions' or 'frequently'. It is always singular — 'many a time', never 'many a times'.",
+    "explanationOne": "'Many a times' is incorrect because 'many a' takes a singular noun. 'Time' must remain singular in this fixed expression.",
+    "explanationTwo": "'Many at time' is not a standard English expression. The preposition 'at' is incorrect in this idiomatic phrase.",
+    "explanationThree": "'Many at times' combines incorrect preposition usage with an unnecessary plural, producing a non-standard and grammatically incorrect phrase."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The Principal ................. the students to be abreast ................. time.",
+    "options": [
+      "advised; with",
+      "admonished; with",
+      "advised; of",
+      "reprimanded; by"
+    ],
+    "correctAnswer": "advised; of",
+    "correctExplanation": "'Advised' collocates with the action of giving guidance or recommendation, which fits the context. 'Abreast of' is the correct prepositional phrase meaning 'up to date with' — the fixed collocation is 'abreast of', not 'abreast with'.",
+    "explanationOne": "'Advised; with' uses the wrong preposition. 'Abreast with' is non-standard; the correct expression is 'abreast of'.",
+    "explanationTwo": "'Admonished; with' uses 'admonished' (meaning scolded or warned sternly) which has a negative connotation inconsistent with encouraging awareness, and pairs it with the wrong preposition 'with'.",
+    "explanationThree": "'Reprimanded; by' uses 'reprimanded' which means to formally scold or rebuke. This is too harsh for the context of encouraging students, and 'by' is not the correct preposition for 'abreast'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Kojo has been acting funny of late but he has now gone round the bend. This means that Kojo is .....",
+    "options": [
+      "dead",
+      "mad",
+      "lost",
+      "worried"
+    ],
+    "correctAnswer": "mad",
+    "correctExplanation": "'Gone round the bend' is an English idiom meaning to have become mentally unstable or crazy. In this context, it indicates that Kojo has lost his sanity or is behaving irrationally.",
+    "explanationOne": "'Dead' is incorrect. 'Gone round the bend' is not a euphemism for death in English idiom.",
+    "explanationTwo": "'Lost' could refer to being physically or figuratively without direction, but it does not capture the specific meaning of mental instability conveyed by this idiom.",
+    "explanationThree": "'Worried' implies anxiety or concern, which is far too mild to represent the meaning of 'gone round the bend', which specifically refers to madness or irrational behavior."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "That dead goat ................. on the road since last week.",
+    "options": [
+      "has laid",
+      "lay",
+      "has lain",
+      "has lied"
+    ],
+    "correctAnswer": "has lain",
+    "correctExplanation": "'Has lain' is the present perfect of the intransitive verb 'lie' (to recline or be in a horizontal position). Since the goat is lying on the road and has been doing so since last week, 'has lain' is the correct form.",
+    "explanationOne": "'Has laid' is the present perfect of the transitive verb 'lay' (to place something). 'Laid' requires an object — a goat cannot 'lay' itself. The intransitive 'lie/lain' is correct here.",
+    "explanationTwo": "'Lay' is the simple past of 'lie'. The sentence requires the present perfect (since last week — up to now), not the simple past.",
+    "explanationThree": "'Has lied' is the present perfect of 'lie' meaning to tell an untruth. A goat cannot tell lies; the required meaning is the physical act of reclining."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Which of the two choices is ................. satisfactory?",
+    "options": [
+      "least",
+      "less",
+      "little",
+      "lesser"
+    ],
+    "correctAnswer": "less",
+    "correctExplanation": "'Less' is the comparative form of 'little', used with uncountable concepts or qualities — here, the degree of satisfaction. When comparing two options, the comparative 'less' (not the superlative 'least') is required.",
+    "explanationOne": "'Least' is the superlative form and is used when comparing three or more items. Since only two choices are being compared, 'less' is the correct form.",
+    "explanationTwo": "'Little' is the base form (positive degree) and cannot be used for comparisons between two items. A comparative form is required.",
+    "explanationThree": "'Lesser' is used in specific formal or literary contexts to mean 'of less importance' (e.g., 'lesser evil'). It is not used as a comparative intensifier with adjectives like 'satisfactory'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The police have assured the nation that they have adopted ................. measures to check ................. at the stadium.",
+    "options": [
+      "stringent; hooliganism",
+      "possible; spectators",
+      "fallible; rioting",
+      "alarming; violence"
+    ],
+    "correctAnswer": "stringent; hooliganism",
+    "correctExplanation": "'Stringent measures' is the correct collocation for strict, severe controls. 'Hooliganism' is the correct noun for rowdy, violent, or destructive behavior, especially at sporting events — exactly what police would seek to prevent.",
+    "explanationOne": "'Possible measures to check spectators' makes no sense — spectators are not a problem to be checked; their disruptive behavior is. 'Possible' is also too weak a word for official police assurance.",
+    "explanationTwo": "'Fallible measures' would mean unreliable or prone to error — the opposite of what police would assure the public they've adopted.",
+    "explanationThree": "'Alarming measures to check violence' is problematic because 'alarming' modifies the police measures negatively (alarming = causing alarm), not the intended behavior being controlled."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The prisoner was on ................. for several months before he was arrested.",
+    "options": [
+      "break off",
+      "the run",
+      "the guard",
+      "the look out"
+    ],
+    "correctAnswer": "the run",
+    "correctExplanation": "'On the run' is an idiomatic expression meaning to be fleeing from law enforcement or hiding to avoid capture. It correctly describes the prisoner's situation before being arrested.",
+    "explanationOne": "'On break off' is not a recognized idiomatic expression in English. It does not describe someone evading capture.",
+    "explanationTwo": "'On the guard' is not the standard idiomatic form. 'On guard' means being alert or watchful, which does not describe a fugitive's situation.",
+    "explanationThree": "'On the look out' means to be watching carefully for something. While related to vigilance, it does not describe someone fleeing from authorities."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Although Araba is only twelve years old, she can easily ................. sixteen.",
+    "options": [
+      "pass for",
+      "give into",
+      "give up",
+      "pass"
+    ],
+    "correctAnswer": "pass for",
+    "correctExplanation": "'Pass for' is the correct phrasal verb meaning to be accepted as or mistaken for something or someone else. 'She can pass for sixteen' means she looks or seems old enough to be sixteen, even though she is only twelve.",
+    "explanationOne": "'Give into' (more correctly 'give in to') means to surrender or yield to something. It has no meaning related to appearing to be a certain age.",
+    "explanationTwo": "'Give up' means to stop trying or to abandon something. It is completely unrelated to the meaning of appearing older than one's actual age.",
+    "explanationThree": "'Pass' alone without the preposition 'for' does not convey the idiomatic meaning of being mistaken for a certain age. The preposition 'for' is essential to the meaning."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The children were playing noisily in the .................",
+    "options": [
+      "compound",
+      "compounds",
+      "a compound",
+      "compounding"
+    ],
+    "correctAnswer": "compound",
+    "correctExplanation": "'Compound' is used here as a singular uncountable or definite location without needing an article in this context. It refers to the enclosed area around a building, and 'the compound' is the natural, idiomatic phrasing.",
+    "explanationOne": "'Compounds' is an unnecessary plural here. The children play in a specific single compound, so no plural is needed.",
+    "explanationTwo": "'A compound' would be acceptable if referring to an unspecified compound, but 'the compound' is more natural when referring to a known, specific place.",
+    "explanationThree": "'Compounding' is a gerund or present participle meaning the act of making something worse or combining elements. It has no meaning as a location."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Neither of the two reports ................. been submitted.",
+    "options": [
+      "have",
+      "has",
+      "had",
+      "were"
+    ],
+    "correctAnswer": "has",
+    "correctExplanation": "'Neither' used as a pronoun or determiner takes a singular verb. Even though two reports are referenced, 'neither' is grammatically singular, requiring 'has'.",
+    "explanationOne": "'Have' is the plural form of the auxiliary and is incorrect because 'neither' is treated as a singular subject in standard grammar.",
+    "explanationTwo": "'Had' is the past tense/past perfect form. The sentence uses 'been', forming a present perfect, which requires the present auxiliary 'has'.",
+    "explanationThree": "'Were' is a past plural linking verb and cannot serve as the auxiliary for 'been' in a present perfect construction."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The committee decided to ................. the meeting until the following Monday.",
+    "options": [
+      "postpone",
+      "cancel",
+      "abandon",
+      "reschedule"
+    ],
+    "correctAnswer": "postpone",
+    "correctExplanation": "'Postpone' means to put off or delay an event to a later time. Since the meeting was moved to the following Monday (not cancelled), 'postpone' is the most precise word.",
+    "explanationOne": "'Cancel' means to call off an event entirely. Since the meeting was rescheduled, it was not cancelled.",
+    "explanationTwo": "'Abandon' means to give up or leave permanently. It implies the meeting would never happen, which contradicts the fact that a new date was set.",
+    "explanationThree": "'Reschedule' is close in meaning but typically implies actively setting a new time. 'Postpone' more naturally collocates with 'until' in formal English."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The students were asked to ................. to the school's code of conduct.",
+    "options": [
+      "adhere",
+      "conform",
+      "succumb",
+      "subscribe"
+    ],
+    "correctAnswer": "adhere",
+    "correctExplanation": "'Adhere to' means to follow or stick to rules, principles, or standards. It is the correct and most precise collocation for following a code of conduct.",
+    "explanationOne": "'Conform' also works with 'to' but is slightly less formal and precise than 'adhere' in the context of institutional codes of conduct.",
+    "explanationTwo": "'Succumb to' means to yield to pressure, temptation, or illness. It carries a negative connotation and implies unwilling surrender, not voluntary compliance.",
+    "explanationThree": "'Subscribe to' typically means to agree with a belief or to pay for a service. It does not naturally collocate with a code of conduct in formal usage."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The ................. of the missing child was announced on national television.",
+    "options": [
+      "discovery",
+      "invention",
+      "finding out",
+      "exposure"
+    ],
+    "correctAnswer": "discovery",
+    "correctExplanation": "'Discovery' refers to finding something that was previously unknown or hidden. Finding a missing child is correctly described as a discovery, and it collocates naturally with 'announced'.",
+    "explanationOne": "'Invention' means creating something new that did not exist before. A missing child is found, not invented.",
+    "explanationTwo": "'Finding out' is a phrasal verb, not a noun, and cannot be the subject of a passive announcement in formal writing.",
+    "explanationThree": "'Exposure' refers to revealing something hidden, often a secret or scandal. It does not typically describe finding a missing person."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The doctor advised him to take ................. rest after the surgery.",
+    "options": [
+      "a plenty of",
+      "much",
+      "adequate",
+      "many"
+    ],
+    "correctAnswer": "adequate",
+    "correctExplanation": "'Adequate rest' means sufficient or enough rest, and is the natural collocation in medical or formal advice. 'Adequate' is the most precise and formal adjective here.",
+    "explanationOne": "'A plenty of' is not standard English. The correct form would be 'plenty of', but it is too informal for medical advice.",
+    "explanationTwo": "'Much rest' is grammatically possible but less idiomatic when giving formal medical advice. 'Adequate' is the preferred adjective in this context.",
+    "explanationThree": "'Many rest' is grammatically incorrect because 'rest' is uncountable. 'Many' is used only with countable nouns."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The politician's speech was full of ................. promises that could never be fulfilled.",
+    "options": [
+      "vacant",
+      "hollow",
+      "empty",
+      "vain"
+    ],
+    "correctAnswer": "empty",
+    "correctExplanation": "'Empty promises' is the standard idiomatic collocation in English, meaning promises made without intention or ability to fulfil them. This is a fixed expression.",
+    "explanationOne": "'Vacant promises' is not a recognized collocation in English. 'Vacant' is used for unoccupied spaces or blank expressions, not promises.",
+    "explanationTwo": "'Hollow promises' is acceptable and used informally, but 'empty promises' is the more established and widely recognized idiomatic collocation.",
+    "explanationThree": "'Vain promises' means futile or unsuccessful ones, which is related but less idiomatic than 'empty promises' for describing deliberately unfulfilled commitments."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The government has promised to ................. the new law before the end of the year.",
+    "options": [
+      "enact",
+      "enact upon",
+      "put in",
+      "activate"
+    ],
+    "correctAnswer": "enact",
+    "correctExplanation": "'Enact' is the correct legal term meaning to make a bill into law through official legislative process. 'Enact a law' is the standard collocation.",
+    "explanationOne": "'Enact upon' is redundant and non-standard. 'Enact' is used without a preposition in this context.",
+    "explanationTwo": "'Put in' is an informal phrasal verb and lacks the legal precision required when discussing legislation.",
+    "explanationThree": "'Activate' refers to making something operational. Laws are enacted or passed, not activated."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The nurse attended ................. the patient throughout the night.",
+    "options": [
+      "to",
+      "on",
+      "for",
+      "with"
+    ],
+    "correctAnswer": "to",
+    "correctExplanation": "'Attend to' is the correct phrasal verb meaning to take care of or deal with someone or something. 'Attended to the patient' is the standard medical and caregiving expression.",
+    "explanationOne": "'Attend on' is an archaic form that means to serve or wait upon someone. In modern usage, 'attend to' is the standard and preferred form.",
+    "explanationTwo": "'Attend for' is not a recognized prepositional collocation with 'attend' in the sense of caring for a patient.",
+    "explanationThree": "'Attend with' is not standard English. The verb 'attend' in the sense of caring collocates specifically with the preposition 'to'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The two leaders shook hands and agreed to ................. their differences.",
+    "options": [
+      "settle",
+      "iron out",
+      "solve",
+      "erase"
+    ],
+    "correctAnswer": "iron out",
+    "correctExplanation": "'Iron out differences' is the correct idiomatic expression meaning to resolve disagreements or smooth over problems through discussion. It is the most natural fit for a diplomatic context.",
+    "explanationOne": "'Settle differences' is acceptable and commonly used, but 'iron out' is the more idiomatic and precise phrase when describing the process of resolving specific points of disagreement.",
+    "explanationTwo": "'Solve differences' is not the standard collocation. 'Solve' typically collocates with 'problems', 'equations', or 'mysteries', not 'differences'.",
+    "explanationThree": "'Erase differences' is not an established collocation. 'Erase' refers to physically removing marks and is not used idiomatically for resolving disagreements."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "He has lived in this city ................. ten years.",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "during"
+    ],
+    "correctAnswer": "for",
+    "correctExplanation": "'For' is used with the present perfect to indicate a duration of time — how long something has been happening. 'For ten years' correctly expresses the length of time he has lived there.",
+    "explanationOne": "'Since' is used with a specific point in time (e.g., 'since 2014'), not a duration like 'ten years'.",
+    "explanationTwo": "'From' indicates the starting point of an action (e.g., 'from Monday to Friday') and is not used with the present perfect in the same way 'for' is.",
+    "explanationThree": "'During' indicates something happening within a particular period (e.g., 'during the meeting') but does not indicate duration with a number of years."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The headmaster commended the students ................. their excellent performance.",
+    "options": [
+      "for",
+      "on",
+      "about",
+      "with"
+    ],
+    "correctAnswer": "for",
+    "correctExplanation": "'Commend someone for something' is the correct prepositional collocation. 'Commended for their excellent performance' correctly uses 'for' to indicate the reason for the commendation.",
+    "explanationOne": "'Commend on' is not standard. 'Comment on' is correct, but 'commend on' confuses two different verbs.",
+    "explanationTwo": "'Commend about' is not a recognized collocation. 'About' is not used with 'commend' to give the reason for praise.",
+    "explanationThree": "'Commend with' is not standard English in this context. The preposition 'for' is the only accepted collocation with 'commend' when indicating the reason."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The boy was punished ................. stealing from his classmate.",
+    "options": [
+      "because",
+      "for",
+      "since",
+      "as"
+    ],
+    "correctAnswer": "for",
+    "correctExplanation": "'Punished for' is the correct prepositional collocation. 'For' indicates the reason or cause of the punishment, and this is the standard way to express the grounds for punishment in English.",
+    "explanationOne": "'Punished because' would require a full clause to follow (e.g., 'because he stole'), not a gerund. It cannot directly precede 'stealing' as a gerund.",
+    "explanationTwo": "'Punished since' does not make grammatical sense as a reason marker in this context. 'Since' is used for time or causation in full clauses.",
+    "explanationThree": "'Punished as' introduces a comparison or simultaneous action, not a reason. It would require a full clause, not a gerund phrase."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "Kofi is taller than .................",
+    "options": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+    ],
+    "correctAnswer": "me",
+    "correctExplanation": "In informal and conversational English, the object pronoun 'me' is standard after comparisons using 'than'. The full form would be 'taller than I am', but in short comparisons, 'me' is the accepted modern usage.",
+    "explanationOne": "'I' is technically correct in formal grammar (elliptical clause: 'than I [am]'), but in standard modern usage, 'me' is the conventionally accepted form in short comparative structures.",
+    "explanationTwo": "'Myself' is a reflexive pronoun and is not used in comparative structures. It is only used when the subject and object of a verb are the same person.",
+    "explanationThree": "'Mine' is a possessive pronoun meaning 'belonging to me'. It cannot be used in a comparative structure of this kind."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The manager, together with his staff, ................. working on the new project.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "correctAnswer": "is",
+    "correctExplanation": "When the subject is joined to additional nouns by 'together with', 'along with', or 'as well as', the verb agrees with the main subject only — 'the manager', which is singular. 'Is' is the correct singular verb.",
+    "explanationOne": "'Are' is the plural form and would be correct if the subject were 'the manager and his staff'. 'Together with' does not make the subject plural.",
+    "explanationTwo": "'Were' is the past plural form. The sentence is in the present tense and the subject is singular, ruling out 'were'.",
+    "explanationThree": "'Have been' uses a plural auxiliary 'have', which is inconsistent with the singular subject 'the manager'."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "He was charged ................. assault by the police.",
+    "options": [
+      "for",
+      "of",
+      "with",
+      "on"
+    ],
+    "correctAnswer": "with",
+    "correctExplanation": "'Charged with' is the fixed legal prepositional collocation. Someone is always 'charged with' a crime, never 'charged for' or 'charged of' in legal contexts.",
+    "explanationOne": "'Charged for' is used in financial contexts (e.g., 'charged for the service'), not for criminal charges.",
+    "explanationTwo": "'Charged of' is not a standard English prepositional phrase. In legal language, the correct preposition is always 'with'.",
+    "explanationThree": "'Charged on' is not a recognized collocation in legal or general English usage."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "She was the ................. person to arrive at the venue.",
+    "options": [
+      "latter",
+      "last",
+      "latest",
+      "later"
+    ],
+    "correctAnswer": "last",
+    "correctExplanation": "'Last' means final in a sequence or order. 'The last person to arrive' correctly identifies her as the final arrival. This is a superlative concept involving order.",
+    "explanationOne": "'Latter' refers to the second of two previously mentioned things. It cannot be used when talking about a position in a sequence of arrivals.",
+    "explanationTwo": "'Latest' refers to the most recent or most up-to-date thing. While sometimes interchangeable with 'last', 'latest' implies recency, not finality in a sequence.",
+    "explanationThree": "'Later' is a comparative adverb meaning at a subsequent time. It cannot be used as a superlative adjective to describe the final person in a sequence."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "If I were you, I ................. that opportunity.",
+    "options": [
+      "will take",
+      "would take",
+      "would have taken",
+      "took"
+    ],
+    "correctAnswer": "would take",
+    "correctExplanation": "This is a second conditional sentence expressing a hypothetical situation in the present. The structure is 'If + past simple, ... would + base verb'. 'Would take' is the correct form for the result clause.",
+    "explanationOne": "'Will take' is used in first conditionals for real and possible situations. 'If I were you' signals an unreal/hypothetical condition, requiring 'would'.",
+    "explanationTwo": "'Would have taken' is the third conditional form, used for past hypotheticals. Since 'If I were you' refers to the present, the third conditional is incorrect.",
+    "explanationThree": "'Took' is the simple past and cannot stand alone as the result clause of a conditional sentence without an auxiliary."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The accused was ................. guilty by the court.",
+    "options": [
+      "found",
+      "judged",
+      "proven",
+      "ruled"
+    ],
+    "correctAnswer": "found",
+    "correctExplanation": "'Found guilty' is the standard legal expression used when a court determines that someone has committed a crime. It is the established collocation in judicial language.",
+    "explanationOne": "'Judged guilty' is not the conventional legal expression. Courts 'find' defendants guilty or not guilty, not 'judge' them guilty in this phrasing.",
+    "explanationTwo": "'Proven guilty' is sometimes used but is less idiomatic than 'found guilty' in formal legal contexts. 'Found' is the established legal collocation.",
+    "explanationThree": "'Ruled guilty' is not standard legal language. Judges 'rule' on matters of law but 'find' on matters of fact such as guilt."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The president ................. a national day of mourning after the disaster.",
+    "options": [
+      "announced",
+      "declared",
+      "stated",
+      "proclaimed"
+    ],
+    "correctAnswer": "declared",
+    "correctExplanation": "'Declared a national day of mourning' is the correct and standard collocation. 'Declare' is the official verb used when a head of state formally designates an official period or status.",
+    "explanationOne": "'Announced' means to make information public. While related, 'declare' carries the official, formal, and authoritative weight required for designating a national day.",
+    "explanationTwo": "'Stated' means to express something in words. It is too neutral and lacks the formal proclamatory power required in this official context.",
+    "explanationThree": "'Proclaimed' is close but more archaic and is typically used for constitutional proclamations. 'Declared' is the standard modern collocation for national days."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "The journalist tried to ................. the truth from the reluctant witness.",
+    "options": [
+      "extract",
+      "remove",
+      "pull out",
+      "obtain"
+    ],
+    "correctAnswer": "extract",
+    "correctExplanation": "'Extract the truth' or 'extract information' is the standard collocation, meaning to obtain something with difficulty. It is the precise and formal verb for drawing out information from an unwilling source.",
+    "explanationOne": "'Remove the truth' does not make semantic sense. 'Remove' means to take something away, not to draw it out from someone.",
+    "explanationTwo": "'Pull out the truth' is informal and not the established collocation in formal writing or journalism contexts.",
+    "explanationThree": "'Obtain the truth' is possible but lacks the nuance of difficulty that 'extract' carries. 'Extract' implies the witness was resistant, which fits the context."
+  },
+  {
+    "courseCode": "ENGL 157",
+    "courseName": "Communication Skills I",
+    "question": "She went to the market ................. buy some vegetables.",
+    "options": [
+      "so as to",
+      "in order to",
+      "for to",
+      "to"
+    ],
+    "correctAnswer": "to",
+    "correctExplanation": "The simplest and most natural way to express purpose in English is to use 'to' (the infinitive of purpose). 'She went to the market to buy' is grammatically clean and idiomatic.",
+    "explanationOne": "'So as to' is a formal alternative to 'to' for purpose. While grammatically correct, it is unnecessarily formal for a simple sentence about going to the market.",
+    "explanationTwo": "'In order to' is also correct and emphatic but unnecessarily wordy for this simple conversational context. 'To' alone suffices.",
+    "explanationThree": "'For to' is an archaic and dialectal construction not accepted in standard modern English grammar."
+  }
+]

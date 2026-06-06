@@ -1,0 +1,1603 @@
+[
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Le chat est … la fenêtre.",
+    "options": [
+      "A. sur",
+      "B. sous",
+      "C. entre",
+      "D. près de"
+    ],
+    "correctAnswer": "A. sur",
+    "correctExplanation": "The correct answer is 'sur' (on). When describing where a cat is positioned relative to a window, 'sur' indicates the cat is on the windowsill or perched on the window area. This is a common position for cats to rest and observe the outside.",
+    "explanationOne": "Sous means under or beneath. A cat would not typically be described as being under a window unless it were sitting below the sill.",
+    "explanationTwo": "Entre means between. This preposition would be used if the cat were between two objects, not in relation to a single window.",
+    "explanationThree": "Près de means near or close to. While this could suggest proximity to a window, 'sur' more precisely indicates the cat is actually on the window area."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Les enfants jouent … le parc.",
+    "options": [
+      "A. dans",
+      "B. sur",
+      "C. devant",
+      "D. entre"
+    ],
+    "correctAnswer": "A. dans",
+    "correctExplanation": "The correct answer is 'dans' (in). When describing the location of children playing, 'dans' indicates they are within the park area, surrounded by the park's boundaries and features. This is the standard preposition for describing activities happening within a defined space.",
+    "explanationOne": "Sur means on. Children playing would be on the ground within the park, but 'dans' better captures the idea of being in the park's space.",
+    "explanationTwo": "Devant means in front of. This would suggest the children are playing directly in front of the park, not within it.",
+    "explanationThree": "Entre means between. This doesn't accurately describe the children's location within the park's general area."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Kofi : Où est le fromage ? Ama : C'est dans le frigo. J'ai acheté assez … fromage hier.",
+    "options": [
+      "A. le",
+      "B. du",
+      "C. de",
+      "D. de la"
+    ],
+    "correctAnswer": "B. du",
+    "correctExplanation": "The correct answer is 'du' (some/of the). This is the partitive article used with masculine singular nouns like 'fromage' (cheese). In French, when you're talking about an unspecified quantity of something, the partitive article is required. 'Du fromage' means 'some cheese' or 'a quantity of cheese.'",
+    "explanationOne": "Le is the definite article for masculine singular nouns. It would be used before a specific cheese, not for an unspecified quantity.",
+    "explanationTwo": "De is used in negative constructions or after certain expressions, but not in this affirmative context where we need the partitive.",
+    "explanationThree": "De la is the partitive article for feminine singular nouns. 'Fromage' is masculine, so 'du' is the correct partitive form."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Alex boit une tasse … café. Il est content.",
+    "options": [
+      "A. de la",
+      "B. du",
+      "C. des",
+      "D. de"
+    ],
+    "correctAnswer": "B. du",
+    "correctExplanation": "The correct answer is 'du' (some/of the). This is the partitive article used with masculine singular nouns. 'Café' (coffee) is masculine singular, so 'du' is the appropriate partitive article. The expression 'une tasse de café' means 'a cup of coffee,' and 'du' indicates an unspecified quantity of coffee.",
+    "explanationOne": "De la is the partitive for feminine nouns. Since 'café' is masculine, this is incorrect.",
+    "explanationTwo": "Des is the partitive for plural nouns. We are discussing a single cup of coffee, not multiple items.",
+    "explanationThree": "De is used in negative constructions or after certain expressions, not in this affirmative statement about enjoying coffee."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour faire un gâteau, il faut … farine.",
+    "options": [
+      "A. de la",
+      "B. du",
+      "C. des",
+      "D. de"
+    ],
+    "correctAnswer": "A. de la",
+    "correctExplanation": "The correct answer is 'de la' (some/of the). This is the partitive article used with feminine singular nouns. 'Farine' (flour) is feminine singular, making 'de la' the correct partitive form. The sentence means 'To make a cake, you need some flour,' indicating an unspecified quantity.",
+    "explanationOne": "Du is the partitive for masculine singular nouns. 'Farine' is feminine, so this is incorrect.",
+    "explanationTwo": "Des is the partitive for plural nouns. Flour is typically treated as a singular uncountable noun in this context.",
+    "explanationThree": "De is used in negative expressions or after certain determiners, not for this affirmative statement about an ingredient needed."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Nous mangeons toujours … viande au restaurant Mardol.",
+    "options": [
+      "A. de la",
+      "B. du",
+      "C. de",
+      "D. do"
+    ],
+    "correctAnswer": "A. de la",
+    "correctExplanation": "The correct answer is 'de la' (some/of the). This is the partitive article for feminine singular nouns. 'Viande' (meat) is feminine, making 'de la' the appropriate choice. The sentence indicates that we always eat some meat at the Mardol restaurant, referring to an unspecified quantity.",
+    "explanationOne": "Du is the partitive for masculine nouns. 'Viande' is feminine, so this is incorrect.",
+    "explanationTwo": "De is incomplete in this context. We need the full partitive article 'de la' for feminine nouns.",
+    "explanationThree": "'Do' is not a French word and is clearly incorrect."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Michel n'a pas … pain. Il faut lui en donner.",
+    "options": [
+      "A. de la",
+      "B. des",
+      "C. de",
+      "D. du"
+    ],
+    "correctAnswer": "C. de",
+    "correctExplanation": "The correct answer is 'de' (any/of). In negative sentences in French, the partitive article is replaced by simply 'de.' The sentence means 'Michel doesn't have any bread. We need to give him some.' The use of 'de' in negatives is a fundamental French grammar rule.",
+    "explanationOne": "De la is used in affirmative statements with feminine nouns, not in negative sentences.",
+    "explanationTwo": "Des is the partitive for plural items in affirmative statements, not used in negations.",
+    "explanationThree": "Du is used in affirmative statements with masculine nouns, not in negative sentences where 'de' replaces the partitive."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "… eau, s'il vous plaît.",
+    "options": [
+      "A. D'",
+      "B. de",
+      "C. de l'",
+      "D. de la"
+    ],
+    "correctAnswer": "C. de l'",
+    "correctExplanation": "The correct answer is 'de l'' (some/of the water). This is the partitive article used before a vowel with nouns starting with 'eau.' In French, 'eau' is feminine, and when the partitive precedes a vowel sound, it combines with the article to form 'de l'.' The sentence means 'Some water, please,' a common restaurant request.",
+    "explanationOne": "D' is incomplete. While 'd' is used before vowels, the partitive article must include the article 'de l''.",
+    "explanationTwo": "De is used only in negative contexts or after certain expressions, not here for an affirmative request.",
+    "explanationThree": "De la is used with feminine nouns, but 'eau' requires 'de l'' because it starts with a vowel, causing contraction."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Comme entrée, je veux … salade.",
+    "options": [
+      "A. de",
+      "B. du",
+      "C. des",
+      "D. de la"
+    ],
+    "correctAnswer": "D. de la",
+    "correctExplanation": "The correct answer is 'de la' (some/of the). This is the partitive article for feminine singular nouns. 'Salade' (salad) is feminine, making 'de la' the correct choice. The sentence means 'As an appetizer, I want some salad,' indicating an unspecified quantity of salad.",
+    "explanationOne": "De is used in negative contexts or after certain expressions, not for this affirmative restaurant order.",
+    "explanationTwo": "Du is the partitive for masculine singular nouns. 'Salade' is feminine, so this is incorrect.",
+    "explanationThree": "Des is the partitive for plural items. We are ordering a single course of salad, not multiple items."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Daniel n'aime pas beaucoup … glace.",
+    "options": [
+      "A. de la",
+      "B. la",
+      "C. de",
+      "D. du"
+    ],
+    "correctAnswer": "A. de la",
+    "correctExplanation": "The correct answer is 'de la' (any/of the). This is the partitive article for feminine singular nouns. Although this is a negative sentence, after expressions like 'beaucoup' (much), the partitive article is maintained rather than reduced to just 'de.' 'Glace' (ice cream) is feminine, making 'de la' correct. The sentence means 'Daniel doesn't like much ice cream.'",
+    "explanationOne": "La is the definite article, not used here. We need the partitive form.",
+    "explanationTwo": "De is typically used in negatives, but after 'beaucoup' the full partitive 'de la' is required.",
+    "explanationThree": "Du is the partitive for masculine nouns. 'Glace' is feminine, so this is incorrect."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Je voudrais un kilo … bœuf.",
+    "options": [
+      "A. du",
+      "B. de",
+      "C. des",
+      "D. de la"
+    ],
+    "correctAnswer": "B. de",
+    "correctExplanation": "The correct answer is 'de' (of). When specifying a quantity or measurement (like 'un kilo'), French uses the preposition 'de' without the article. The phrase 'un kilo de bœuf' means 'a kilogram of beef.' This is the standard construction for expressing measurements with a specific quantity.",
+    "explanationOne": "Du would be used if no quantity were specified, but since we have 'un kilo,' 'de' alone is correct.",
+    "explanationTwo": "Des is the partitive for plural items and is not used with specific measurements.",
+    "explanationThree": "De la is for feminine nouns and is not used with specific measurements like 'un kilo.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Ces pommes coûtent … ?",
+    "options": [
+      "A. Comment",
+      "B. Combien",
+      "C. Qui",
+      "D. Quelles"
+    ],
+    "correctAnswer": "B. Combien",
+    "correctExplanation": "The correct answer is 'Combien' (How much). This question word is used to ask about price or cost. The sentence 'Ces pommes coûtent combien?' means 'How much do these apples cost?' 'Combien' is specifically used for inquiries about quantity or price.",
+    "explanationOne": "Comment means 'how,' used for asking about manner or methods, not price.",
+    "explanationTwo": "Qui means 'who,' used for asking about persons, not prices of objects.",
+    "explanationThree": "Quelles means 'which' (plural), used for selecting from a group, not for asking about price."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "J'achète … gâteau.",
+    "options": [
+      "A. une plaquette de",
+      "B. un morceau de",
+      "C. un litre de",
+      "D. une boîte de"
+    ],
+    "correctAnswer": "B. un morceau de",
+    "correctExplanation": "The correct answer is 'un morceau de' (a piece of). When purchasing a portion of cake, 'un morceau' is the appropriate measure. The phrase means 'I'm buying a piece of cake.' This is the standard way to describe acquiring a single serving or slice of cake.",
+    "explanationOne": "Une plaquette de is used for chocolate bars or similar rectangular items, not cake.",
+    "explanationTwo": "Un litre de is a volume measurement appropriate for liquids, not for solid cake.",
+    "explanationThree": "Une boîte de is used for items that come in boxes, like biscuits or chocolates, not typically for cake slices."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Donne-moi … vin rouge.",
+    "options": [
+      "A. une plaquette de",
+      "B. un morceau de",
+      "C. une bouteille de",
+      "D. une tablette de"
+    ],
+    "correctAnswer": "C. une bouteille de",
+    "correctExplanation": "The correct answer is 'une bouteille de' (a bottle of). Wine is a liquid typically sold and served in bottles. The phrase 'une bouteille de vin rouge' means 'a bottle of red wine.' This is the standard measurement for requesting wine.",
+    "explanationOne": "Une plaquette de is used for chocolate bars or similar rectangular packaged items, not wine.",
+    "explanationTwo": "Un morceau de refers to a piece or portion of solid food, not applicable to wine.",
+    "explanationThree": "Une tablette de typically refers to chocolate tablets or similar bars, not wine bottles."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Avez-vous … confiture ?",
+    "options": [
+      "A. une bouteille de",
+      "B. un litre de",
+      "C. un pot de",
+      "D. une tablette de"
+    ],
+    "correctAnswer": "C. un pot de",
+    "correctExplanation": "The correct answer is 'un pot de' (a jar of). Jam (confiture) is typically sold and stored in jars. The question 'Avez-vous un pot de confiture?' means 'Do you have a jar of jam?' Pots are the standard container for jam in French cuisine.",
+    "explanationOne": "Une bouteille de is used for liquids served in bottles, though jam is too thick for bottle serving.",
+    "explanationTwo": "Un litre de is a volume measurement for larger quantities, and jam isn't typically measured in liters.",
+    "explanationThree": "Une tablette de refers to chocolate bars or tablets, not jam containers."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Nous voulons … œufs.",
+    "options": [
+      "A. une plaquette d'",
+      "B. un pot d'",
+      "C. une tablette d'",
+      "D. une douzaine d'"
+    ],
+    "correctAnswer": "D. une douzaine d'",
+    "correctExplanation": "The correct answer is 'une douzaine d'' (a dozen). Eggs are traditionally counted and sold by the dozen. The phrase 'une douzaine d'œufs' means 'a dozen eggs.' This is the standard measurement for purchasing eggs in French-speaking countries.",
+    "explanationOne": "Une plaquette d' is used for rectangular items like chocolate or butter, not eggs.",
+    "explanationTwo": "Un pot d' is used for items stored in jars, like jam, not eggs.",
+    "explanationThree": "Une tablette d' refers to chocolate tablets or bars, not eggs."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Voici … biscuits.",
+    "options": [
+      "A. un paquet de",
+      "B. une tube de",
+      "C. un litre de",
+      "D. un pot de"
+    ],
+    "correctAnswer": "A. un paquet de",
+    "correctExplanation": "The correct answer is 'un paquet de' (a package of). Biscuits are typically packaged and sold in packages or boxes. The phrase 'un paquet de biscuits' means 'a package of biscuits.' This is the standard way to refer to a unit of biscuits as sold commercially.",
+    "explanationOne": "Une tube de might be used for toothpaste, not biscuits.",
+    "explanationTwo": "Un litre de is a volume measurement for liquids, not for dry biscuits.",
+    "explanationThree": "Un pot de is used for items stored in jars like jam, not typical for biscuits."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour retirer de l'argent, on va …",
+    "options": [
+      "A. au cinéma",
+      "B. à la mairie",
+      "C. au café",
+      "D. à la banque"
+    ],
+    "correctAnswer": "D. à la banque",
+    "correctExplanation": "The correct answer is 'à la banque' (to the bank). To withdraw money, you visit a bank. The sentence means 'To withdraw money, you go to the bank.' Banks are financial institutions where such transactions are conducted.",
+    "explanationOne": "Au cinéma is a movie theater where you watch films, not where you handle finances.",
+    "explanationTwo": "À la mairie is the town hall, where administrative matters are handled, not banking.",
+    "explanationThree": "Au café is a coffee shop where you socialize and drink beverages, not a place for banking."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour aller se couper les cheveux, on va …",
+    "options": [
+      "A. au salon",
+      "B. à la boutique",
+      "C. au salon de coiffure",
+      "D. au bureau de change"
+    ],
+    "correctAnswer": "C. au salon de coiffure",
+    "correctExplanation": "The correct answer is 'au salon de coiffure' (to the hair salon). A hair salon, or 'salon de coiffure,' is the appropriate place to have your hair cut. The sentence means 'To get a haircut, you go to the hair salon.' This is the most specific and correct term.",
+    "explanationOne": "Au salon is too general; while a salon could be a hair salon, 'salon de coiffure' is more precise.",
+    "explanationTwo": "À la boutique is a shop or boutique for shopping, not specifically for haircuts.",
+    "explanationThree": "Au bureau de change is a currency exchange office, not a place for haircuts."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour prendre le train, on va …",
+    "options": [
+      "A. à la station-service",
+      "B. à la gare",
+      "C. au jardin public",
+      "D. à l'hôtel"
+    ],
+    "correctAnswer": "B. à la gare",
+    "correctExplanation": "The correct answer is 'à la gare' (to the train station). A train station, or 'gare,' is where trains depart and arrive. The sentence means 'To take a train, you go to the train station.' This is the standard French term for a railway station.",
+    "explanationOne": "À la station-service is a gas station for vehicles, not a place for trains.",
+    "explanationTwo": "Au jardin public is a public garden or park for recreation, not for trains.",
+    "explanationThree": "À l'hôtel is a hotel for accommodation, not the place to take trains."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour être soignés, les malades vont …",
+    "options": [
+      "A. au collège",
+      "B. à la bibliothèque",
+      "C. au parc",
+      "D. à l'hôpital"
+    ],
+    "correctAnswer": "D. à l'hôpital",
+    "correctExplanation": "The correct answer is 'à l'hôpital' (to the hospital). A hospital is the place where sick people receive medical treatment and care. The sentence means 'To be cared for, sick people go to the hospital.' Hospitals are medical institutions equipped to treat patients.",
+    "explanationOne": "Au collège is a secondary school, not a place for medical treatment.",
+    "explanationTwo": "À la bibliothèque is a library for reading and research, not for medical care.",
+    "explanationThree": "Au parc is a public park for recreation, not a medical facility."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour s'informer on va …",
+    "options": [
+      "A. à l'office du tourisme",
+      "B. au bureau de change",
+      "C. à la mairie",
+      "D. à la bibliothèque"
+    ],
+    "correctAnswer": "D. à la bibliothèque",
+    "correctExplanation": "The correct answer is 'à la bibliothèque' (to the library). A library is a place where you can find books and information to inform yourself and learn. The sentence means 'To inform oneself or learn, you go to the library.' Libraries are centers of knowledge and information.",
+    "explanationOne": "À l'office du tourisme is a tourist information office, more specific to travel planning than general information.",
+    "explanationTwo": "Au bureau de change is a currency exchange office, not a place for general information.",
+    "explanationThree": "À la mairie is the town hall for administrative matters, not typically a source of general information."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "On peut acheter son pain …",
+    "options": [
+      "A. à la boulangerie",
+      "B. à la boucherie",
+      "C. à la charcuterie",
+      "D. à la plage"
+    ],
+    "correctAnswer": "A. à la boulangerie",
+    "correctExplanation": "The correct answer is 'à la boulangerie' (at the bakery). A bakery, or 'boulangerie,' is the place where bread is made and sold. The sentence means 'You can buy your bread at the bakery.' Boulangeries are specialized shops dedicated to fresh bread and baked goods.",
+    "explanationOne": "À la boucherie is a butcher shop where meat is sold, not bread.",
+    "explanationTwo": "À la charcuterie is a delicatessen with cured meats and prepared foods, though it might have some bread, it's not the primary place.",
+    "explanationThree": "À la plage is a beach, not a place to purchase bread."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "On peut se promener, se reposer, voir un peu la nature …",
+    "options": [
+      "A. au parc",
+      "B. au gymnase",
+      "C. à la piscine",
+      "D. à l'hôtel"
+    ],
+    "correctAnswer": "A. au parc",
+    "correctExplanation": "The correct answer is 'au parc' (at the park). A park is an outdoor space where you can walk, rest, and enjoy nature. The sentence describes activities like taking a walk, resting, and enjoying nature, all typical park activities. Parks are designed for relaxation and appreciation of the natural environment.",
+    "explanationOne": "Au gymnase is a gym for sports and exercise, not typically for nature and relaxation.",
+    "explanationTwo": "À la piscine is a swimming pool for swimming, not for walking and enjoying nature.",
+    "explanationThree": "À l'hôtel is a hotel for accommodation, not typically a place for outdoor nature activities."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour nager, il faut aller …",
+    "options": [
+      "A. au parc",
+      "B. au gymnase",
+      "C. à la piscine",
+      "D. à l'hôtel"
+    ],
+    "correctAnswer": "C. à la piscine",
+    "correctExplanation": "The correct answer is 'à la piscine' (to the swimming pool). A swimming pool, or 'piscine,' is the appropriate place to swim. The sentence means 'To swim, you must go to the swimming pool.' Pools are specifically designed for swimming activities.",
+    "explanationOne": "Au parc is for walking and relaxation, not typically for swimming.",
+    "explanationTwo": "Au gymnase is a gym for exercise and sports, but not necessarily for swimming.",
+    "explanationThree": "À l'hôtel is a hotel for staying, and while some hotels have pools, it's not the primary destination for swimming."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour réserver une chambre, on va …",
+    "options": [
+      "A. au restaurant",
+      "B. à l'hôtel",
+      "C. à la pâtisserie",
+      "D. au garage"
+    ],
+    "correctAnswer": "B. à l'hôtel",
+    "correctExplanation": "The correct answer is 'à l'hôtel' (to the hotel). A hotel is the place where you book and reserve rooms for accommodation. The sentence means 'To reserve a room, you go to the hotel.' Hotels are hospitality establishments that provide rooms for lodging.",
+    "explanationOne": "Au restaurant is for dining, not for booking hotel rooms.",
+    "explanationTwo": "À la pâtisserie is a pastry shop, not a place to reserve accommodations.",
+    "explanationThree": "Au garage is a repair shop for vehicles, not for hotel reservations."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pour acheter des livres, je vais …",
+    "options": [
+      "A. au restaurant",
+      "B. à la librairie",
+      "C. à la bibliothèque",
+      "D. au garage"
+    ],
+    "correctAnswer": "B. à la librairie",
+    "correctExplanation": "The correct answer is 'à la librairie' (to the bookstore). A bookstore, or 'librairie,' is a shop where you purchase books. The sentence means 'To buy books, I go to the bookstore.' Bookstores are retail shops specializing in the sale of books.",
+    "explanationOne": "Au restaurant is for dining, not for buying books.",
+    "explanationTwo": "À la bibliothèque is a library where you borrow books, not buy them.",
+    "explanationThree": "Au garage is a vehicle repair shop, not a place for books."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Où est la station de métro?",
+    "options": [
+      "A. The metro station is near here",
+      "B. Where is the closest metro stop?",
+      "C. How far is the metro?",
+      "D. Which metro line is it?"
+    ],
+    "correctAnswer": "A. The metro station is near here",
+    "correctExplanation": "The correct answer is 'The metro station is near here.' The question 'Où est la station de métro?' literally means 'Where is the metro station?' The answer provided is a typical response to this location question, indicating the station is in close proximity.",
+    "explanationOne": "While this is a possible response, it's rephrasing the question rather than providing a direct answer.",
+    "explanationTwo": "This asks about distance, which is not what the original question requires.",
+    "explanationThree": "This asks about specific metro lines, which is not answering the location question."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "120 Euros pour une chambre à deux lits.",
+    "options": [
+      "A. 120 Euros for two single beds",
+      "B. 120 Euros for two single rooms",
+      "C. 120 Euros for a single room with a bed",
+      "D. 120 Euros for two single bedrooms"
+    ],
+    "correctAnswer": "A. 120 Euros for two single beds",
+    "correctExplanation": "The correct answer is 'A. 120 Euros for two single beds.' In French, 'une chambre à deux lits' literally means 'a room with two beds,' specifically two single beds. This is a standard hotel room configuration. The phrase accurately conveys that for 120 Euros, you get a room with two single beds suitable for two people.",
+    "explanationOne": "Option B suggests two separate rooms, but 'une chambre' means one room, not two.",
+    "explanationTwo": "Option C mentions only one bed, but 'deux lits' clearly indicates two beds.",
+    "explanationThree": "Option D also incorrectly suggests multiple bedrooms rather than one room with two beds."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "À partir de quelle heure servez-vous le petit-déjeuner ?",
+    "options": [
+      "A. From what time do you serve breakfast?",
+      "B. When do you serve breakfast?",
+      "C. Within which period do you serve breakfast?",
+      "D. Do you want to serve breakfast?"
+    ],
+    "correctAnswer": "A. From what time do you serve breakfast?",
+    "correctExplanation": "The correct answer is 'A. From what time do you serve breakfast?' The French phrase 'À partir de quelle heure' literally means 'From what time,' indicating the starting time of breakfast service. This is the most accurate translation of the question.",
+    "explanationOne": "While 'When do you serve breakfast?' is a reasonable interpretation, it's less precise than 'from what time.'",
+    "explanationTwo": "This suggests asking about the duration or period, which is not what 'à partir de quelle heure' conveys.",
+    "explanationThree": "This misinterprets the question entirely, suggesting the server wants to serve breakfast rather than asking when it's available."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Bien sûr Madame, au dernier étage, avec vue sur la Tour Eiffel.",
+    "options": [
+      "A. Of course Madam, top floor with a view of the Eiffel Tower",
+      "B. Sure Madam, last floor, with view over the Eiffel Tower",
+      "C. On course Madam, last floor with the Eiffel Tower",
+      "D. Of course Madam, top floor, Eiffel Tower included"
+    ],
+    "correctAnswer": "A. Of course Madam, top floor with a view of the Eiffel Tower",
+    "correctExplanation": "The correct answer is 'A. Of course Madam, top floor with a view of the Eiffel Tower.' This translation accurately captures 'Bien sûr' (Of course), 'au dernier étage' (top floor), and 'avec vue sur la Tour Eiffel' (with a view of the Eiffel Tower). The phrasing is natural and correct English.",
+    "explanationOne": "Option B is awkward; 'Sure' is less formal than 'Of course,' and 'with view over' is less natural than 'with a view of.'",
+    "explanationTwo": "'On course' is not proper English; it should be 'Of course.'",
+    "explanationThree": "'Eiffel Tower included' incorrectly suggests possession rather than a view of it."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "D'accord, pouvez-vous monter mes bagages ?",
+    "options": [
+      "A. I agree that you take my luggage up?",
+      "B. Ok, is my luggage going up?",
+      "C. Ok, can you take my luggage up?",
+      "D. I agree. My luggage is going up?"
+    ],
+    "correctAnswer": "C. Ok, can you take my luggage up?",
+    "correctExplanation": "The correct answer is 'C. Ok, can you take my luggage up?' The phrase 'D'accord, pouvez-vous monter mes bagages?' literally means 'OK, can you take my luggage up?' This is a polite request in French asking the hotel staff to bring the luggage to the room. The translation captures the meaning accurately.",
+    "explanationOne": "Option A is grammatically awkward with the question mark placement and doesn't accurately reflect the polite request.",
+    "explanationTwo": "Option B incorrectly makes it a question about whether luggage is going up, rather than a request for someone to do it.",
+    "explanationThree": "Option D is incomplete and doesn't properly convey the request."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "C'est vrai, c'est trop bruyant.",
+    "options": [
+      "A. It is true, it is too noisy",
+      "B. It is true, it is too beautiful",
+      "C. It is true, it is too brilliant",
+      "D. It is true, it is too dark"
+    ],
+    "correctAnswer": "A. It is true, it is too noisy",
+    "correctExplanation": "The correct answer is 'A. It is true, it is too noisy.' The French word 'bruyant' means 'noisy.' The sentence 'C'est vrai, c'est trop bruyant' translates to 'It is true, it is too noisy.' This is commonly used in hotel contexts to express dissatisfaction with noise levels.",
+    "explanationOne": "'Bruyant' does not mean beautiful; that would be 'beau' or 'belle.'",
+    "explanationTwo": "'Bruyant' does not mean brilliant; 'brillant' means brilliant.",
+    "explanationThree": "'Bruyant' does not mean dark; 'sombre' or 'noir' means dark."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "... et quelques partenaires gardaient les heures",
+    "options": [
+      "A. Yes, we are parting at 7 am",
+      "B. Yes, we are leaving at 7 am",
+      "C. Yes, we are coming at 7 am",
+      "D. Yes, we are starting at 7 am"
+    ],
+    "correctAnswer": "B. Yes, we are leaving at 7 am",
+    "correctExplanation": "The correct answer is 'B. Yes, we are leaving at 7 am.' In the context of a hotel conversation, when discussing departure times, 'leaving' is the most appropriate verb. This would indicate that guests and their partners are departing at 7 in the morning.",
+    "explanationOne": "'Parting' suggests separating from someone, not a scheduled departure.",
+    "explanationTwo": "'Coming' would indicate arrival, not departure.",
+    "explanationThree": "'Starting' could refer to beginning an activity, but in hotel context, 'leaving' is more specific to departure."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "(panneau avec flèche tout droit) [Sign with straight arrow]",
+    "options": [
+      "A. Prenez la première rue à droite",
+      "B. Continuez tout droit",
+      "C. Tournez à droite",
+      "D. Tournez à gauche"
+    ],
+    "correctAnswer": "B. Continuez tout droit",
+    "correctExplanation": "The correct answer is 'B. Continuez tout droit' (Continue straight ahead). A sign with a straight arrow pointing forward indicates that you should continue in the same direction. This is the standard interpretation of a straight arrow directional sign in French-speaking areas.",
+    "explanationOne": "This means 'Take the first street on the right,' which would require a right-turning arrow.",
+    "explanationTwo": "This means 'Turn right,' which would require a right-turning arrow, not a straight one.",
+    "explanationThree": "This means 'Turn left,' which would require a left-turning arrow, not a straight one."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Cet hôtel a ……………………………., nous allons donc prendre le petit déjeuner le matin. [Image: plate, fork, and knife]",
+    "options": [
+      "A. une salle de nourriture",
+      "B. une cuisine",
+      "C. des chambres",
+      "D. un restaurant"
+    ],
+    "correctAnswer": "D. un restaurant",
+    "correctExplanation": "The correct answer is 'D. un restaurant' (a restaurant). The image shows dining utensils, and the statement indicates that because the hotel has a certain facility, they will have breakfast in the morning. A restaurant is the place where meals are served. The sentence means 'This hotel has a restaurant, so we will have breakfast in the morning.'",
+    "explanationOne": "'Une salle de nourriture' is not a standard French term for a dining facility.",
+    "explanationTwo": "'Une cuisine' means a kitchen, which is where food is prepared, not where guests eat.",
+    "explanationThree": "'Des chambres' means rooms, which is not relevant to having breakfast served."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Demain, mes amis ………………….. étudient pour les examens.",
+    "options": [
+      "A. allez",
+      "B. vont",
+      "C. allons",
+      "D. vas"
+    ],
+    "correctAnswer": "B. vont",
+    "correctExplanation": "The correct answer is 'B. vont.' This is the third-person plural form of the irregular verb 'aller' (to go). The subject 'mes amis' (my friends) is plural, requiring the plural form 'vont.' The sentence means 'Tomorrow, my friends are going to study for exams.'",
+    "explanationOne": "'Allez' is the second-person plural form, used with 'vous,' not 'mes amis.'",
+    "explanationTwo": "'Allons' is the first-person plural form, used with 'nous,' not 'mes amis.'",
+    "explanationThree": "'Vas' is the second-person singular form, used with 'tu,' not 'mes amis.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Pendant les vacances, je ………………….. aller au Burkina Faso.",
+    "options": [
+      "A. vont",
+      "B. vais",
+      "C. va",
+      "D. allons"
+    ],
+    "correctAnswer": "B. vais",
+    "correctExplanation": "The correct answer is 'B. vais.' This is the first-person singular form of the verb 'aller' (to go). The subject 'je' (I) is singular, requiring the singular form 'vais.' The sentence means 'During vacation, I am going to go to Burkina Faso.'",
+    "explanationOne": "'Vont' is the third-person plural form, used with 'ils/elles,' not 'je.'",
+    "explanationTwo": "'Va' is the third-person singular form, used with 'il/elle,' not 'je.'",
+    "explanationThree": "'Allons' is the first-person plural form, used with 'nous,' not 'je.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Qu'est-ce que tu ………………….. ?",
+    "options": [
+      "A. vas",
+      "B. est",
+      "C. allez",
+      "D. va"
+    ],
+    "correctAnswer": "A. vas",
+    "correctExplanation": "The correct answer is 'A. vas.' This is the second-person singular form of 'aller.' The subject 'tu' (you) requires the singular form 'vas.' The question means 'What are you going to do?' in the near future context.",
+    "explanationOne": "'Est' is from the verb 'être' (to be), not 'aller,' and doesn't fit this context.",
+    "explanationTwo": "'Allez' is the second-person plural form, used with 'vous,' not 'tu.'",
+    "explanationThree": "'Va' is the third-person singular form, used with 'il/elle,' not 'tu.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Nous .................. dîner au restaurant demain.",
+    "options": [
+      "A. allez",
+      "B. vivons",
+      "C. êtes",
+      "D. allons"
+    ],
+    "correctAnswer": "D. allons",
+    "correctExplanation": "The correct answer is 'D. allons.' This is the first-person plural form of 'aller.' The subject 'nous' (we) requires 'allons.' The sentence means 'We are going to have dinner at the restaurant tomorrow.' This construction 'aller + infinitive' expresses the near future tense.",
+    "explanationOne": "'Allez' is the second-person plural form, used with 'vous,' not 'nous.'",
+    "explanationTwo": "'Vivons' is the first-person plural of 'vivre' (to live), not appropriate for this context.",
+    "explanationThree": "'Êtes' is the second-person plural of 'être' (to be), not fitting this sentence."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Vous .................. parler en Français bientôt.",
+    "options": [
+      "A. allez",
+      "B. avez",
+      "C. avons",
+      "D. allons"
+    ],
+    "correctAnswer": "A. allez",
+    "correctExplanation": "The correct answer is 'A. allez.' This is the second-person plural form of 'aller.' The subject 'vous' (you, plural or formal) requires 'allez.' The sentence means 'You are going to speak French soon.' This uses the near future tense with the infinitive 'parler.'",
+    "explanationOne": "'Avez' is the second-person plural of 'avoir' (to have), not 'aller.'",
+    "explanationTwo": "'Avons' is the first-person plural of 'avoir,' not appropriate for 'vous.'",
+    "explanationThree": "'Allons' is the first-person plural form, used with 'nous,' not 'vous.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel pays se trouve au nord du Ghana ?",
+    "options": [
+      "A. Le Togo",
+      "B. La Côte d'Ivoire",
+      "C. Le Nigéria",
+      "D. Le Burkina Faso"
+    ],
+    "correctAnswer": "D. Le Burkina Faso",
+    "correctExplanation": "The correct answer is 'D. Le Burkina Faso.' Geographically, Burkina Faso is located directly north of Ghana in West Africa. The sentence means 'Which country is found to the north of Ghana?' This is a straightforward geography question about West African nations.",
+    "explanationOne": "Le Togo is located to the east of Ghana, not to the north.",
+    "explanationTwo": "La Côte d'Ivoire is located to the west of Ghana, not to the north.",
+    "explanationThree": "Le Nigéria is located to the east of Ghana, not to the north."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Le Ghana est à l'ouest ..................",
+    "options": [
+      "A. du Togo",
+      "B. de la Côte d'Ivoire",
+      "C. du Nigéria",
+      "D. du Burkina Faso"
+    ],
+    "correctAnswer": "A. du Togo",
+    "correctExplanation": "The correct answer is 'A. du Togo.' Geographically, Ghana is located to the west of Togo. The sentence means 'Ghana is to the west of ...' Togo lies to the east of Ghana, making Ghana to the west of Togo.",
+    "explanationOne": "Ghana is to the east of Côte d'Ivoire, not to the west.",
+    "explanationTwo": "Ghana is to the west of Nigéria, but Togo is the more direct eastern neighbor.",
+    "explanationThree": "Ghana is to the south of Burkina Faso, not to the west."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "À l'est du Ghana c'est ..................",
+    "options": [
+      "A. le Bénin",
+      "B. la Côte d'Ivoire",
+      "C. le Mali",
+      "D. le Sénégal"
+    ],
+    "correctAnswer": "A. le Bénin",
+    "correctExplanation": "The correct answer is 'A. le Bénin.' Geographically, Benin is located to the east of Ghana in West Africa. The sentence means 'To the east of Ghana is ...' Benin shares a border with Ghana and is situated to its east.",
+    "explanationOne": "La Côte d'Ivoire is to the west of Ghana, not to the east.",
+    "explanationTwo": "Le Mali is to the north of Ghana, not to the east.",
+    "explanationThree": "Le Sénégal is far to the northwest of Ghana, not to the east."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Je vais à la pharmacie parce que je ………….. malade.",
+    "options": [
+      "A. suis",
+      "B. ai",
+      "C. vais",
+      "D. suis pas"
+    ],
+    "correctAnswer": "A. suis",
+    "correctExplanation": "The correct answer is 'A. suis.' The first-person singular form of 'être' (to be) is 'suis.' The sentence means 'I go to the pharmacy because I am sick.' The verb 'être' is used with adjectives like 'malade' (sick) to describe a state or condition.",
+    "explanationOne": "'Ai' is from 'avoir' (to have), not 'être,' and doesn't fit this context.",
+    "explanationTwo": "'Vais' is from 'aller' (to go), not 'être,' and the sentence already uses 'vais' at the beginning.",
+    "explanationThree": "'Suis pas' is informal negation; the question doesn't ask for a negative statement."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Mon frère est .................. à l'université.",
+    "options": [
+      "A. étudiant",
+      "B. étudier",
+      "C. étude",
+      "D. étudions"
+    ],
+    "correctAnswer": "A. étudiant",
+    "correctExplanation": "The correct answer is 'A. étudiant' (a student). The sentence uses the verb 'être' (to be) followed by an adjective/noun. 'Étudiant' is a noun meaning 'student' and agrees with 'mon frère' (my brother, masculine singular). The sentence means 'My brother is a student at the university.'",
+    "explanationOne": "'Étudier' is the infinitive verb meaning 'to study,' not a descriptor following 'être.'",
+    "explanationTwo": "'Étude' means 'study' as a noun, not appropriate as a noun after 'être' in this context.",
+    "explanationThree": "'Étudions' is the first-person plural conjugation of 'étudier,' not a noun or adjective."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Combien de ............... avez-vous dans votre chambre ?",
+    "options": [
+      "A. lit",
+      "B. lits",
+      "C. table",
+      "D. chaises"
+    ],
+    "correctAnswer": "B. lits",
+    "correctExplanation": "The correct answer is 'B. lits' (beds, plural). The question asks 'How many beds do you have in your room?' The plural form 'lits' is used because the question 'combien de' (how many) requires the plural. The sentence is asking about the quantity of beds.",
+    "explanationOne": "'Lit' is the singular form; since the question asks 'how many,' the plural is needed.",
+    "explanationTwo": "'Table' means table, not bed, and doesn't fit the typical hotel room question.",
+    "explanationThree": "'Chaises' means chairs, which could be in a room but doesn't match the expected answer about beds."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "À quelle heure commence le film ?",
+    "options": [
+      "A. The film is beginning",
+      "B. At what time does the film begin?",
+      "C. The film begins at seven",
+      "D. When is the film finished?"
+    ],
+    "correctAnswer": "B. At what time does the film begin?",
+    "correctExplanation": "The correct answer is 'B. At what time does the film begin?' The French sentence 'À quelle heure commence le film?' literally means 'At what time begins the film?' or more naturally in English, 'At what time does the film begin?' This is a question about the starting time of a movie.",
+    "explanationOne": "This is a statement, not a translation of the interrogative question.",
+    "explanationTwo": "This answer indicates a specific time rather than translating the question.",
+    "explanationThree": "This asks about when the film finishes, not when it begins."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Je voudrais réserver une table pour quatre personnes à 19h30.",
+    "options": [
+      "A. I want to book a table for four people at 7:30 PM",
+      "B. I would like to reserve a table for four people at 7:30 PM",
+      "C. Can I reserve a table for four people at 7:30 PM?",
+      "D. We want to book a table for four people at 7:30 PM"
+    ],
+    "correctAnswer": "B. I would like to reserve a table for four people at 7:30 PM",
+    "correctExplanation": "The correct answer is 'B. I would like to reserve a table for four people at 7:30 PM.' The phrase 'je voudrais' is the conditional form of 'vouloir' meaning 'I would like,' which is more polite than 'I want.' The translation accurately conveys all elements: the polite request, the number of people, and the time in 24-hour format converted to 12-hour format (19h30 = 7:30 PM).",
+    "explanationOne": "'I want' is less polite than 'I would like' for a restaurant reservation request.",
+    "explanationTwo": "This changes the structure to a question, when the French sentence is a statement.",
+    "explanationThree": "'We want' incorrectly changes the subject from first-person singular to plural."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quelle est votre spécialité culinaire ?",
+    "options": [
+      "A. What is your cooking style?",
+      "B. What is your culinary specialty?",
+      "C. What do you specialize in cooking?",
+      "D. What are your cooking skills?"
+    ],
+    "correctAnswer": "B. What is your culinary specialty?",
+    "correctExplanation": "The correct answer is 'B. What is your culinary specialty?' The French sentence 'Quelle est votre spécialité culinaire?' translates literally to 'What is your culinary specialty?' This is a restaurant context question asking about the restaurant's or chef's specialty dishes.",
+    "explanationOne": "'Cooking style' is less precise than 'culinary specialty.'",
+    "explanationTwo": "This rephrases the question but changes its structure and formality.",
+    "explanationThree": "'Cooking skills' refers to ability, not the specific specialty dishes offered."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "L'addition, s'il vous plaît.",
+    "options": [
+      "A. The appetizer, please",
+      "B. The bill, please",
+      "C. The dessert, please",
+      "D. The wine list, please"
+    ],
+    "correctAnswer": "B. The bill, please",
+    "correctExplanation": "The correct answer is 'B. The bill, please.' In French restaurant terminology, 'l'addition' specifically refers to 'the bill' or 'the check.' The phrase 'L'addition, s'il vous plaît' is a polite way to request the bill after a meal. 'S'il vous plaît' means 'please' in formal French.",
+    "explanationOne": "'Appetizer' would be 'l'entrée,' not 'l'addition.'",
+    "explanationTwo": "'Dessert' would be 'le dessert,' not 'l'addition.'",
+    "explanationThree": "'Wine list' would be 'la carte des vins,' not 'l'addition.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Je suis allergique aux … .",
+    "options": [
+      "A. fruits de mer",
+      "B. épices",
+      "C. légumes",
+      "D. produits laitiers"
+    ],
+    "correctAnswer": "A. fruits de mer",
+    "correctExplanation": "The correct answer is 'A. fruits de mer' (seafood). When expressing allergies in French, 'Je suis allergique aux…' means 'I am allergic to…' Seafood is one of the most common food allergies. The phrase 'fruits de mer' (literally 'fruits of the sea') is the standard French term for seafood.",
+    "explanationOne": "Épices (spices) can cause intolerances but are less commonly expressed as major allergies.",
+    "explanationTwo": "Légumes (vegetables) are rarely the cause of allergic reactions.",
+    "explanationThree": "Produits laitiers (dairy products) are common allergens but 'fruits de mer' is a very standard answer."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le plat national du Burkina Faso ?",
+    "options": [
+      "A. Le riz au poulet",
+      "B. La sauce d'arachide",
+      "C. Le tô",
+      "D. Le couscous"
+    ],
+    "correctAnswer": "C. Le tô",
+    "correctExplanation": "The correct answer is 'C. Le tô.' Tô is a traditional West African dish, especially in Burkina Faso, made from millet or corn flour mixed with sauce. The question asks 'What is the national dish of Burkina Faso?' Tô is considered the most representative and traditional dish of Burkinabé cuisine.",
+    "explanationOne": "Riz au poulet (rice with chicken) is popular but not the national dish of Burkina Faso.",
+    "explanationTwo": "Sauce d'arachide (peanut sauce) is used in many dishes but is not typically called the national dish.",
+    "explanationThree": "Couscous is more associated with North African countries like Morocco and Algeria."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "En France, on prend le petit-déjeuner à …",
+    "options": [
+      "A. 7 heures du matin",
+      "B. 10 heures du matin",
+      "C. 12 heures",
+      "D. 20 heures"
+    ],
+    "correctAnswer": "A. 7 heures du matin",
+    "correctExplanation": "The correct answer is 'A. 7 heures du matin' (7 in the morning). In France, breakfast is typically eaten in the early morning, around 7-8 AM before work or school. The sentence means 'In France, one has breakfast at…' Following French daily routine, breakfast is the earliest meal of the day.",
+    "explanationOne": "10 hours in the morning would be mid-morning, which is a coffee break time, not breakfast.",
+    "explanationTwo": "12 o'clock (noon) is lunchtime, not breakfast time.",
+    "explanationThree": "20 hours (8 PM) is dinner time, not breakfast."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Qu'est-ce que c'est, une baguette ?",
+    "options": [
+      "A. A type of French bread",
+      "B. A magic stick",
+      "C. A conductor's stick",
+      "D. A wooden stick used in cooking"
+    ],
+    "correctAnswer": "A. A type of French bread",
+    "correctExplanation": "The correct answer is 'A. A type of French bread.' In culinary context, a baguette is a long, thin loaf of French bread. The question asks 'What is a baguette?' In French culture and gastronomy, the baguette is an iconic bread product known for its crispy crust and soft interior.",
+    "explanationOne": "While a baguette magique (magic wand) exists in French, in this food context, it refers to bread.",
+    "explanationTwo": "A conductor's baton is sometimes called a 'baguette' but this is not the culinary meaning.",
+    "explanationThree": "A wooden cooking stick or whisk might be called something else; baguette in food context means bread."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le verbe qui signifie 'manger rapidement' ?",
+    "options": [
+      "A. Déguster",
+      "B. Gober",
+      "C. Dévorer",
+      "D. Siroter"
+    ],
+    "correctAnswer": "C. Dévorer",
+    "correctExplanation": "The correct answer is 'C. Dévorer' (to devour). The question asks 'What is the verb that means 'to eat quickly'?' Dévorer literally means 'to devour' and figuratively means to eat something quickly and greedily. It's the most direct French verb expressing the concept of eating fast.",
+    "explanationOne": "Déguster means to taste or savor, which is the opposite of eating quickly.",
+    "explanationTwo": "Gober means to swallow or gulp, but it's not the standard verb for eating quickly.",
+    "explanationThree": "Siroter means to sip, specifically for drinks, not for eating food quickly."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : L'hôtelier demande au client : 'Avez-vous bien …………… ?'",
+    "options": [
+      "A. dormi",
+      "B. dîné",
+      "C. joué",
+      "D. marché"
+    ],
+    "correctAnswer": "A. dormi",
+    "correctExplanation": "The correct answer is 'A. dormi' (slept). The sentence 'L'hôtelier demande au client: 'Avez-vous bien dormi?' means 'The hotel owner asks the client: Did you sleep well?' This is a typical hotel greeting in the morning. The passé composé of 'dormir' is 'dormi,' which agrees with the subject.",
+    "explanationOne": "'Dîné' means had dinner, but the morning greeting is about sleep, not dinner.",
+    "explanationTwo": "'Joué' means played, which is not a typical hotel greeting.",
+    "explanationThree": "'Marché' means walked, which is not relevant to a morning greeting."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Comment dit-on 'bonjour' à quelqu'un qu'on n'a pas vu depuis longtemps ?",
+    "options": [
+      "A. Ça va?",
+      "B. À bientôt!",
+      "C. Ça me fait plaisir de te voir!",
+      "D. Bonsoir!"
+    ],
+    "correctAnswer": "C. Ça me fait plaisir de te voir!",
+    "correctExplanation": "The correct answer is 'C. Ça me fait plaisir de te voir!' (It's nice to see you!). The question asks how to greet someone you haven't seen for a long time. While 'Bonjour' is the basic greeting, expressing pleasure at seeing someone again is more appropriate for someone you haven't seen in a while. This phrase shows genuine happiness at the reunion.",
+    "explanationOne": "'Ça va?' is a casual greeting but doesn't specifically address not having seen someone for a long time.",
+    "explanationTwo": "'À bientôt!' means 'see you soon' and is a goodbye, not a hello.",
+    "explanationThree": "'Bonsoir!' means good evening and is used in the evening, not specifically for reunions."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Que dit-on quand on téléphone à quelqu'un ?",
+    "options": [
+      "A. À bientôt!",
+      "B. Allô!",
+      "C. Au revoir!",
+      "D. Bien sûr!"
+    ],
+    "correctAnswer": "B. Allô!",
+    "correctExplanation": "The correct answer is 'B. Allô!' (Hello!). The question asks what you say when you telephone someone. 'Allô!' is the standard French telephone greeting, used when you answer the phone or when the person picks up. It's specifically used for telephone conversations.",
+    "explanationOne": "'À bientôt!' means 'see you soon,' used as a goodbye.",
+    "explanationTwo": "'Au revoir!' means goodbye, used to end a conversation.",
+    "explanationThree": "'Bien sûr!' means 'of course,' used in different contexts."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez la phrase : 'Je suis …… parce que je travaille beaucoup.'",
+    "options": [
+      "A. fatigué",
+      "B. occupé",
+      "C. malade",
+      "D. triste"
+    ],
+    "correctAnswer": "A. fatigué",
+    "correctExplanation": "The correct answer is 'A. fatigué' (tired). The sentence means 'I am tired because I work a lot.' Working a lot naturally causes fatigue. 'Fatigué' is an adjective that describes a physical or mental state resulting from exertion. The answer correctly expresses the logical consequence of working hard.",
+    "explanationOne": "'Occupé' means busy, which could follow from work, but 'fatigué' is the more direct result of working a lot.",
+    "explanationTwo": "'Malade' means sick, which is not a necessary consequence of working.",
+    "explanationThree": "'Triste' means sad, which doesn't logically follow from working hard."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le contraire de 'chaud' ?",
+    "options": [
+      "A. tiède",
+      "B. froid",
+      "C. glacé",
+      "D. brûlant"
+    ],
+    "correctAnswer": "B. froid",
+    "correctExplanation": "The correct answer is 'B. froid' (cold). The question asks 'What is the opposite of 'hot'?' In terms of temperature, 'froid' (cold) is the direct opposite of 'chaud' (hot). These represent opposite ends of the temperature spectrum.",
+    "explanationOne": "'Tiède' means lukewarm or tepid, which is a middle ground, not a true opposite.",
+    "explanationTwo": "'Glacé' means icy or frozen, which is an extreme form of cold but not the simple opposite.",
+    "explanationThree": "'Brûlant' means burning or very hot, which is an extreme form of hot, not its opposite."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Elle …………….. très intelligente.",
+    "options": [
+      "A. est",
+      "B. suis",
+      "C. a",
+      "D. as"
+    ],
+    "correctAnswer": "A. est",
+    "correctExplanation": "The correct answer is 'A. est.' This is the third-person singular form of 'être' (to be). The subject 'elle' (she) requires 'est' to form the sentence 'She is very intelligent.' The verb 'être' is used with adjectives to describe qualities.",
+    "explanationOne": "'Suis' is the first-person singular form of 'être,' used with 'je,' not 'elle.'",
+    "explanationTwo": "'A' is from 'avoir' (to have), not 'être,' and is not appropriate here.",
+    "explanationThree": "'As' is the second-person singular form of 'avoir,' not 'être,' and doesn't fit this sentence."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le pluriel de 'un enfant' ?",
+    "options": [
+      "A. des enfant",
+      "B. des enfants",
+      "C. un enfants",
+      "D. les enfant"
+    ],
+    "correctAnswer": "B. des enfants",
+    "correctExplanation": "The correct answer is 'B. des enfants.' The question asks for the plural of 'un enfant' (a child). In French, the plural indefinite article 'un' becomes 'des,' and the noun 'enfant' becomes 'enfants' by adding an 's.' The complete plural is 'des enfants' (children).",
+    "explanationOne": "'Des enfant' is incorrect because the noun must be pluralized with an 's'.",
+    "explanationTwo": "'Un enfants' is incorrect because the article must also be pluralized.",
+    "explanationThree": "'Les enfant' uses the definite article but doesn't pluralize the noun correctly."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Hier, j'ai ................... un excellent film.",
+    "options": [
+      "A. regarder",
+      "B. regardé",
+      "C. regarde",
+      "D. regardais"
+    ],
+    "correctAnswer": "B. regardé",
+    "correctExplanation": "The correct answer is 'B. regardé.' The sentence uses the passé composé (present perfect) tense. 'Hier' (yesterday) indicates a past action. 'J'ai regardé' means 'I watched.' The past participle 'regardé' is combined with the auxiliary verb 'ai' (from 'avoir') to form the complete passé composé.",
+    "explanationOne": "'Regarder' is the infinitive form, not conjugated for this context.",
+    "explanationTwo": "'Regarde' is the present tense third-person form or imperative, not the correct past form.",
+    "explanationThree": "'Regardais' is the imperfect tense, used for habitual or continuous past actions, not for a single past event."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel mot signifie l'endroit où les trains s'arrêtent ?",
+    "options": [
+      "A. l'aéroport",
+      "B. la gare",
+      "C. l'arrêt",
+      "D. la station"
+    ],
+    "correctAnswer": "B. la gare",
+    "correctExplanation": "The correct answer is 'B. la gare.' The question asks 'Which word means the place where trains stop?' 'Gare' is the specific French term for a train station. While 'station' is sometimes used, 'gare' is the traditional and more common term for a railway station.",
+    "explanationOne": "'L'aéroport' is an airport for airplanes, not trains.",
+    "explanationTwo": "'L'arrêt' means stop or halt, but it's not the specific term for a train station.",
+    "explanationThree": "'Station' can be used but 'gare' is more specifically the French term for train station."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Demain, tu …………… au cinéma avec moi.",
+    "options": [
+      "A. irais",
+      "B. iras",
+      "C. irez",
+      "D. irai"
+    ],
+    "correctAnswer": "B. iras",
+    "correctExplanation": "The correct answer is 'B. iras.' This is the second-person singular future tense of 'aller' (to go). The subject 'tu' (you) requires 'iras.' The sentence means 'Tomorrow, you will go to the cinema with me.' The future tense is appropriate because 'demain' (tomorrow) indicates a future action.",
+    "explanationOne": "'Irais' is the conditional form, used for hypothetical situations, not for definite future plans.",
+    "explanationTwo": "'Irez' is the second-person plural form, used with 'vous,' not 'tu.'",
+    "explanationThree": "'Irai' is the first-person singular form, used with 'je,' not 'tu.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Qu'est-ce que tu aimes faire pendant tes vacances ?",
+    "options": [
+      "A. What do you like to do during your vacation?",
+      "B. What are you doing during your vacation?",
+      "C. Do you like to do things during vacation?",
+      "D. When do you like vacation?"
+    ],
+    "correctAnswer": "A. What do you like to do during your vacation?",
+    "correctExplanation": "The correct answer is 'A. What do you like to do during your vacation?' The question 'Qu'est-ce que tu aimes faire pendant tes vacances?' directly translates to this. It's asking about preferences and activities during vacation time.",
+    "explanationOne": "This changes the question to present progressive, not preference-based.",
+    "explanationTwo": "This rephrases to a yes/no question rather than an open-ended inquiry.",
+    "explanationThree": "This asks when you like vacation, not what you like to do."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Je …………… des fruits tous les jours.",
+    "options": [
+      "A. mange",
+      "B. manges",
+      "C. mangent",
+      "D. mangerez"
+    ],
+    "correctAnswer": "A. mange",
+    "correctExplanation": "The correct answer is 'A. mange.' This is the first-person singular present tense of 'manger' (to eat). The subject 'je' (I) requires 'mange.' The sentence means 'I eat fruits every day.' This describes a habitual action.",
+    "explanationOne": "'Manges' is the second-person singular form used with 'tu,' not 'je.'",
+    "explanationTwo": "'Mangent' is the third-person plural form used with 'ils/elles,' not 'je.'",
+    "explanationThree": "'Mangerez' is the second-person plural future tense, not present."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le jour après lundi ?",
+    "options": [
+      "A. Dimanche",
+      "B. Mardi",
+      "C. Mercredi",
+      "D. Samedi"
+    ],
+    "correctAnswer": "B. Mardi",
+    "correctExplanation": "The correct answer is 'B. Mardi' (Tuesday). The question asks 'Which day comes after Monday?' In the French week, the days are: Lundi (Monday), Mardi (Tuesday), Mercredi (Wednesday), etc. Mardi is the day immediately following Lundi.",
+    "explanationOne": "Dimanche is Sunday, which comes before Monday, not after.",
+    "explanationTwo": "Mercredi is Wednesday, which comes after Tuesday, not Monday.",
+    "explanationThree": "Samedi is Saturday, which is much later in the week."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Il y a … mois dans une année.",
+    "options": [
+      "A. 10",
+      "B. 11",
+      "C. 12",
+      "D. 13"
+    ],
+    "correctAnswer": "C. 12",
+    "correctExplanation": "The correct answer is 'C. 12.' The sentence means 'There are 12 months in a year.' This is a basic factual statement. A year consists of 12 months: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.",
+    "explanationOne": "10 months is incorrect; there are more months in a year.",
+    "explanationTwo": "11 months is close but not the correct number of months.",
+    "explanationThree": "13 months does not exist in the standard calendar system."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Comment appelle-t-on le bâtiment où habitent les moines ?",
+    "options": [
+      "A. Une cathédrale",
+      "B. Une abbaye",
+      "C. Une mosquée",
+      "D. Une synagogue"
+    ],
+    "correctAnswer": "B. Une abbaye",
+    "correctExplanation": "The correct answer is 'B. Une abbaye' (an abbey). The question asks 'What is the building called where monks live?' An abbey is a monastery or religious community where monks reside. It's a religious establishment governed by an abbot or abbess.",
+    "explanationOne": "Une cathédrale is a cathedral, a large church but not necessarily where monks live.",
+    "explanationTwo": "Une mosquée is a mosque, a place of worship for Muslims, not for monks.",
+    "explanationThree": "Une synagogue is a Jewish place of worship, not where Christian monks live."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le contraire de 'grand' ?",
+    "options": [
+      "A. Petit",
+      "B. Haut",
+      "C. Large",
+      "D. Bas"
+    ],
+    "correctAnswer": "A. Petit",
+    "correctExplanation": "The correct answer is 'A. Petit' (small). The question asks 'What is the opposite of 'grand' (big)?' Petit and grand are direct opposites in terms of size. They represent opposite ends of the size scale.",
+    "explanationOne": "Haut means high or tall, not the opposite of grand in all contexts.",
+    "explanationTwo": "Large means wide, which is a different dimension than size.",
+    "explanationThree": "Bas means low, which is about vertical position, not general size."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Elle ……… ses devoirs avant de jouer.",
+    "options": [
+      "A. finit",
+      "B. finisse",
+      "C. finirait",
+      "D. finissez"
+    ],
+    "correctAnswer": "A. finit",
+    "correctExplanation": "The correct answer is 'A. finit.' This is the third-person singular present tense of 'finir' (to finish). The subject 'elle' (she) requires 'finit.' The sentence means 'She finishes her homework before playing.' This describes a habitual sequence of actions.",
+    "explanationOne": "'Finisse' is subjunctive mood, not appropriate for this statement.",
+    "explanationTwo": "'Finirait' is conditional, suggesting a hypothetical situation, not a fact.",
+    "explanationThree": "'Finissez' is the second-person plural form used with 'vous,' not 'elle.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel animal pond des œufs ?",
+    "options": [
+      "A. Un chat",
+      "B. Un chien",
+      "C. Une poule",
+      "D. Une vache"
+    ],
+    "correctAnswer": "C. Une poule",
+    "correctExplanation": "The correct answer is 'C. Une poule' (a hen). The question asks 'Which animal lays eggs?' Hens are birds that lay eggs regularly. This is a basic animal biology fact taught in French language classes.",
+    "explanationOne": "Un chat (a cat) is a mammal that gives birth to live young, not eggs.",
+    "explanationTwo": "Un chien (a dog) is also a mammal that gives birth to live young.",
+    "explanationThree": "Une vache (a cow) is a mammal that produces milk, not eggs."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Que dit-on pour remercier quelqu'un ?",
+    "options": [
+      "A. S'il vous plaît",
+      "B. De rien",
+      "C. Merci",
+      "D. Pardon"
+    ],
+    "correctAnswer": "C. Merci",
+    "correctExplanation": "The correct answer is 'C. Merci' (Thank you). The question asks 'What do you say to thank someone?' 'Merci' is the standard French word for expressing gratitude and thanks. It's used in almost all situations to acknowledge someone's help or kindness.",
+    "explanationOne": "'S'il vous plaît' means 'please,' used to request something, not to thank.",
+    "explanationTwo": "'De rien' means 'you're welcome,' a response to thanks, not the thanks itself.",
+    "explanationThree": "'Pardon' means 'pardon' or 'excuse me,' used to apologize, not to thank."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Nous ……… à Paris depuis deux ans.",
+    "options": [
+      "A. habitions",
+      "B. habitons",
+      "C. habiterons",
+      "D. habiteriez"
+    ],
+    "correctAnswer": "B. habitons",
+    "correctExplanation": "The correct answer is 'B. habitons.' This is the first-person plural present tense of 'habiter' (to live). With 'depuis' (for), indicating a duration that continues to the present, the present tense is correct. The sentence means 'We have been living in Paris for two years.' (continuing action)",
+    "explanationOne": "'Habitions' is imperfect tense, used for past habitual actions, not current residence.",
+    "explanationTwo": "'Habiterons' is future tense, but the action is current, not future.",
+    "explanationThree": "'Habiteriez' is conditional plural, not appropriate for this context."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel verbe signifie 'étudier intensément avant un examen' ?",
+    "options": [
+      "A. Apprendre",
+      "B. Étudier",
+      "C. Bachoter",
+      "D. Lire"
+    ],
+    "correctAnswer": "C. Bachoter",
+    "correctExplanation": "The correct answer is 'C. Bachoter.' The question asks 'Which verb means to study intensively before an exam?' 'Bachoter' is a colloquial French verb meaning to cram for an exam or study hard at the last minute. It's commonly used among students.",
+    "explanationOne": "'Apprendre' means to learn in general, not specifically intense exam preparation.",
+    "explanationTwo": "'Étudier' means to study but not the intense, rushed meaning of bachoter.",
+    "explanationThree": "'Lire' means to read, which is part of study but not the complete meaning."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Que dit-on quand quelqu'un éternue ?",
+    "options": [
+      "A. À tes souhaits!",
+      "B. Santé!",
+      "C. Excusez-moi!",
+      "D. Both A and B"
+    ],
+    "correctAnswer": "D. Both A and B",
+    "correctExplanation": "The correct answer is 'D. Both A and B.' When someone sneezes in French, you can say 'À tes souhaits!' (literally 'to your wishes') or 'Santé!' (meaning 'health'). Both are acceptable responses to a sneeze. 'À tes souhaits' is more traditional, while 'Santé' is also common.",
+    "explanationOne": "'À tes souhaits!' is one correct response but not the only one.",
+    "explanationTwo": "'Santé!' is one correct response but not the only one.",
+    "explanationThree": "'Excusez-moi!' means 'excuse me,' not the appropriate response to a sneeze."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Si j'étais riche, je …… un château.",
+    "options": [
+      "A. achète",
+      "B. achetirai",
+      "C. achèterais",
+      "D. aurais acheté"
+    ],
+    "correctAnswer": "C. achèterais",
+    "correctExplanation": "The correct answer is 'C. achèterais.' This sentence uses a conditional construction: 'Si j'étais' (if I were) requires the conditional 'achèterais' (I would buy). The sentence means 'If I were rich, I would buy a castle.' This is the standard pattern for conditional sentences in French.",
+    "explanationOne": "'Achète' is present tense, not appropriate for this hypothetical.",
+    "explanationTwo": "'Achetirai' is simple future, but this is conditional, not definite future.",
+    "explanationThree": "'Aurais acheté' is past conditional, suggesting an action in the past that didn't happen."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le plus grand lac en France ?",
+    "options": [
+      "A. Lac Léman",
+      "B. Lac de Constance",
+      "C. Lac du Bourget",
+      "D. Lac d'Annecy"
+    ],
+    "correctAnswer": "A. Lac Léman",
+    "correctExplanation": "The correct answer is 'A. Lac Léman' (Lake Geneva). The question asks 'What is the largest lake in France?' Lac Léman is the largest lake in France and is shared with Switzerland. It's located in the Alps region and is also known as Lake Geneva.",
+    "explanationOne": "Lac de Constance is shared with Germany and Austria, not in France alone.",
+    "explanationTwo": "Lac du Bourget is a significant lake but smaller than Lac Léman.",
+    "explanationThree": "Lac d'Annecy is beautiful but much smaller than Lac Léman."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Nous ……… souvent au restaurant le dimanche.",
+    "options": [
+      "A. mangeons",
+      "B. manges",
+      "C. mangent",
+      "D. mangerent"
+    ],
+    "correctAnswer": "A. mangeons",
+    "correctExplanation": "The correct answer is 'A. mangeons.' This is the first-person plural present tense of 'manger' (to eat). The subject 'nous' (we) requires 'mangeons.' The sentence means 'We often eat at the restaurant on Sunday.' This describes a habitual weekend activity.",
+    "explanationOne": "'Manges' is second-person singular, used with 'tu,' not 'nous.'",
+    "explanationTwo": "'Mangent' is third-person plural, used with 'ils/elles,' not 'nous.'",
+    "explanationThree": "'Mangerent' is past historic tense, not appropriate for habitual present actions."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le plus haut sommet des Alpes ?",
+    "options": [
+      "A. Le Mont-Blanc",
+      "B. Le Mont-Rosa",
+      "C. Le Cervin",
+      "D. Le Breithorn"
+    ],
+    "correctAnswer": "A. Le Mont-Blanc",
+    "correctExplanation": "The correct answer is 'A. Le Mont-Blanc' (Mont Blanc). The question asks 'What is the highest peak in the Alps?' Mont-Blanc is the highest mountain in the Alps at 4,808 meters. It's located on the border between France and Italy.",
+    "explanationOne": "Le Mont-Rosa is the second highest, not the highest.",
+    "explanationTwo": "Le Cervin (Matterhorn) is a well-known peak but not the highest.",
+    "explanationThree": "Le Breithorn is high but much lower than Mont-Blanc."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Comment dit-on 'good morning' en français ?",
+    "options": [
+      "A. Bonsoir",
+      "B. Bonjour",
+      "C. Bonne nuit",
+      "D. Salut"
+    ],
+    "correctAnswer": "B. Bonjour",
+    "correctExplanation": "The correct answer is 'B. Bonjour.' The question asks how to say 'good morning' in French. 'Bonjour' literally means 'good day' and is used as a greeting throughout the day until evening. It's the standard polite greeting in French.",
+    "explanationOne": "'Bonsoir' means 'good evening,' used in the evening.",
+    "explanationTwo": "'Bonne nuit' means 'good night,' used when going to bed.",
+    "explanationThree": "'Salut' is an informal greeting meaning 'hi,' less formal than 'bonjour.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Ils ……… jouer au football samedi.",
+    "options": [
+      "A. vont",
+      "B. vais",
+      "C. allez",
+      "D. allons"
+    ],
+    "correctAnswer": "A. vont",
+    "correctExplanation": "The correct answer is 'A. vont.' This is the third-person plural present tense of 'aller' (to go). The subject 'ils' (they) requires 'vont.' Combined with the infinitive 'jouer,' this expresses the near future: 'They are going to play football on Saturday.'",
+    "explanationOne": "'Vais' is first-person singular, used with 'je,' not 'ils.'",
+    "explanationTwo": "'Allez' is second-person plural, used with 'vous,' not 'ils.'",
+    "explanationThree": "'Allons' is first-person plural, used with 'nous,' not 'ils.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quelle est la capitale de la Belgique ?",
+    "options": [
+      "A. Anvers",
+      "B. Bruxelles",
+      "C. Gand",
+      "D. Liège"
+    ],
+    "correctAnswer": "B. Bruxelles",
+    "correctExplanation": "The correct answer is 'B. Bruxelles' (Brussels). The question asks 'What is the capital of Belgium?' Brussels is the capital and largest city of Belgium. It's also the capital of the Flemish Region and the French Community.",
+    "explanationOne": "Anvers (Antwerp) is a large port city but not the capital.",
+    "explanationTwo": "Gand (Ghent) is a historic city but not the capital.",
+    "explanationThree": "Liège is an important city but not the capital."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Je ……… sûr que tu vas réussir.",
+    "options": [
+      "A. suis",
+      "B. sois",
+      "C. serai",
+      "D. serais"
+    ],
+    "correctAnswer": "A. suis",
+    "correctExplanation": "The correct answer is 'A. suis.' This is the first-person singular present tense of 'être' (to be). The subject 'je' (I) requires 'suis.' The sentence means 'I am sure that you will succeed.' This expresses a current state of certainty.",
+    "explanationOne": "'Sois' is the imperative or subjunctive form, not appropriate for a statement.",
+    "explanationTwo": "'Serai' is future tense, but the certainty is in the present.",
+    "explanationThree": "'Serais' is conditional, suggesting uncertainty, but 'sûr' already expresses certainty."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le plus long fleuve d'Europe ?",
+    "options": [
+      "A. Le Rhin",
+      "B. La Loire",
+      "C. Le Danube",
+      "D. La Volga"
+    ],
+    "correctAnswer": "D. La Volga",
+    "correctExplanation": "The correct answer is 'D. La Volga.' The question asks 'What is the longest river in Europe?' The Volga is the longest river in Europe, flowing through Russia. Among major European rivers that flow through France, the Loire is the longest.",
+    "explanationOne": "Le Rhin is long but shorter than the Volga.",
+    "explanationTwo": "La Loire is the longest river in France, but not in Europe.",
+    "explanationThree": "Le Danube is long but shorter than the Volga."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Elle ……… très bien la cuisiner française.",
+    "options": [
+      "A. connaît",
+      "B. connais",
+      "C. connaissent",
+      "D. connaîtrez"
+    ],
+    "correctAnswer": "A. connaît",
+    "correctExplanation": "The correct answer is 'A. connaît.' This is the third-person singular present tense of 'connaître' (to know). The subject 'elle' (she) requires 'connaît.' The sentence means 'She knows French cooking very well.' 'Connaître' is used for knowing facts, people, and skills.",
+    "explanationOne": "'Connais' is second-person singular, used with 'tu,' not 'elle.'",
+    "explanationTwo": "'Connaissent' is third-person plural, used with 'ils/elles' in plural, not singular.",
+    "explanationThree": "'Connaîtrez' is second-person plural future, not present tense with 'elle.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Comment appelle-t-on le chef de la cuisine ?",
+    "options": [
+      "A. Un commis",
+      "B. Un cuisinier",
+      "C. Un maître cuisinier",
+      "D. Un chef cuisinier"
+    ],
+    "correctAnswer": "D. Un chef cuisinier",
+    "correctExplanation": "The correct answer is 'D. Un chef cuisinier' (head chef). The question asks 'What is the head of the kitchen called?' In restaurant terminology, the head chef is called 'un chef cuisinier' or simply 'un chef.' This person oversees all kitchen operations.",
+    "explanationOne": "Un commis is an apprentice or assistant in the kitchen, not the head.",
+    "explanationTwo": "Un cuisinier is a cook or chef, but not specifically the head position.",
+    "explanationThree": "Un maître cuisinier is a master chef, which is similar but less commonly used."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Tu …………… trop de sucre.",
+    "options": [
+      "A. bois",
+      "B. buviez",
+      "C. buves",
+      "D. buvez"
+    ],
+    "correctAnswer": "A. bois",
+    "correctExplanation": "The correct answer is 'A. bois.' This is the second-person singular present tense of 'boire' (to drink). The subject 'tu' (you) requires 'bois.' The sentence means 'You drink too much sugar.' (or perhaps 'sugary things')",
+    "explanationOne": "'Buviez' is the second-person plural imperfect, not appropriate here.",
+    "explanationTwo": "'Buves' is incorrect conjugation; 'bois' is the correct form for 'tu.'",
+    "explanationThree": "'Buvez' is the second-person plural present, used with 'vous,' not 'tu.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel artiste français a peint 'La Nuit Étoilée' ?",
+    "options": [
+      "A. Claude Monet",
+      "B. Vincent Van Gogh",
+      "C. Pablo Picasso",
+      "D. Henri Matisse"
+    ],
+    "correctAnswer": "B. Vincent Van Gogh",
+    "correctExplanation": "The correct answer is 'B. Vincent Van Gogh.' The question asks which French artist painted 'The Starry Night.' Although Van Gogh was Dutch, he created 'La Nuit Étoilée' while in France in 1889. It's one of the most famous paintings in art history.",
+    "explanationOne": "Claude Monet was French but is famous for water lilies and landscapes.",
+    "explanationTwo": "Pablo Picasso was Spanish, not French, though he worked in France.",
+    "explanationThree": "Henri Matisse was French but known for different painting styles."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Les enfants …………… leurs livres à l'école.",
+    "options": [
+      "A. apportent",
+      "B. apportes",
+      "C. apporte",
+      "D. apportez"
+    ],
+    "correctAnswer": "A. apportent",
+    "correctExplanation": "The correct answer is 'A. apportent.' This is the third-person plural present tense of 'apporter' (to bring). The subject 'les enfants' (the children) requires 'apportent.' The sentence means 'The children bring their books to school.' This describes a habitual action.",
+    "explanationOne": "'Apportes' is second-person singular, used with 'tu,' not 'les enfants.'",
+    "explanationTwo": "'Apporte' is third-person singular, used with 'il/elle,' not plural.",
+    "explanationThree": "'Apportez' is second-person plural, used with 'vous,' not 'les enfants.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le prix approximatif d'une baguette en France ?",
+    "options": [
+      "A. 0,50 euro",
+      "B. 1,00 euro",
+      "C. 2,00 euros",
+      "D. 3,00 euros"
+    ],
+    "correctAnswer": "B. 1,00 euro",
+    "correctExplanation": "The correct answer is 'B. 1,00 euro.' The question asks the approximate price of a baguette in France. A traditional baguette typically costs around 0.80 to 1.20 euros in France, making 1.00 euro a reasonable average price.",
+    "explanationOne": "0.50 euros is too cheap for a fresh baguette.",
+    "explanationTwo": "2.00 euros is too expensive for a basic baguette.",
+    "explanationThree": "3.00 euros is very expensive for a simple baguette."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Vous ……… beaucoup de livres dans cette bibliothèque.",
+    "options": [
+      "A. trouvez",
+      "B. trouves",
+      "C. trouve",
+      "D. trouvent"
+    ],
+    "correctAnswer": "A. trouvez",
+    "correctExplanation": "The correct answer is 'A. trouvez.' This is the second-person plural present tense of 'trouver' (to find). The subject 'vous' (you, plural/formal) requires 'trouvez.' The sentence means 'You find many books in this library.' This describes what is available or discoverable.",
+    "explanationOne": "'Trouves' is second-person singular, used with 'tu,' not 'vous.'",
+    "explanationTwo": "'Trouve' is third-person singular, used with 'il/elle,' not 'vous.'",
+    "explanationThree": "'Trouvent' is third-person plural, used with 'ils/elles,' not 'vous.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel écrivain français a écrit 'Les Misérables' ?",
+    "options": [
+      "A. Alexandre Dumas",
+      "B. Victor Hugo",
+      "C. Gustave Flaubert",
+      "D. Émile Zola"
+    ],
+    "correctAnswer": "B. Victor Hugo",
+    "correctExplanation": "The correct answer is 'B. Victor Hugo.' The question asks which French writer wrote 'Les Misérables.' Victor Hugo wrote this epic novel published in 1862. It's one of the greatest French literary works and tells the story of redemption and survival.",
+    "explanationOne": "Alexandre Dumas wrote 'The Three Musketeers' and 'The Count of Monte Cristo.'",
+    "explanationTwo": "Gustave Flaubert wrote 'Madame Bovary.'",
+    "explanationThree": "Émile Zola was a naturalist writer with different major works."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Je ……… déjà cette film.",
+    "options": [
+      "A. ai vu",
+      "B. avoir vu",
+      "C. vois",
+      "D. verrai"
+    ],
+    "correctAnswer": "A. ai vu",
+    "correctExplanation": "The correct answer is 'A. ai vu.' This is the passé composé (present perfect) of 'voir' (to see). The first-person singular requires 'ai vu.' The sentence means 'I have already seen this film.' This describes a past action with relevance to the present.",
+    "explanationOne": "'Avoir vu' is the infinitive form, not conjugated for use in this sentence.",
+    "explanationTwo": "'Vois' is present tense, not past tense as indicated by 'déjà.'",
+    "explanationThree": "'Verrai' is simple future, but 'déjà' (already) indicates past action."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quelle est la fête nationale de la France ?",
+    "options": [
+      "A. Le 1er janvier",
+      "B. Le 14 juillet",
+      "C. Le 25 décembre",
+      "D. Le 1er novembre"
+    ],
+    "correctAnswer": "B. Le 14 juillet",
+    "correctExplanation": "The correct answer is 'B. Le 14 juillet' (July 14th). The question asks 'What is the national holiday of France?' July 14th is Bastille Day, commemorating the storming of the Bastille in 1789 during the French Revolution. It's celebrated with parades, fireworks, and festivities throughout France.",
+    "explanationOne": "January 1st is New Year's Day, celebrated worldwide.",
+    "explanationTwo": "December 25th is Christmas, celebrated by Christian countries.",
+    "explanationThree": "November 1st is All Saints' Day, not France's national holiday."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Mon ami et moi, nous ……… à la plage demain.",
+    "options": [
+      "A. irons",
+      "B. allons",
+      "C. irais",
+      "D. allez"
+    ],
+    "correctAnswer": "A. irons",
+    "correctExplanation": "The correct answer is 'A. irons.' This is the first-person plural simple future tense of 'aller' (to go). The subject 'nous' (we) with 'demain' (tomorrow) requires the future tense 'irons.' The sentence means 'My friend and I will go to the beach tomorrow.'",
+    "explanationOne": "'Allons' is present tense, but 'demain' indicates future action.",
+    "explanationTwo": "'Irais' is conditional, suggesting a hypothetical, not a definite plan.",
+    "explanationThree": "'Allez' is second-person plural, used with 'vous,' not 'nous.'"
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Quel est le style architectural de Notre-Dame de Reims ?",
+    "options": [
+      "A. Romanesque",
+      "B. Gothique",
+      "C. Renaissance",
+      "D. Baroque"
+    ],
+    "correctAnswer": "B. Gothique",
+    "correctExplanation": "The correct answer is 'B. Gothique' (Gothic). The question asks about the architectural style of Notre-Dame de Reims. This cathedral, located in Reims, France, is a masterpiece of Gothic architecture. It's famous for its stunning rose windows and pointed arches.",
+    "explanationOne": "Romanesque is an earlier architectural style.",
+    "explanationTwo": "Renaissance is a later style, post-Gothic.",
+    "explanationThree": "Baroque is also a later style different from Gothic."
+  },
+  {
+    "courseCode": "FC 182",
+    "courseName": "French For Communication",
+    "question": "Complétez : Elle ……… trop tard pour le cours.",
+    "options": [
+      "A. arrive",
+      "B. arrivez",
+      "C. arrivons",
+      "D. arriver"
+    ],
+    "correctAnswer": "A. arrive",
+    "correctExplanation": "The correct answer is 'A. arrive.' This is the third-person singular present tense of 'arriver' (to arrive). The subject 'elle' (she) requires 'arrive.' The sentence means 'She arrives too late for class.' This describes a habitual or general statement about her punctuality.",
+    "explanationOne": "'Arrivez' is second-person plural, used with 'vous,' not 'elle.'",
+    "explanationTwo": "'Arrivons' is first-person plural, used with 'nous,' not 'elle.'",
+    "explanationThree": "'Arriver' is the infinitive, not conjugated for this sentence."
+  }
+]
+

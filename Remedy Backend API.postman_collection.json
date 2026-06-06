@@ -1,0 +1,3630 @@
+{
+  "info": {
+    "_postman_id": "9471d045-c576-41f9-a1d0-dd3cea6547ec",
+    "name": "Remedy Backend API",
+    "description": "Complete API documentation for Remedy \u2014 an AI-powered educational quiz platform for KNUST.\n\n**Base URLs:**\n- **Local Development:** `http://localhost:3000/api/v1`\n- **Production:** `https://api.remedy.codes/api/v1`\n\n**Authentication:** JWT Bearer Token (auto-saved from login/register)\n\n**Quick Start:**\n1. Set `base_url` collection variable (e.g. `http://localhost:3000/api/v1`)\n2. Register \u2192 tokens auto-saved\n3. Complete your profile\n4. Use authenticated endpoints\n\n**API Endpoints:** 37 total across 9 groups\n- Auth (13) \u2014 register, login, OAuth, password reset, email verify, enroll\n- Dashboard (2) \u2014 stats, streak\n- Quiz (3) \u2014 start, complete, retry\n- Rankings (4) \u2014 college, faculty, program, course leaderboards\n- Profile (4) \u2014 study activity, course progress, weak points, recent quizzes\n- Settings (3) \u2014 edit profile, change password, delete account\n- Payments (3) \u2014 initialize Einstein, verify payment, cancel subscription\n- Paystack Webhook (1) \u2014 server-to-server payment events (sends transactional emails)\n- Notifications (3) \u2014 push subscription, set/delete reminder\n- Health Check (1)\n\n**Einstein Premium:** GH\u00a220/month via Paystack. Payment emails are sent automatically from Paystack webhook events (`charge.success`, `charge.failed`, `subscription.create`, `invoice.update`, `invoice.payment_failed`, `subscription.disable`, `subscription.not_renew`).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48842940"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/health",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "health"
+              ]
+            },
+            "description": "Check if the server is up and running."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/health",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "health"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"OK\",\n  \"date\": \"2026-05-01T00:00:00.000Z\",\n  \"service\": \"Educational AI Quiz API\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    var json = pm.response.json();",
+                  "    pm.collectionVariables.set('accessToken', json.accessToken);",
+                  "    pm.collectionVariables.set('refreshToken', json.refreshToken);",
+                  "    console.log('Tokens saved from Register');",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"SecurePass1\",\n    \"turnstileToken\": \"BYPASS_FOR_DEV\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/register",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            },
+            "description": "Register a new student account. Returns access + refresh tokens and sets HttpOnly cookies.\n\n- `turnstileToken` is only validated when the `x-client-platform: web` header is sent. Pass any non-empty string otherwise.\n- Password rules: min 8 chars, 1 uppercase, 1 number.\n- A 6-digit OTP verification email is sent automatically."
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"SecurePass1\",\n    \"turnstileToken\": \"BYPASS_FOR_DEV\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/register",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"User account created successfully! Please check your email for the verification code!\",\n  \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\",\n  \"refreshToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\",\n  \"user\": {\n    \"id\": \"uuid-here\",\n    \"email\": \"student@example.com\",\n    \"isVerified\": false,\n    \"createdAt\": \"2026-05-01T00:00:00.000Z\",\n    \"updatedAt\": \"2026-05-01T00:00:00.000Z\"\n  }\n}"
+            },
+            {
+              "name": "400 User Already Exists",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"SecurePass1\",\n    \"turnstileToken\": \"BYPASS_FOR_DEV\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/register",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"fail\",\n  \"error\": \"User already exists!\"\n}"
+            },
+            {
+              "name": "403 Bot Detected (web only)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "x-client-platform",
+                    "value": "web"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"SecurePass1\",\n    \"turnstileToken\": \"invalid-token\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/register",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"fail\",\n  \"message\": \"Bot detected!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Complete Profile",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"fullName\": \"John Doe\",\n    \"faculty\": \"School of Business\",\n    \"program\": \"BSc. Accounting Banking and Finance\",\n    \"semester\": \"Semester 1\",\n    \"college\": \"College Of Humanities and Social sciences\",\n    \"level\": \"Level 100\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/register/complete-profile",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "register",
+                "complete-profile"
+              ]
+            },
+            "description": "Complete the student's profile after initial registration. Requires Bearer token.\n\nValid semesters: `Semester 1`, `Semester 2`\nValid levels: `Level 100`, `Level 200`, `Level 300`, `Level 400`\n\nNote: Faculty of Social Sciences users are NOT auto-enrolled here \u2014 use the `/auth/enroll-social-sciences` endpoint instead. All other faculties are auto-enrolled based on their semester.\n\nIssues fresh access + refresh tokens on success."
+          },
+          "response": [
+            {
+              "name": "200 Profile Completed",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"fullName\": \"John Doe\",\n    \"faculty\": \"School of Business\",\n    \"program\": \"BSc. Accounting Banking and Finance\",\n    \"semester\": \"Semester 1\",\n    \"college\": \"College Of Humanities and Social sciences\",\n    \"level\": \"Level 100\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/register/complete-profile",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "register",
+                    "complete-profile"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"User profile completed!\",\n  \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\",\n  \"refreshToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\",\n  \"user\": {\n    \"id\": \"uuid-here\",\n    \"email\": \"student@example.com\",\n    \"fullName\": \"John Doe\",\n    \"level\": \"Level 100\",\n    \"semester\": \"Semester 1\",\n    \"faculty\": { \"name\": \"School of Business\" },\n    \"program\": { \"name\": \"BSc. Accounting Banking and Finance\" },\n    \"isProfileComplete\": true,\n    \"userCourses\": [\n      {\n        \"courseId\": \"course-uuid-1\",\n        \"course\": {\n          \"id\": \"course-uuid-1\",\n          \"courseCode\": \"BSBA151\",\n          \"courseName\": \"Introduction to Business\"\n        }\n      }\n    ]\n  }\n}"
+            },
+            {
+              "name": "404 Faculty Not Found",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"fullName\": \"John Doe\",\n    \"faculty\": \"School of Business\",\n    \"program\": \"BSc. Accounting Banking and Finance\",\n    \"semester\": \"Semester 1\",\n    \"college\": \"College Of Humanities and Social sciences\",\n    \"level\": \"Level 100\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/register/complete-profile",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "register",
+                    "complete-profile"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"error\",\n  \"message\": \"Faculty not found!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    var json = pm.response.json();",
+                  "    pm.collectionVariables.set('accessToken', json.accessToken);",
+                  "    pm.collectionVariables.set('refreshToken', json.refreshToken);",
+                  "    console.log('Tokens saved from Login');",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"SecurePass1\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
+            "description": "Login with email and password. Returns JWT access token (15min) and refresh token (7d). Both tokens are also set as HttpOnly cookies."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"SecurePass1\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"User login successful!\",\n  \"accessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\",\n  \"refreshToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\",\n  \"user\": {\n    \"id\": \"uuid-here\",\n    \"email\": \"student@example.com\"\n  }\n}"
+            },
+            {
+              "name": "401 Invalid Credentials",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"password\": \"wrongpassword\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/login",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"error\": \"Invalid email or password!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Me",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/me",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
+            "description": "Get the currently authenticated user's full profile including enrolled courses. Cached 600s."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/auth/me",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "me"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"user\": {\n    \"id\": \"uuid-here\",\n    \"email\": \"student@example.com\",\n    \"fullName\": \"John Doe\",\n    \"college\": \"College Of Humanities and Social sciences\",\n    \"level\": \"Level 100\",\n    \"semester\": \"Semester 1\",\n    \"isProfileComplete\": true,\n    \"isVerified\": true,\n    \"isPremium\": false,\n    \"premiumExpiry\": null,\n    \"lastLogin\": \"2026-05-01T00:00:00.000Z\",\n    \"createdAt\": \"2026-05-01T00:00:00.000Z\",\n    \"faculty\": { \"id\": \"faculty-uuid\", \"name\": \"School of Business\" },\n    \"program\": { \"id\": \"program-uuid\", \"name\": \"BSc. Accounting Banking and Finance\" }\n  },\n  \"courses\": [\n    {\n      \"courseId\": \"course-uuid-1\",\n      \"courseCode\": \"BSBA151\",\n      \"courseName\": \"Introduction to Business\",\n      \"level\": \"Level 100\",\n      \"semester\": \"Semester 1\"\n    }\n  ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/logout",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "logout"
+              ]
+            },
+            "description": "Logout the authenticated user. Clears refresh token from DB and clears HttpOnly cookies."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/auth/logout",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"User logged out succesfully!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Refresh Token",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    var json = pm.response.json();",
+                  "    pm.collectionVariables.set('accessToken', json.data.newAccessToken);",
+                  "    console.log('New access token saved');",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"refreshToken\": \"{{refreshToken}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/refresh",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "refresh"
+              ]
+            },
+            "description": "Get a new access token using the refresh token. Body is optional \u2014 token can also come from the `refreshToken` httpOnly cookie."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"refreshToken\": \"{{refreshToken}}\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/refresh",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "refresh"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"data\": {\n    \"newAccessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...\"\n  }\n}"
+            },
+            {
+              "name": "401 Invalid / Expired Token",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"refreshToken\": \"expired-token\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/refresh",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "refresh"
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"error\",\n  \"message\": \"Invalid or expired refresh token!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Forgot Password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"student@example.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/forgot-password",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "forgot-password"
+              ]
+            },
+            "description": "Send a password reset email. Always returns 200 to prevent user enumeration. Token expires in 15 minutes. Rate limited."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/forgot-password",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "forgot-password"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"If email exists, password rest link has been sent\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Reset Password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"token\": \"<reset_token_from_email>\",\n    \"newPassword\": \"NewSecurePass1\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/reset-password",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "reset-password"
+              ]
+            },
+            "description": "Reset password using the token from the email. Token is SHA-256 hashed before DB lookup. On success, refresh tokens are also invalidated. Password rules: min 8 chars, 1 uppercase, 1 number. Rate limited."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"token\": \"<reset_token_from_email>\",\n    \"newPassword\": \"NewSecurePass1\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/reset-password",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "reset-password"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Password reset successful!\"\n}"
+            },
+            {
+              "name": "404 Invalid / Expired Token",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"token\": \"<reset_token_from_email>\",\n    \"newPassword\": \"NewSecurePass1\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/reset-password",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "reset-password"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"error\",\n  \"message\": \"Invalid or expired token\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Verify Email",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"student@example.com\",\n    \"otp\": \"123456\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/verify-email",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "verify-email"
+              ]
+            },
+            "description": "Verify a user's email with the 6-digit OTP sent after registration. Both `email` and `otp` are required. No auth header needed."
+          },
+          "response": [
+            {
+              "name": "200 Verified",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"otp\": \"123456\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/verify-email",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "verify-email"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Email verified successfully! You can now log in.\"\n}"
+            },
+            {
+              "name": "404 Invalid OTP",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\": \"student@example.com\",\n    \"otp\": \"000000\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/verify-email",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "verify-email"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Invalid OTP, please enter the right OTP\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Resend Verification Email",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/resend-verification",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "resend-verification"
+              ]
+            },
+            "description": "Resend the 6-digit verification OTP. Fails if user is already verified. Fresh OTP valid for 15 minutes."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/auth/resend-verification",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "resend-verification"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Verification OTP sent to your email!\"\n}"
+            },
+            {
+              "name": "400 Already Verified",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/auth/resend-verification",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "resend-verification"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"User already verified!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Enroll Social Sciences",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"selectedCourses\": [\"AFS 171\", \"CSM 183\", \"ENGL 157\", \"GEOG 151\", \"POL 151\"]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/enroll-social-sciences",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "enroll-social-sciences"
+              ]
+            },
+            "description": "Enroll in selected courses from the Faculty of Social Sciences (faculty is hardcoded). Deletes all previous course enrollments before re-enrolling. Profile must be complete first."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"selectedCourses\": [\"AFS 171\", \"CSM 183\", \"ENGL 157\", \"GEOG 151\", \"POL 151\"]\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/auth/enroll-social-sciences",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "auth",
+                    "enroll-social-sciences"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Successfully enrolled in 5 course(s)!\",\n  \"enrolledCourses\": [\n    {\n      \"courseId\": \"uuid-1\",\n      \"courseCode\": \"AFS 171\",\n      \"courseName\": \"African Studies\"\n    },\n    {\n      \"courseId\": \"uuid-2\",\n      \"courseCode\": \"CSM 183\",\n      \"courseName\": \"Communication Skills\"\n    }\n  ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Google OAuth (Browser Only)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/google",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "google"
+              ]
+            },
+            "description": "Initiates Google OAuth2 flow. Must be opened in a browser, not Postman. Redirects to Google consent screen requesting `profile` and `email` scopes."
+          },
+          "response": []
+        },
+        {
+          "name": "Google OAuth Callback (Internal)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/google/callback",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "auth",
+                "google",
+                "callback"
+              ]
+            },
+            "description": "Handled internally by Passport.js after Google consent. On success, redirects to FRONTEND_URL with `?accessToken=...` and sets HttpOnly refresh token cookie. On failure, redirects with `?error=auth_failed`. Do not call directly."
+          },
+          "response": []
+        }
+      ],
+      "description": "Authentication endpoints: register, login, logout, token refresh, email verification, password reset, social sciences enrollment, and Google OAuth."
+    },
+    {
+      "name": "Dashboard",
+      "item": [
+        {
+          "name": "Get Stats",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/dashboard/stats",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "dashboard",
+                "stats"
+              ]
+            },
+            "description": "Get overall quiz performance stats aggregated across all enrolled courses. Returns xpEarned (total rankScore as int), questionsAttempted, and accuracy (average across courses). Cached 600s."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/dashboard/stats",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "dashboard",
+                    "stats"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"xpEarned\": 245,\n  \"questionsAttempted\": 150,\n  \"accuracy\": 82.3\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Streak",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/dashboard/streak",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "dashboard",
+                "streak"
+              ]
+            },
+            "description": "Get or update user streak. Returns 201 (creates record) on first call. Returns 200 with no change if already active today. Increments streak on a new day; resets to 1 if a day was missed.\n\nMilestones: isDayTwo (2d), isWeeklyWarrior (7d), isBiWeekly (14d), isTriWeekly (21d), isMonthlyLegend (30d), isDoubleMonth (60d), isTripleMonth (90d), isQuadMonthly (120d), isSemesterChamp (180d). Cached 600s."
+          },
+          "response": [
+            {
+              "name": "200 Already Active Today",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/dashboard/streak",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "dashboard",
+                    "streak"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Streak already updated today\",\n  \"streak\": {\n    \"id\": \"streak-uuid\",\n    \"userId\": \"user-uuid\",\n    \"currentStreak\": 7,\n    \"longestStreak\": 14,\n    \"lastActiveDate\": \"2026-06-01T00:00:00.000Z\",\n    \"isDayTwo\": true,\n    \"isWeeklyWarrior\": true,\n    \"isBiWeekly\": false,\n    \"isTriWeekly\": false,\n    \"isMonthlyLegend\": false,\n    \"isDoubleMonth\": false,\n    \"isTripleMonth\": false,\n    \"isQuadMonthly\": false,\n    \"isSemesterChamp\": false\n  }\n}"
+            },
+            {
+              "name": "200 Streak Incremented",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/dashboard/streak",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "dashboard",
+                    "streak"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"streak\": {\n    \"id\": \"streak-uuid\",\n    \"userId\": \"user-uuid\",\n    \"currentStreak\": 8,\n    \"longestStreak\": 14,\n    \"lastActiveDate\": \"2026-06-02T00:00:00.000Z\",\n    \"isDayTwo\": true,\n    \"isWeeklyWarrior\": true,\n    \"isBiWeekly\": false,\n    \"isTriWeekly\": false,\n    \"isMonthlyLegend\": false,\n    \"isDoubleMonth\": false,\n    \"isTripleMonth\": false,\n    \"isQuadMonthly\": false,\n    \"isSemesterChamp\": false\n  }\n}"
+            },
+            {
+              "name": "200 Streak Reset",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/dashboard/streak",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "dashboard",
+                    "streak"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Streak reset \u2014 missed a day\",\n  \"streak\": {\n    \"id\": \"streak-uuid\",\n    \"userId\": \"user-uuid\",\n    \"currentStreak\": 1,\n    \"longestStreak\": 14,\n    \"lastActiveDate\": \"2026-06-01T00:00:00.000Z\",\n    \"isDayTwo\": false,\n    \"isWeeklyWarrior\": false,\n    \"isBiWeekly\": false,\n    \"isTriWeekly\": false,\n    \"isMonthlyLegend\": false,\n    \"isDoubleMonth\": false,\n    \"isTripleMonth\": false,\n    \"isQuadMonthly\": false,\n    \"isSemesterChamp\": false\n  }\n}"
+            },
+            {
+              "name": "201 New Streak Created",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/dashboard/streak",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "dashboard",
+                    "streak"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"No streak started!\",\n  \"streak\": {\n    \"newStreak\": {\n      \"id\": \"streak-uuid\",\n      \"userId\": \"user-uuid\",\n      \"currentStreak\": 1,\n      \"longestStreak\": 1,\n      \"lastActiveDate\": \"2026-06-01T00:00:00.000Z\",\n      \"isDayTwo\": false,\n      \"isWeeklyWarrior\": false,\n      \"isBiWeekly\": false,\n      \"isTriWeekly\": false,\n      \"isMonthlyLegend\": false,\n      \"isDoubleMonth\": false,\n      \"isTripleMonth\": false,\n      \"isQuadMonthly\": false,\n      \"isSemesterChamp\": false\n    }\n  }\n}"
+            }
+          ]
+        }
+      ],
+      "description": "Dashboard data endpoints. All require Bearer token authentication."
+    },
+    {
+      "name": "Quiz",
+      "item": [
+        {
+          "name": "Start Quiz",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    var json = pm.response.json();",
+                  "    pm.collectionVariables.set('sessionId', json.data.sessionId);",
+                  "    console.log('sessionId saved:', json.data.sessionId);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"mode\": \"FLOW\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quiz/start-quiz/{{courseId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quiz",
+                "start-quiz",
+                "{{courseId}}"
+              ]
+            },
+            "description": "Start a quiz session for a course. Returns up to 10 questions (up to 5 weak points + random fill). Questions cached 1 hour. mode: `FLOW` | `EXAM`. User must be enrolled in the course."
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"mode\": \"FLOW\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/quiz/start-quiz/{{courseId}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "quiz",
+                    "start-quiz",
+                    "{{courseId}}"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Quiz session created!\",\n  \"data\": {\n    \"sessionId\": \"session-uuid\",\n    \"mode\": \"FLOW\",\n    \"questions\": [\n      {\n        \"id\": \"question-uuid\",\n        \"question\": \"What is the meaning of culture?\",\n        \"options\": [\"A way of life\", \"A language\", \"A religion\", \"A tradition\"],\n        \"correctAnswer\": \"A way of life\",\n        \"correctExplanation\": \"Culture refers to the shared way of life of a group of people.\",\n        \"explanationOne\": \"Language is a component of culture, not culture itself.\",\n        \"explanationTwo\": \"Religion is one aspect of culture.\",\n        \"explanationThree\": \"Tradition is part of culture but not the whole definition.\"\n      }\n    ]\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Complete Quiz Results",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"sessionId\": \"{{sessionId}}\",\n    \"answers\": [\n        {\n            \"questionId\": \"959dee0b-b389-4c0f-9171-2ee15d989933\",\n            \"selectedAnswer\": \"Right hand\"\n        },\n        {\n            \"questionId\": \"56f07661-7560-43d3-b4e0-f5faff0dd48e\",\n            \"selectedAnswer\": \"People in Society\"\n        },\n        {\n            \"questionId\": \"e2e6baa4-d51d-4fa4-9557-840e3c1f6a1e\",\n            \"selectedAnswer\": \"Sacrifices\"\n        },\n        {\n            \"questionId\": \"8ed0403a-d204-4f4e-8c7f-e40a3f73df7a\",\n            \"selectedAnswer\": \"Bullying\"\n        },\n        {\n            \"questionId\": \"a8494db2-3f54-4d73-8008-760dc4aac706\",\n            \"selectedAnswer\": \"Proper behaviour\"\n        },\n        {\n            \"questionId\": \"8ca187ea-7f6e-4bbf-bc45-1ae3ec001c62\",\n            \"selectedAnswer\": \"Pattern of behaviour\"\n        },\n        {\n            \"questionId\": \"af90c8e9-400e-48f1-8c2f-4e5bb140050e\",\n            \"selectedAnswer\": \"God\"\n        },\n        {\n            \"questionId\": \"47c7d2f4-31af-4b93-8119-fc7888251634\",\n            \"selectedAnswer\": \"Customs and taboos\"\n        },\n        {\n            \"questionId\": \"a3d0e070-b629-42ac-81e7-e48bf035094f\",\n            \"selectedAnswer\": \"Community\"\n        },\n        {\n            \"questionId\": \"6828b743-fc40-4184-8465-dd6943cebf08\",\n            \"selectedAnswer\": \"Thumb standing in vertical position\"\n        }\n    ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quiz/complete-quiz-results",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quiz",
+                "complete-quiz-results"
+              ]
+            },
+            "description": "Submit answers for a completed quiz. Increments quizCount, totalQuestions, sumAccuracy, xpEarned, and rankScore. Updates weak point flags per question. Invalidates user stats and rankings caches."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"sessionId\": \"{{sessionId}}\",\n    \"answers\": []\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/quiz/complete-quiz-results",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "quiz",
+                    "complete-quiz-results"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Quiz Completed!\",\n  \"stats\": {\n    \"score\": 8,\n    \"correctAnswers\": 8,\n    \"wrongAnswers\": 2,\n    \"xpEarned\": 245,\n    \"accuracy\": 82.3\n  },\n  \"answers\": [\n    {\n      \"questionId\": \"uuid\",\n      \"question\": \"What is culture?\",\n      \"correctAnswer\": \"A way of life\",\n      \"userAnswer\": \"A way of life\",\n      \"correctExplanation\": \"Culture refers to the shared way of life.\",\n      \"explanationOne\": \"...\",\n      \"explanationTwo\": \"...\",\n      \"explanationThree\": \"...\"\n    }\n  ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Retry Quiz Results",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"sessionId\": \"{{sessionId}}\",\n    \"answers\": [\n        {\n            \"questionId\": \"959dee0b-b389-4c0f-9171-2ee15d989933\",\n            \"selectedAnswer\": \"Right hand\"\n        },\n        {\n            \"questionId\": \"56f07661-7560-43d3-b4e0-f5faff0dd48e\",\n            \"selectedAnswer\": \"People in Society\"\n        },\n        {\n            \"questionId\": \"e2e6baa4-d51d-4fa4-9557-840e3c1f6a1e\",\n            \"selectedAnswer\": \"Sacrifices\"\n        },\n        {\n            \"questionId\": \"8ed0403a-d204-4f4e-8c7f-e40a3f73df7a\",\n            \"selectedAnswer\": \"Bullying\"\n        },\n        {\n            \"questionId\": \"a8494db2-3f54-4d73-8008-760dc4aac706\",\n            \"selectedAnswer\": \"Proper behaviour\"\n        },\n        {\n            \"questionId\": \"8ca187ea-7f6e-4bbf-bc45-1ae3ec001c62\",\n            \"selectedAnswer\": \"Pattern of behaviour\"\n        },\n        {\n            \"questionId\": \"af90c8e9-400e-48f1-8c2f-4e5bb140050e\",\n            \"selectedAnswer\": \"God\"\n        },\n        {\n            \"questionId\": \"47c7d2f4-31af-4b93-8119-fc7888251634\",\n            \"selectedAnswer\": \"Customs and taboos\"\n        },\n        {\n            \"questionId\": \"a3d0e070-b629-42ac-81e7-e48bf035094f\",\n            \"selectedAnswer\": \"Community\"\n        },\n        {\n            \"questionId\": \"6828b743-fc40-4184-8465-dd6943cebf08\",\n            \"selectedAnswer\": \"Thumb standing in vertical position\"\n        }\n    ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/quiz/retry-quiz-results",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "quiz",
+                "retry-quiz-results"
+              ]
+            },
+            "description": "Retry a quiz without incrementing quizCount or totalQuestions. Only updates sumAccuracy, xpEarned, and rankScore. Weak point flags are still updated."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"sessionId\": \"{{sessionId}}\",\n    \"answers\": []\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/quiz/retry-quiz-results",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "quiz",
+                    "retry-quiz-results"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Quiz Completed!\",\n  \"stats\": {\n    \"score\": 9,\n    \"correctAnswers\": 9,\n    \"wrongAnswers\": 1,\n    \"xpEarned\": 250,\n    \"accuracy\": 85.2\n  }\n}"
+            }
+          ]
+        }
+      ],
+      "description": "Quiz endpoints. start creates a session; complete increments all stats; retry only updates accuracy/xp without incrementing quizCount."
+    },
+    {
+      "name": "Rankings",
+      "item": [
+        {
+          "name": "College Leaderboard",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/rankings/college",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rankings",
+                "college"
+              ]
+            },
+            "description": "Top 50 users in the same college ranked by rankScore. Also returns the authenticated user's rank. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/rankings/college",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "rankings",
+                    "college"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"rankings\": [\n    { \"id\": \"user-1\", \"fullName\": \"John Doe\", \"rankScore\": 950 },\n    { \"id\": \"user-2\", \"fullName\": \"Jane Smith\", \"rankScore\": 820 }\n  ],\n  \"currentUser\": {\n    \"id\": \"your-id\",\n    \"fullName\": \"Your Name\",\n    \"rankScore\": 245,\n    \"rank\": 4\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Faculty Leaderboard",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/rankings/faculty",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rankings",
+                "faculty"
+              ]
+            },
+            "description": "Top 50 users in the same faculty ranked by rankScore. Also returns the authenticated user's rank. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/rankings/faculty",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "rankings",
+                    "faculty"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"rankings\": [\n    { \"id\": \"user-1\", \"fullName\": \"John Doe\", \"rankScore\": 950 }\n  ],\n  \"currentUser\": {\n    \"id\": \"your-id\",\n    \"fullName\": \"Your Name\",\n    \"rankScore\": 245,\n    \"rank\": 3\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Program Leaderboard",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/rankings/program",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rankings",
+                "program"
+              ]
+            },
+            "description": "Top 50 users in the same program ranked by rankScore. Also returns the authenticated user's rank. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/rankings/program",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "rankings",
+                    "program"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"rankings\": [\n    { \"id\": \"user-1\", \"fullName\": \"John Doe\", \"rankScore\": 950 }\n  ],\n  \"currentUser\": {\n    \"id\": \"your-id\",\n    \"fullName\": \"Your Name\",\n    \"rankScore\": 245,\n    \"rank\": 2\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Course Leaderboard",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/rankings/courses/:courseId",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "rankings",
+                "courses",
+                ":courseId"
+              ],
+              "variable": [
+                {
+                  "key": "courseId",
+                  "value": "{{courseId}}",
+                  "description": "UUID of the course"
+                }
+              ]
+            },
+            "description": "Top 50 users enrolled in a specific course (filtered to same college + faculty) ranked by rankScore. Also returns the authenticated user's rank. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/rankings/courses/:courseId",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "rankings",
+                    "courses",
+                    ":courseId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "courseId",
+                      "value": "{{courseId}}"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"rankings\": [\n    { \"id\": \"user-1\", \"fullName\": \"John Doe\", \"rankScore\": 950 }\n  ],\n  \"currentUser\": {\n    \"id\": \"your-id\",\n    \"fullName\": \"Your Name\",\n    \"rankScore\": 245,\n    \"rank\": 2\n  }\n}"
+            }
+          ]
+        }
+      ],
+      "description": "Multi-level leaderboards: college, faculty, program, course. Top 50 users ordered by rankScore descending. All cached 6 hours (21600s)."
+    },
+    {
+      "name": "Profile",
+      "item": [
+        {
+          "name": "Study Activity",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/profile/study-activity/{{courseId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "study-activity",
+                "{{courseId}}"
+              ]
+            },
+            "description": "Get quiz activity for a course over the last 30 days. Returns array of { date, quizCount } entries ordered by date ascending. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/profile/study-activity/{{courseId}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "profile",
+                    "study-activity",
+                    "{{courseId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"0\": { \"date\": \"2026-05-30T00:00:00.000Z\", \"quizCount\": 2 },\n  \"1\": { \"date\": \"2026-05-31T00:00:00.000Z\", \"quizCount\": 3 }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Course Progress",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/profile/course-progress/{{courseId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "course-progress",
+                "{{courseId}}"
+              ]
+            },
+            "description": "Get user's progress in a specific course. Returns total questions in the course and total questions attempted by the user. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/profile/course-progress/{{courseId}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "profile",
+                    "course-progress",
+                    "{{courseId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"totalCourseQuestions\": { \"totalQuestions\": 200 },\n  \"totalQuestionsAttempted\": { \"totalQuestions\": 45 }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Weak Point Practice",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/profile/weak-point-practice/{{courseId}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "weak-point-practice",
+                "{{courseId}}"
+              ]
+            },
+            "description": "Get all weak point questions for a course. User must be enrolled. Returns questions with full explanation fields, consecutiveCorrect, and lastAttempted. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/profile/weak-point-practice/{{courseId}}",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "profile",
+                    "weak-point-practice",
+                    "{{courseId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"courseId\": \"course-uuid\",\n  \"totalWeakPoints\": 3,\n  \"weakQuestions\": [\n    {\n      \"id\": \"q-uuid\",\n      \"question\": \"What is culture?\",\n      \"options\": [\"A\", \"B\", \"C\", \"D\"],\n      \"correctAnswer\": \"A\",\n      \"correctExplanation\": \"Culture is a way of life.\",\n      \"explanationOne\": \"Option B is wrong because...\",\n      \"explanationTwo\": \"Option C is wrong because...\",\n      \"explanationThree\": \"Option D is wrong because...\",\n      \"consecutiveCorrect\": 0,\n      \"lastAttempted\": \"2026-05-30T10:00:00.000Z\"\n    }\n  ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Recent Quizzes",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/profile/recent-quizzes",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "profile",
+                "recent-quizzes"
+              ]
+            },
+            "description": "Get user's last 5 completed quiz sessions with mode, score, and course details. Cached 6 hours."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/profile/recent-quizzes",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "profile",
+                    "recent-quizzes"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"0\": {\n    \"id\": \"session-uuid-1\",\n    \"mode\": \"FLOW\",\n    \"score\": 8,\n    \"course\": {\n      \"id\": \"course-uuid\",\n      \"courseCode\": \"BSBA151\",\n      \"courseName\": \"Introduction to Business\"\n    }\n  },\n  \"1\": {\n    \"id\": \"session-uuid-2\",\n    \"mode\": \"EXAM\",\n    \"score\": 6,\n    \"course\": {\n      \"id\": \"course-uuid\",\n      \"courseCode\": \"BSBA151\",\n      \"courseName\": \"Introduction to Business\"\n    }\n  }\n}"
+            }
+          ]
+        }
+      ],
+      "description": "User profile endpoints for study activity and course progress tracking. All require Bearer token. All cached 6 hours."
+    },
+    {
+      "name": "Settings",
+      "item": [
+        {
+          "name": "Edit Profile",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"fullName\": \"Jane Doe\",\n    \"faculty\": \"School of Business\",\n    \"program\": \"BSc. Accounting Banking and Finance\",\n    \"semester\": \"Semester 2\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/settings/edit-profile",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "settings",
+                "edit-profile"
+              ]
+            },
+            "description": "Update user profile. Accepted fields: `fullName`, `faculty`, `program`, `semester`. Changing faculty or program re-enrolls the user in matching courses, deletes old question attempts, and resets rankScore to 0. Invalidates all caches."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"fullName\": \"Jane Doe\",\n    \"faculty\": \"School of Business\",\n    \"program\": \"BSc. Accounting Banking and Finance\",\n    \"semester\": \"Semester 2\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/settings/edit-profile",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "settings",
+                    "edit-profile"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Profile edit successful!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Change Password",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"currentPassword\": \"OldPass123\",\n    \"newPassword\": \"NewPass456\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/settings/change-password",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "settings",
+                "change-password"
+              ]
+            },
+            "description": "Change user's password. Requires the current password for verification. Sends a confirmation email on success."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"currentPassword\": \"OldPass123\",\n    \"newPassword\": \"NewPass456\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/settings/change-password",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "settings",
+                    "change-password"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Password change successful!\"\n}"
+            },
+            {
+              "name": "401 Wrong Password",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"currentPassword\": \"wrongpassword\",\n    \"newPassword\": \"NewPass456\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/settings/change-password",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "settings",
+                    "change-password"
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"fail\",\n  \"message\": \"Invalid password!\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete Account",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"password\": \"SecurePass1\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/settings/delete-account",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "settings",
+                "delete-account"
+              ]
+            },
+            "description": "Permanently delete user account. All cascading data (courses, sessions, questions, streaks) is deleted. Sends a deletion confirmation email."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"password\": \"SecurePass1\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/settings/delete-account",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "settings",
+                    "delete-account"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Account scheduled for deletion in 30 days\"\n}"
+            }
+          ]
+        }
+      ],
+      "description": "User settings endpoints for profile management, password changes, and account deletion. All require Bearer token."
+    },
+    {
+      "name": "Notifications",
+      "item": [
+        {
+          "name": "Create Push Subscription",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/notifications/push-subscription",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "notifications",
+                "push-subscription"
+              ]
+            },
+            "description": "Register or update a Web Push subscription (upserted by endpoint).",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"subscription\": {\n        \"endpoint\": \"https://fcm.googleapis.com/...\",\n        \"keys\": {\n            \"p256dh\": \"base64-encoded-key\",\n            \"auth\": \"base64-encoded-auth\"\n        }\n    }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/push-subscription",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "push-subscription"
+                  ]
+                },
+                "description": "Register or update a Web Push subscription (upserted by endpoint).",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"subscription\": {\n        \"endpoint\": \"https://fcm.googleapis.com/...\",\n        \"keys\": {\n            \"p256dh\": \"base64-encoded-key\",\n            \"auth\": \"base64-encoded-auth\"\n        }\n    }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"success\",\"message\":\"Push subscription created successfully!\"}"
+            }
+          ]
+        },
+        {
+          "name": "Get All Reminders",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/notifications/reminders",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "notifications",
+                "reminders"
+              ]
+            },
+            "description": "Returns all reminders for the authenticated user."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/reminders",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "reminders"
+                  ]
+                },
+                "description": "Returns all reminders for the authenticated user."
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"success\",\"message\":\"Reminders retrieved successfully!\",\"reminders\":[{\"id\":\"uuid\",\"userId\":\"uuid\",\"title\":\"Study for Quiz\",\"remindAt\":\"2026-06-10T10:00:00Z\",\"frequency\":\"DAILY\",\"note\":\"Complete Chapter 5\"}]}"
+            }
+          ]
+        },
+        {
+          "name": "Create Reminder",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/notifications/create-reminder",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "notifications",
+                "create-reminder"
+              ]
+            },
+            "description": "Create a new reminder. `title` and `remindAt` required. frequency: ONCE | DAILY | WEEKLY.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\": \"Study for Quiz\",\n    \"remindAt\": \"2026-06-10T10:00:00Z\",\n    \"frequency\": \"DAILY\",\n    \"note\": \"Complete Chapter 5\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/create-reminder",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "create-reminder"
+                  ]
+                },
+                "description": "Create a new reminder. `title` and `remindAt` required. frequency: ONCE | DAILY | WEEKLY.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\": \"Study for Quiz\",\n    \"remindAt\": \"2026-06-10T10:00:00Z\",\n    \"frequency\": \"DAILY\",\n    \"note\": \"Complete Chapter 5\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"success\",\"message\":\"Reminder created successfully!\",\"reminder\":{\"id\":\"uuid\",\"userId\":\"uuid\",\"title\":\"Study for Quiz\",\"remindAt\":\"2026-06-10T10:00:00Z\",\"frequency\":\"DAILY\",\"note\":\"Complete Chapter 5\"}}"
+            }
+          ]
+        },
+        {
+          "name": "Edit Reminder",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/notifications/edit-reminder",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "notifications",
+                "edit-reminder"
+              ]
+            },
+            "description": "Update an existing reminder. Only provided fields are changed; omitted fields keep their current values.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"reminderId\": \"uuid\",\n    \"title\": \"Updated title\",\n    \"remindAt\": \"2026-06-11T10:00:00Z\",\n    \"frequency\": \"WEEKLY\",\n    \"note\": \"Updated note\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/edit-reminder",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "edit-reminder"
+                  ]
+                },
+                "description": "Update an existing reminder. Only provided fields are changed; omitted fields keep their current values.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"reminderId\": \"uuid\",\n    \"title\": \"Updated title\",\n    \"remindAt\": \"2026-06-11T10:00:00Z\",\n    \"frequency\": \"WEEKLY\",\n    \"note\": \"Updated note\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"success\",\"message\":\"Reminder updated successfully!\",\"reminder\":{\"id\":\"uuid\",\"title\":\"Updated title\",\"frequency\":\"WEEKLY\"}}"
+            },
+            {
+              "name": "404 Not Found",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/edit-reminder",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "edit-reminder"
+                  ]
+                },
+                "description": "Update an existing reminder. Only provided fields are changed; omitted fields keep their current values.",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"reminderId\": \"uuid\",\n    \"title\": \"Updated title\",\n    \"remindAt\": \"2026-06-11T10:00:00Z\",\n    \"frequency\": \"WEEKLY\",\n    \"note\": \"Updated note\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"fail\",\"message\":\"Reminder Not found!\"}"
+            }
+          ]
+        },
+        {
+          "name": "Delete Reminder",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/notifications/delete-reminder",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "notifications",
+                "delete-reminder"
+              ]
+            },
+            "description": "Delete a reminder by title (scoped to the authenticated user).",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\": \"Study for Quiz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/delete-reminder",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "delete-reminder"
+                  ]
+                },
+                "description": "Delete a reminder by title (scoped to the authenticated user).",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\": \"Study for Quiz\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"success\",\"message\":\"Reminder deleted successfully!\"}"
+            },
+            {
+              "name": "404 Not Found",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{base_url}}/notifications/delete-reminder",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "notifications",
+                    "delete-reminder"
+                  ]
+                },
+                "description": "Delete a reminder by title (scoped to the authenticated user).",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\": \"Study for Quiz\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\"status\":\"fail\",\"message\":\"Reminder Not found!\"}"
+            }
+          ]
+        }
+      ],
+      "description": "Push notifications and reminders. All require Bearer token authentication."
+    },
+    {
+      "name": "Payments",
+      "item": [
+        {
+          "name": "Initialize Payment",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    var json = pm.response.json();",
+                  "    if (json.data && json.data.authorizationUrl) {",
+                  "        console.log('Open authorizationUrl in browser to complete Paystack checkout');",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/payments/initialize",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "payments",
+                "initialize"
+              ]
+            },
+            "description": "Initialize a Paystack checkout for the **Einstein** premium plan (GH\u00a220/month).\n\n- Requires authentication\n- Returns `authorizationUrl` \u2014 redirect the student to this URL to pay\n- Creates a pending `Transaction` record\n- Returns `409 ALREADY_PREMIUM` if the user already has an active subscription\n- Amount is set server-side via `SUBSCRIPTION_AMOUNT_KOBO` (default: `2000` = GH\u00a220)\n\nAfter payment, Paystack redirects to `FRONTEND_URL/payment/verify` and fires webhook events."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/payments/initialize",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "payments",
+                    "initialize"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Payment initialized successfully!\",\n  \"data\": {\n    \"authorizationUrl\": \"https://checkout.paystack.com/xxxxxxxx\"\n  }\n}"
+            },
+            {
+              "name": "409 Already Premium",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/payments/initialize",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "payments",
+                    "initialize"
+                  ]
+                }
+              },
+              "status": "Conflict",
+              "code": 409,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"error\",\n  \"message\": \"You already have an active subscription!\",\n  \"code\": \"ALREADY_PREMIUM\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Verify Payment",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/payments/initialize/verify/{{paymentReference}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "payments",
+                "initialize",
+                "verify",
+                "{{paymentReference}}"
+              ]
+            },
+            "description": "Verify a Paystack transaction by reference after checkout.\n\n- Requires authentication\n- Set the `paymentReference` collection variable (from Paystack callback or dashboard)\n- Activates premium (`isPremium: true`, 30-day `premiumExpiry`)\n- Marks the transaction as `success`\n- A `charge.success` webhook may also process the same payment \u2014 duplicate processing is guarded by transaction status"
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/payments/initialize/verify/T1234567890",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "payments",
+                    "initialize",
+                    "verify",
+                    "T1234567890"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Payment verified Successfully!\",\n  \"data\": {\n    \"result\": {\n      \"isPremium\": true,\n      \"premiuinSince\": \"2026-06-05T12:00:00.000Z\",\n      \"premiuimExpiry\": \"2026-07-05T12:00:00.000Z\"\n    }\n  }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Cancel Subscription",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/payments/subscription/cancel",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "payments",
+                "subscription",
+                "cancel"
+              ]
+            },
+            "description": "Cancel the authenticated user's Einstein subscription via Paystack.\n\n- Requires authentication\n- Calls Paystack `subscription/disable`\n- Deactivates premium immediately (`isPremium: false`)\n- Marks local `Subscription` record as `cancelled`\n- Paystack fires `subscription.disable` webhook \u2192 sends cancellation email\n\nThere is no in-app \"turn off auto-renew only\" endpoint. Students who block recurring charges at their bank trigger `invoice.payment_failed` or `subscription.not_renew` webhooks instead."
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/payments/subscription/cancel",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "payments",
+                    "subscription",
+                    "cancel"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"success\",\n  \"message\": \"Subscription cancelled successfully\",\n  \"data\": {\n    \"result\": {\n      \"isPremium\": false,\n      \"premiuinSince\": \"2026-06-05T12:00:00.000Z\",\n      \"premiuimExpiry\": \"2026-06-05T12:30:00.000Z\"\n    }\n  }\n}"
+            },
+            {
+              "name": "404 No Subscription",
+              "originalRequest": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{accessToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/payments/subscription/cancel",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "payments",
+                    "subscription",
+                    "cancel"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"error\",\n  \"message\": \"No active subscription found\",\n  \"code\": \"NO_SUBSCRIPTION\"\n}"
+            }
+          ]
+        }
+      ],
+      "description": "Einstein premium subscriptions via Paystack (GH\u00a220/month). All user-facing endpoints require Bearer token authentication."
+    },
+    {
+      "name": "Paystack Webhook",
+      "item": [
+        {
+          "name": "Paystack Webhook",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-paystack-signature",
+                "value": "{{paystackSignature}}",
+                "description": "HMAC SHA512 of raw body using PAYSTACK_SECRET_KEY"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event\": \"charge.success\",\n  \"data\": {\n    \"status\": \"success\",\n    \"reference\": \"T1234567890\",\n    \"amount\": 2000,\n    \"currency\": \"GHS\",\n    \"paid_at\": \"2026-06-05T12:00:00.000Z\",\n    \"metadata\": {\n      \"userId\": \"user-uuid-here\"\n    },\n    \"customer\": {\n      \"email\": \"student@example.com\"\n    }\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/webhooks/paystack",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "webhooks",
+                "paystack"
+              ]
+            },
+            "description": "Paystack server-to-server webhook. **Configure in Paystack Dashboard:**\n`https://api.remedy.codes/api/v1/webhooks/paystack`\n\n**Authentication:** `x-paystack-signature` header (HMAC SHA512 of the raw request body using `PAYSTACK_SECRET_KEY`). Invalid signatures return `401`.\n\n**Handled events & emails sent:**\n| Event | Action | Email |\n|-------|--------|-------|\n| `charge.success` | Activate premium, mark transaction success | Welcome to Einstein |\n| `charge.failed` | Mark transaction failed | Payment declined |\n| `subscription.create` | Save subscription codes | Subscription confirmed |\n| `invoice.update` | Extend premium 30 days (on success) | Renewal success |\n| `invoice.payment_failed` | 3-day grace period | Urgent payment update |\n| `subscription.disable` | Deactivate premium | Cancellation confirmed |\n| `subscription.not_renew` | Mark non-renewing | Auto-renew off notice |\n\n**Note:** This route uses a raw JSON body parser for signature verification. Testing locally requires a valid HMAC signature \u2014 use Paystack's test webhook tool or generate the signature from the raw body."
+          },
+          "response": [
+            {
+              "name": "200 Received",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "x-paystack-signature",
+                    "value": "valid-hmac-sha512-signature"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"event\": \"charge.success\",\n  \"data\": {\n    \"status\": \"success\",\n    \"reference\": \"T1234567890\",\n    \"amount\": 2000,\n    \"currency\": \"GHS\",\n    \"paid_at\": \"2026-06-05T12:00:00.000Z\",\n    \"metadata\": {\n      \"userId\": \"user-uuid-here\"\n    },\n    \"customer\": {\n      \"email\": \"student@example.com\"\n    }\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/webhooks/paystack",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "webhooks",
+                    "paystack"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Webhook received\"\n}"
+            },
+            {
+              "name": "401 Invalid Signature",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"event\": \"charge.success\",\n  \"data\": {}\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{base_url}}/webhooks/paystack",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "webhooks",
+                    "paystack"
+                  ]
+                }
+              },
+              "status": "Unauthorized",
+              "code": 401,
+              "_postman_previewlanguage": "json",
+              "header": [],
+              "cookie": [],
+              "body": "{\n  \"status\": \"fail\",\n  \"message\": \"Invalid signature!\"\n}"
+            }
+          ]
+        }
+      ],
+      "description": "Server-to-server Paystack webhooks. Not called by the frontend \u2014 configure the URL in the Paystack dashboard. Sends branded transactional emails via Resend on each event."
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000/api/v1"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "refreshToken",
+      "value": ""
+    },
+    {
+      "key": "courseId",
+      "value": ""
+    },
+    {
+      "key": "sessionId",
+      "value": ""
+    },
+    {
+      "key": "paymentReference",
+      "value": ""
+    },
+    {
+      "key": "paystackSignature",
+      "value": ""
+    }
+  ]
+}

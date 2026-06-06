@@ -1,0 +1,1702 @@
+[
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the legal term for a statement that is not an offer but an invitation to others to make an offer?",
+    "options": [
+      "Invitation to treat",
+      "Counter-offer",
+      "Revocation",
+      "Acceptance"
+    ],
+    "correctAnswer": "Invitation to treat",
+    "correctExplanation": "An invitation to treat is a preliminary statement indicating a willingness to receive offers.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "A counter-offer rejects the original offer.",
+    "explanationThree": "Revocation is the withdrawal of an offer.",
+    "explanationFour": "Acceptance creates a binding contract."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that goods displayed on a shop shelf are an invitation to treat?",
+    "options": [
+      "Fisher v Bell",
+      "Pharmaceutical Society of GB v Boots",
+      "Partridge v Crittenden",
+      "Carlill v Carbolic Smoke Ball Co"
+    ],
+    "correctAnswer": "Pharmaceutical Society of GB v Boots",
+    "correctExplanation": "The court held that the display is an invitation to treat; the offer is made at the cash desk.",
+    "explanationOne": "Fisher v Bell was about shop windows.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Partridge v Crittenden was about newspaper ads.",
+    "explanationFour": "Carlill was about unilateral offers."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'postal rule' states that acceptance is effective when:",
+    "options": [
+      "It is received",
+      "It is read",
+      "It is posted",
+      "It is written"
+    ],
+    "correctAnswer": "It is posted",
+    "correctExplanation": "Adams v Lindsell established that acceptance by post is effective at the moment of posting.",
+    "explanationOne": "Receipt is the general rule for instantaneous communication.",
+    "explanationTwo": "Reading is not required for the postal rule.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "Writing the acceptance is not enough; it must be posted."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In which case was an advertisement for bramble finches held to be an invitation to treat?",
+    "options": [
+      "Partridge v Crittenden",
+      "Fisher v Bell",
+      "Carlill v Carbolic Smoke Ball Co",
+      "Grainger v Gough"
+    ],
+    "correctAnswer": "Partridge v Crittenden",
+    "correctExplanation": "The general rule is that newspaper advertisements are invitations to treat.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Fisher v Bell was about shop windows.",
+    "explanationThree": "Carlill was a unilateral offer exception.",
+    "explanationFour": "Grainger v Gough was about price lists."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that a counter-offer destroys the original offer?",
+    "options": [
+      "Hyde v Wrench",
+      "Stevenson v McLean",
+      "Butler Machine Tool v Ex-Cell-O",
+      "Harvey v Facey"
+    ],
+    "correctAnswer": "Hyde v Wrench",
+    "correctExplanation": "Hyde v Wrench held that a counter-offer rejects the original offer, making it no longer available for acceptance.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Stevenson v McLean was about inquiries.",
+    "explanationThree": "Butler Machine Tool was about battle of the forms.",
+    "explanationFour": "Harvey v Facey was about statements of price."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Communication of revocation of an offer must be:",
+    "options": [
+      "Sent by the offeror",
+      "Received by the offeree",
+      "Published in a newspaper",
+      "Notarized"
+    ],
+    "correctAnswer": "Received by the offeree",
+    "correctExplanation": "Byrne v van Tienhoven established that revocation is only effective when it is communicated to the offeree.",
+    "explanationOne": "It must be received, not just sent.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Publication is only for offers made to the world.",
+    "explanationFour": "Notarization is not required."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that revocation can be communicated by a reliable third party?",
+    "options": [
+      "Dickinson v Dodds",
+      "Adams v Lindsell",
+      "Henthorn v Fraser",
+      "The Brimnes"
+    ],
+    "correctAnswer": "Dickinson v Dodds",
+    "correctExplanation": "Dickinson v Dodds held that revocation is effective if the offeree learns of it from a reliable source.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Adams v Lindsell is about acceptance.",
+    "explanationThree": "Henthorn v Fraser is about the reasonableness of post.",
+    "explanationFour": "The Brimnes is about receipt in office hours."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'battle of the forms' is usually won by the party who:",
+    "options": [
+      "Sends the first form",
+      "Sends the last form",
+      "Signs the contract",
+      "Has the best lawyer"
+    ],
+    "correctAnswer": "Sends the last form",
+    "correctExplanation": "The 'last shot' rule generally applies, where the last form sent before performance is the one that governs.",
+    "explanationOne": "The first form is usually rejected by a counter-offer.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Signing is not always necessary if performance starts.",
+    "explanationFour": "Lawyers don't determine the rule."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Entores v Miles Far East, the rule for telex acceptance was that it is effective when:",
+    "options": [
+      "Sent",
+      "Received",
+      "Read",
+      "Replied to"
+    ],
+    "correctAnswer": "Received",
+    "correctExplanation": "For instantaneous communication, the general rule is that acceptance must be received.",
+    "explanationOne": "Sent is the postal rule.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Receipt is enough; reading is not required.",
+    "explanationFour": "No reply is needed for acceptance to be effective."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that a statement of the lowest price is not an offer?",
+    "options": [
+      "Harvey v Facey",
+      "Gibson v Manchester City Council",
+      "Storer v Manchester City Council",
+      "Bigg v Boyd Gibbins"
+    ],
+    "correctAnswer": "Harvey v Facey",
+    "correctExplanation": "Harvey v Facey held that a telegram stating the lowest price for a property was an invitation to treat, not an offer.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Gibson was about 'may be prepared to sell'.",
+    "explanationThree": "Storer was about a clear offer.",
+    "explanationFour": "Bigg was about 'for a quick sale'."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that an offer to the world can be accepted by performance?",
+    "options": [
+      "Carlill v Carbolic Smoke Ball Co",
+      "Williams v Carwardine",
+      "R v Clarke",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "These cases all deal with unilateral offers and acceptance by performance.",
+    "explanationOne": "Carlill is the leading case.",
+    "explanationTwo": "Williams v Carwardine involved a reward.",
+    "explanationThree": "R v Clarke involved information for a reward.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What was the decision in Felthouse v Bindley?",
+    "options": [
+      "Silence is acceptance",
+      "Silence cannot be acceptance",
+      "Silence is a counter-offer",
+      "Silence is revocation"
+    ],
+    "correctAnswer": "Silence cannot be acceptance",
+    "correctExplanation": "Felthouse v Bindley established that an offeror cannot impose a contract on an offeree by stating that silence will be deemed acceptance.",
+    "explanationOne": "Silence is not acceptance.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "It is not a counter-offer.",
+    "explanationFour": "It is not revocation."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In which case was the postal rule NOT applied because it would lead to manifest absurdity?",
+    "options": [
+      "Holwell Securities v Hughes",
+      "Adams v Lindsell",
+      "Henthorn v Fraser",
+      "Household Fire Insurance v Grant"
+    ],
+    "correctAnswer": "Holwell Securities v Hughes",
+    "correctExplanation": "In Holwell Securities, the offer required 'notice in writing', which the court interpreted as requiring actual receipt.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Adams v Lindsell is the origin of the rule.",
+    "explanationThree": "Henthorn v Fraser applied the rule.",
+    "explanationFour": "Household Fire applied the rule even though the letter was lost."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A unilateral contract is formed when:",
+    "options": [
+      "A promise is exchanged for a promise",
+      "A promise is exchanged for an act",
+      "An act is exchanged for an act",
+      "Two parties sign a deed"
+    ],
+    "correctAnswer": "A promise is exchanged for an act",
+    "correctExplanation": "A unilateral contract involves one party making a promise in exchange for the performance of a specified act by another.",
+    "explanationOne": "This is a bilateral contract.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "This is not a standard contract form.",
+    "explanationFour": "A deed is a formal document, not the definition of unilateral."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that an offer can be withdrawn even if it was promised to be kept open for 6 weeks?",
+    "options": [
+      "Routledge v Grant",
+      "Mountford v Scott",
+      "Dickinson v Dodds",
+      "Scammell v Ouston"
+    ],
+    "correctAnswer": "Routledge v Grant",
+    "correctExplanation": "Routledge v Grant established that an offer can be revoked at any time before acceptance unless there is separate consideration to keep it open.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Mountford v Scott involved an option with consideration.",
+    "explanationThree": "Dickinson v Dodds was about third-party communication.",
+    "explanationFour": "Scammell v Ouston was about uncertainty."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the presumption regarding intention in commercial agreements?",
+    "options": [
+      "No intention to create legal relations",
+      "Presumption of legal intent",
+      "Presumption of social intent",
+      "No presumption exists"
+    ],
+    "correctAnswer": "Presumption of legal intent",
+    "correctExplanation": "In commercial contexts, it is strongly presumed that the parties intended to create a legally binding contract.",
+    "explanationOne": "This is for domestic agreements.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "This is incorrect.",
+    "explanationFour": "A presumption definitely exists."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established the presumption against legal intent in domestic agreements?",
+    "options": [
+      "Balfour v Balfour",
+      "Merritt v Merritt",
+      "Jones v Padavatton",
+      "Simpkins v Pays"
+    ],
+    "correctAnswer": "Balfour v Balfour",
+    "correctExplanation": "Balfour v Balfour established that domestic arrangements between spouses are generally not intended to be legally binding.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Merritt v Merritt rebutted the presumption.",
+    "explanationThree": "Jones v Padavatton applied it to mother and daughter.",
+    "explanationFour": "Simpkins v Pays rebutted it due to the commercial element."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is 'consideration' in contract law?",
+    "options": [
+      "The price paid for a promise",
+      "The time taken to sign",
+      "The mental intent",
+      "The legal advice received"
+    ],
+    "correctAnswer": "The price paid for a promise",
+    "correctExplanation": "Consideration is something of value given by one party in exchange for the promise of another.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Time is not consideration.",
+    "explanationThree": "Intent is separate from consideration.",
+    "explanationFour": "Legal advice is not consideration."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that consideration must be sufficient but need not be adequate?",
+    "options": [
+      "Chappell & Co v Nestl\u00e9",
+      "Thomas v Thomas",
+      "White v Bluett",
+      "Ward v Byham"
+    ],
+    "correctAnswer": "Chappell & Co v Nestl\u00e9",
+    "correctExplanation": "Nestl\u00e9 wrappers were held to be sufficient consideration even though they had no intrinsic value.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Thomas v Thomas also supports sufficiency.",
+    "explanationThree": "White v Bluett was about lack of sufficiency.",
+    "explanationFour": "Ward v Byham was about a mother's duty."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The rule in Roscorla v Thomas is that:",
+    "options": [
+      "Past consideration is no consideration",
+      "Consideration must move from the promisee",
+      "Consideration must be money",
+      "Consideration must be adequate"
+    ],
+    "correctAnswer": "Past consideration is no consideration",
+    "correctExplanation": "Something done before a promise is made cannot be consideration for that promise.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "This is a different rule (Tweddle v Atkinson).",
+    "explanationThree": "Consideration can be anything of value.",
+    "explanationFour": "Consideration only needs to be sufficient."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established an exception to the 'past consideration' rule?",
+    "options": [
+      "Lampleigh v Brathwait",
+      "Pao On v Lau Yiu Long",
+      "Re Casey's Patents",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "These cases show that past acts can be consideration if done at the promisor's request with an expectation of payment.",
+    "explanationOne": "Lampleigh is the classic 'request' case.",
+    "explanationTwo": "Pao On established the modern three-part test.",
+    "explanationThree": "Re Casey's Patents applied it to commercial services.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Performing an existing legal duty is generally not consideration. Which case supports this?",
+    "options": [
+      "Collins v Godefroy",
+      "Glasbrook Bros v Glamorgan CC",
+      "Ward v Byham",
+      "Williams v Roffey Bros"
+    ],
+    "correctAnswer": "Collins v Godefroy",
+    "correctExplanation": "Collins v Godefroy held that a person under a legal duty to give evidence could not claim a promise of payment for doing so.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Glasbrook was an exception (going beyond duty).",
+    "explanationThree": "Ward v Byham was an exception (keeping child happy).",
+    "explanationFour": "Williams v Roffey was about contractual duties."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that performing an existing contractual duty can be consideration if it provides a 'practical benefit'?",
+    "options": [
+      "Williams v Roffey Bros",
+      "Stilk v Myrick",
+      "Hartley v Ponsonby",
+      "Foakes v Beer"
+    ],
+    "correctAnswer": "Williams v Roffey Bros",
+    "correctExplanation": "Williams v Roffey Bros (1990) held that a promise to pay more for an existing duty is binding if the promisor gains a practical benefit.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Stilk v Myrick is the older rule (no consideration).",
+    "explanationThree": "Hartley v Ponsonby was about going beyond the duty.",
+    "explanationFour": "Foakes v Beer is about part payment of debts."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The rule in Foakes v Beer is that:",
+    "options": [
+      "Part payment of a debt is not satisfaction for the whole",
+      "Part payment is full satisfaction",
+      "Promissory estoppel replaces consideration",
+      "Interest cannot be claimed on debts"
+    ],
+    "correctAnswer": "Part payment of a debt is not satisfaction for the whole",
+    "correctExplanation": "Following Pinnel's Case, Foakes v Beer held that a creditor is not bound by a promise to accept less than the full amount of a debt.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "This is incorrect.",
+    "explanationThree": "Promissory estoppel is a separate equitable doctrine.",
+    "explanationFour": "Interest was actually the main issue in Foakes v Beer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that promissory estoppel is a 'shield, not a sword'?",
+    "options": [
+      "Combe v Combe",
+      "Central London Property Trust v High Trees House",
+      "D & C Builders v Rees",
+      "Hughes v Metropolitan Railway"
+    ],
+    "correctAnswer": "Combe v Combe",
+    "correctExplanation": "Combe v Combe held that promissory estoppel cannot be used to create a new cause of action where none existed before.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "High Trees established the doctrine.",
+    "explanationThree": "D & C Builders was about the 'equitable' requirement.",
+    "explanationFour": "Hughes was the origin of the concept."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In D & C Builders v Rees, why was promissory estoppel not applied?",
+    "options": [
+      "There was no promise",
+      "It was not equitable to allow it",
+      "There was no reliance",
+      "The debt was too small"
+    ],
+    "correctAnswer": "It was not equitable to allow it",
+    "correctExplanation": "The court held that because Mrs Rees had pressured the builders into accepting less, it was not equitable for her to rely on the promise.",
+    "explanationOne": "A promise was made.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "The builders did rely on it by accepting the cheque.",
+    "explanationFour": "The size of the debt is irrelevant."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that 'love and affection' is not sufficient consideration?",
+    "options": [
+      "Thomas v Thomas",
+      "White v Bluett",
+      "Ward v Byham",
+      "Chappell & Co v Nestl\u00e9"
+    ],
+    "correctAnswer": "Thomas v Thomas",
+    "correctExplanation": "Thomas v Thomas held that consideration must be something which is of some value in the eye of the law; 'moral obligation' is not enough.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "White v Bluett was about 'not complaining'.",
+    "explanationThree": "Ward v Byham allowed 'happiness' as consideration.",
+    "explanationFour": "Nestl\u00e9 was about wrappers."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the effect of an 'honour clause' in a commercial agreement?",
+    "options": [
+      "It makes the contract void",
+      "It rebuts the presumption of legal intent",
+      "It makes the contract illegal",
+      "It has no legal effect"
+    ],
+    "correctAnswer": "It rebuts the presumption of legal intent",
+    "correctExplanation": "An honour clause (like in Rose and Frank v Crompton) explicitly states that the agreement is not a formal or legal agreement, thus preventing it from being a contract.",
+    "explanationOne": "It prevents a contract from forming.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "It is not illegal.",
+    "explanationFour": "It has the effect of preventing legal enforcement."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a mother and daughter and the presumption against legal intent?",
+    "options": [
+      "Jones v Padavatton",
+      "Balfour v Balfour",
+      "Merritt v Merritt",
+      "Simpkins v Pays"
+    ],
+    "correctAnswer": "Jones v Padavatton",
+    "correctExplanation": "The court held that an agreement for a mother to support her daughter while she studied for the Bar was a domestic arrangement without legal intent.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Balfour was husband and wife.",
+    "explanationThree": "Merritt was husband and wife separating.",
+    "explanationFour": "Simpkins was about a competition entry."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Simpkins v Pays, why was legal intent found in a domestic setting?",
+    "options": [
+      "It was in writing",
+      "There was a commercial element (a competition)",
+      "The parties were related",
+      "The sum was large"
+    ],
+    "correctAnswer": "There was a commercial element (a competition)",
+    "correctExplanation": "The presence of an outsider (the lodger) and the nature of the activity (entering a competition) showed an intent to share any winnings.",
+    "explanationOne": "Writing helps but isn't the reason.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Relationship usually points away from intent.",
+    "explanationFour": "Sum size doesn't determine intent."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The doctrine of privity means that:",
+    "options": [
+      "Only parties to a contract have rights under it",
+      "Contracts must be private",
+      "Third parties can always sue",
+      "Contracts are only for private companies"
+    ],
+    "correctAnswer": "Only parties to a contract have rights under it",
+    "correctExplanation": "Privity of contract is the principle that a contract cannot confer rights or impose obligations on anyone who is not a party to it.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Privity is not about secrecy.",
+    "explanationThree": "Third parties generally cannot sue at common law.",
+    "explanationFour": "It applies to all contracts."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case is a classic example of privity preventing a third party from enforcing a price-fixing agreement?",
+    "options": [
+      "Dunlop v Selfridge",
+      "Tweddle v Atkinson",
+      "Beswick v Beswick",
+      "Scruttons v Midland Silicones"
+    ],
+    "correctAnswer": "Dunlop v Selfridge",
+    "correctExplanation": "Dunlop could not sue Selfridge because they were not a party to the contract between Dew (the wholesaler) and Selfridge.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Tweddle was about a marriage settlement.",
+    "explanationThree": "Beswick was about an annuity for a widow.",
+    "explanationFour": "Scruttons was about stevedores and exclusion clauses."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Beswick v Beswick, the widow succeeded in her claim because she sued as:",
+    "options": [
+      "A third party beneficiary",
+      "The administratrix of her husband's estate",
+      "A party to the contract",
+      "A dependent"
+    ],
+    "correctAnswer": "The administratrix of her husband's estate",
+    "correctExplanation": "She could not sue in her personal capacity due to privity, but she could sue as the representative of the deceased party to enforce the contract.",
+    "explanationOne": "She failed in this capacity.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "She was not a party.",
+    "explanationFour": "Being a dependent gave her no rights in contract."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The Contracts (Rights of Third Parties) Act 1999 allows a third party to sue if:",
+    "options": [
+      "They paid for the contract",
+      "The contract expressly provides that they may",
+      "They are related to the parties",
+      "They are mentioned in the contract"
+    ],
+    "correctAnswer": "The contract expressly provides that they may",
+    "correctExplanation": "Section 1(1)(a) of the Act allows enforcement if the contract expressly provides for it.",
+    "explanationOne": "Payment is not required for the Act to apply.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Relationship is not enough.",
+    "explanationFour": "Mentioning is not enough; it must confer a benefit or express the right."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a son-in-law trying to sue on a contract made between his father and father-in-law?",
+    "options": [
+      "Tweddle v Atkinson",
+      "Dunlop v Selfridge",
+      "Beswick v Beswick",
+      "Shanklin Pier v Detel Products"
+    ],
+    "correctAnswer": "Tweddle v Atkinson",
+    "correctExplanation": "Tweddle v Atkinson (1861) held that the son could not sue as he was a stranger to the contract and provided no consideration.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Dunlop was about tires.",
+    "explanationThree": "Beswick was about a coal merchant.",
+    "explanationFour": "Shanklin Pier was about paint and collateral contracts."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A 'collateral contract' is an exception to privity. Which case illustrates this?",
+    "options": [
+      "Shanklin Pier v Detel Products",
+      "Dunlop v Selfridge",
+      "Tweddle v Atkinson",
+      "Beswick v Beswick"
+    ],
+    "correctAnswer": "Shanklin Pier v Detel Products",
+    "correctExplanation": "The court found a collateral contract between the pier owners and the paint manufacturers, allowing them to sue despite no direct contract for the painting work.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Dunlop is the rule, not the exception.",
+    "explanationThree": "Tweddle is the rule.",
+    "explanationFour": "Beswick is the rule."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'agency' exception to privity allows:",
+    "options": [
+      "An agent to sue on behalf of a principal",
+      "A principal to sue on a contract made by their agent",
+      "An agent to be sued for the principal's breach",
+      "Anyone to sue anyone"
+    ],
+    "correctAnswer": "A principal to sue on a contract made by their agent",
+    "correctExplanation": "Under agency law, the principal is considered a party to the contract made by their agent and can enforce it.",
+    "explanationOne": "Agents usually don't sue in their own name.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Principals are usually liable, not agents.",
+    "explanationFour": "This is incorrect."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Jackson v Horizon Holidays, the plaintiff recovered damages for:",
+    "options": [
+      "Only his own disappointment",
+      "The disappointment of his whole family",
+      "The cost of the holiday only",
+      "Nothing"
+    ],
+    "correctAnswer": "The disappointment of his whole family",
+    "correctExplanation": "Lord Denning allowed Jackson to recover for his family, though this was later clarified as being limited to 'social' contracts like holidays.",
+    "explanationOne": "He recovered more than just his own.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Damages included non-pecuniary loss.",
+    "explanationFour": "He did recover damages."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved 'the holiday from hell' and damages for disappointment?",
+    "options": [
+      "Jarvis v Swan Tours",
+      "Jackson v Horizon Holidays",
+      "Hadley v Baxendale",
+      "Victoria Laundry v Newman Industries"
+    ],
+    "correctAnswer": "Jarvis v Swan Tours",
+    "correctExplanation": "Jarvis v Swan Tours is the leading case for allowing damages for mental distress in contracts specifically designed to provide pleasure.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Jackson was also about holidays but focused on privity issues.",
+    "explanationThree": "Hadley is about remoteness.",
+    "explanationFour": "Victoria Laundry is about loss of profits."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Under the 1999 Act, can the original parties vary the contract to remove the third party's right?",
+    "options": [
+      "Yes, always",
+      "No, once the third party has 'crystallized' their right",
+      "Only with court permission",
+      "Only if the third party pays"
+    ],
+    "correctAnswer": "No, once the third party has 'crystallized' their right",
+    "correctExplanation": "The Act prevents variation or rescission without the third party's consent once they have communicated acceptance or relied on the term.",
+    "explanationOne": "Their right to vary is limited by section 2.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Court permission is not the standard requirement.",
+    "explanationFour": "Payment is irrelevant."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the general rule for contracts made by minors?",
+    "options": [
+      "They are void",
+      "They are binding",
+      "They are voidable at the minor's option",
+      "They are illegal"
+    ],
+    "correctAnswer": "They are voidable at the minor's option",
+    "correctExplanation": "Most contracts with minors are voidable, meaning the minor can choose to enforce them or repudiate them.",
+    "explanationOne": "Only some (like loans) were void under old law.",
+    "explanationTwo": "Only necessaries and beneficial service contracts are binding.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "They are not illegal."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case defined 'necessaries' for a minor?",
+    "options": [
+      "Chapple v Cooper",
+      "Nash v Inman",
+      "Doyle v White City Stadium",
+      "Clements v London & NW Rly"
+    ],
+    "correctAnswer": "Nash v Inman",
+    "correctExplanation": "Nash v Inman held that 11 fancy waistcoats were not necessaries for a student who already had enough clothes.",
+    "explanationOne": "Chapple v Cooper held a funeral was a necessary.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Doyle was about beneficial service.",
+    "explanationFour": "Clements was about beneficial service."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A contract for a minor's education or training is usually:",
+    "options": [
+      "Void",
+      "Voidable",
+      "Binding if beneficial",
+      "Illegal"
+    ],
+    "correctAnswer": "Binding if beneficial",
+    "correctExplanation": "Contracts for 'beneficial contracts of service' (like apprenticeships or education) are binding on minors.",
+    "explanationOne": "It is not void.",
+    "explanationTwo": "It is generally binding, not just voidable.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "It is not illegal."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Doyle v White City Stadium, a contract between a minor boxer and the British Boxing Board of Control was held to be:",
+    "options": [
+      "Binding",
+      "Void",
+      "Voidable",
+      "Unenforceable"
+    ],
+    "correctAnswer": "Binding",
+    "correctExplanation": "The contract was held to be beneficial to the minor as it allowed him to earn his living and was part of his training.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "It was not void.",
+    "explanationThree": "It was not voidable.",
+    "explanationFour": "It was enforceable."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the effect of the Minors' Contracts Act 1987 on guarantees?",
+    "options": [
+      "Guarantees of minors' contracts are void",
+      "Guarantees are enforceable even if the minor's contract is not",
+      "Guarantees must be in writing",
+      "Guarantees are only for necessaries"
+    ],
+    "correctAnswer": "Guarantees are enforceable even if the minor's contract is not",
+    "correctExplanation": "Section 2 of the 1987 Act makes a guarantee of a minor's contract enforceable against the guarantor.",
+    "explanationOne": "They are specifically made enforceable.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "All guarantees must be in writing anyway.",
+    "explanationFour": "They can be for any contract."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "If a minor repudiates a contract for a lease, they are generally:",
+    "options": [
+      "Liable for all future rent",
+      "Not liable for future rent but cannot recover past rent",
+      "Able to recover all past rent",
+      "Liable for damages"
+    ],
+    "correctAnswer": "Not liable for future rent but cannot recover past rent",
+    "correctExplanation": "Repudiation ends future liability, but money already paid can only be recovered if there is a total failure of consideration.",
+    "explanationOne": "Repudiation ends future liability.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Only if they got nothing in return.",
+    "explanationFour": "They are generally not liable for damages in contract."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Contracts made by persons of 'unsound mind' are voidable if:",
+    "options": [
+      "They didn't know what they were doing",
+      "The other party knew of their condition",
+      "They have a medical certificate",
+      "The contract is unfair"
+    ],
+    "correctAnswer": "The other party knew of their condition",
+    "correctExplanation": "Imperial Loan Co v Stone established that a contract is only voidable if the person was incapable of understanding and the other party was aware of this.",
+    "explanationOne": "This is only half of the requirement.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "A certificate is not the legal test.",
+    "explanationFour": "Unfairness is not the primary test for capacity."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A person who is so drunk that they don't know what they are doing:",
+    "options": [
+      "Cannot make a contract",
+      "Is always bound by their contracts",
+      "Can void the contract if the other party knew of the drunkenness",
+      "Is liable for a criminal offense"
+    ],
+    "correctAnswer": "Can void the contract if the other party knew of the drunkenness",
+    "correctExplanation": "The rule for intoxication is the same as for mental incapacity; the other party must have known of the condition.",
+    "explanationOne": "They can make one, but it's voidable.",
+    "explanationTwo": "They are not always bound.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "Drunkenness in contract is not a crime."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a minor being sued for the price of a funeral for her husband?",
+    "options": [
+      "Chapple v Cooper",
+      "Nash v Inman",
+      "Doyle v White City Stadium",
+      "Clements v London & NW Rly"
+    ],
+    "correctAnswer": "Chapple v Cooper",
+    "correctExplanation": "The court held that a funeral for a husband was a 'necessary' for the minor widow.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Nash was about waistcoats.",
+    "explanationThree": "Doyle was about boxing.",
+    "explanationFour": "Clements was about a railway job."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What happens if a minor lies about their age to enter a contract?",
+    "options": [
+      "They are bound by the contract",
+      "The contract is void",
+      "The court may order 'restitution' of property",
+      "They go to jail"
+    ],
+    "correctAnswer": "The court may order 'restitution' of property",
+    "correctExplanation": "Under the Minors' Contracts Act 1987, the court has a discretionary power to order the minor to return property acquired under the contract.",
+    "explanationOne": "Fraud does not make the minor bound by the contract.",
+    "explanationTwo": "It is still voidable.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "It's a civil matter, not criminal."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that a statement is more likely to be a term if it is very important to the parties?",
+    "options": [
+      "Bannerman v White",
+      "Routledge v McKay",
+      "Oscar Chess v Williams",
+      "Dick Bentley v Harold Smith"
+    ],
+    "correctAnswer": "Bannerman v White",
+    "correctExplanation": "Bannerman v White held that a statement about hops not being treated with sulphur was a term because the buyer made it clear he wouldn't buy otherwise.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Routledge was about time lapse.",
+    "explanationThree": "Oscar Chess was about lack of expertise.",
+    "explanationFour": "Dick Bentley was about expertise."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'parol evidence rule' generally prevents:",
+    "options": [
+      "Oral evidence from contradicting a written contract",
+      "Written evidence from being used in court",
+      "Lawyers from speaking in court",
+      "Contracts from being oral"
+    ],
+    "correctAnswer": "Oral evidence from contradicting a written contract",
+    "correctExplanation": "The rule states that where a contract is entirely in writing, the court will not look at outside evidence to change its terms.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Written evidence is favored.",
+    "explanationThree": "This is incorrect.",
+    "explanationFour": "Contracts can be oral unless required by statute to be in writing."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Terms can be implied into a contract by:",
+    "options": [
+      "Statute",
+      "Custom",
+      "The Courts",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "Terms can be implied by law (statute), by local or trade custom, or by the courts to give 'business efficacy'.",
+    "explanationOne": "Statutes like Sale of Goods Act imply terms.",
+    "explanationTwo": "Customs of a trade can be implied.",
+    "explanationThree": "Courts imply terms based on intent.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'officious bystander' test is used to imply terms based on:",
+    "options": [
+      "What the parties would have said if asked",
+      "What a reasonable person would think",
+      "What is fair",
+      "What the law requires"
+    ],
+    "correctAnswer": "What the parties would have said if asked",
+    "correctExplanation": "Shirlaw v Southern Foundries established that a term is implied if it is so obvious that an officious bystander would be met with an 'Oh, of course!'.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "This is the 'reasonable person' test.",
+    "explanationThree": "Courts don't imply terms just because they are fair.",
+    "explanationFour": "This is implication by law."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established the 'business efficacy' test for implied terms?",
+    "options": [
+      "The Moorcock",
+      "Shirlaw v Southern Foundries",
+      "Liverpool City Council v Irwin",
+      "Shell v Lostock Garage"
+    ],
+    "correctAnswer": "The Moorcock",
+    "correctExplanation": "The Moorcock (1889) held that a term was implied to ensure the contract was workable and achieved its commercial purpose.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Shirlaw is the officious bystander test.",
+    "explanationThree": "Irwin is implication by law (necessity).",
+    "explanationFour": "Shell v Lostock was about when NOT to imply a term."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Liverpool City Council v Irwin, the court implied a term that the landlord should:",
+    "options": [
+      "Keep common parts in reasonable repair",
+      "Provide free heating",
+      "Not increase the rent",
+      "Install a lift"
+    ],
+    "correctAnswer": "Keep common parts in reasonable repair",
+    "correctExplanation": "The House of Lords held that in a high-rise block, it was a necessary implication that the landlord would maintain the stairs and lifts.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Heating was not the issue.",
+    "explanationThree": "Rent was not the issue.",
+    "explanationFour": "The lift was already there; the issue was maintenance."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is an 'innominate term'?",
+    "options": [
+      "A term that is neither a condition nor a warranty",
+      "A term with no name",
+      "A term that is always void",
+      "A term implied by statute"
+    ],
+    "correctAnswer": "A term that is neither a condition nor a warranty",
+    "correctExplanation": "Hong Kong Fir Shipping established that some terms' status depends on the consequences of the breach.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "It has a name: innominate.",
+    "explanationThree": "It is not void.",
+    "explanationFour": "It is a court-created category."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Hong Kong Fir Shipping, the term 'seaworthiness' was held to be:",
+    "options": [
+      "A condition",
+      "A warranty",
+      "An innominate term",
+      "An exclusion clause"
+    ],
+    "correctAnswer": "An innominate term",
+    "correctExplanation": "The court held that 'seaworthiness' could be breached in minor or major ways, so it was innominate.",
+    "explanationOne": "It was not a condition.",
+    "explanationTwo": "It was not a warranty.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "It was a positive term, not an exclusion."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that a statement made long before the contract is likely a representation?",
+    "options": [
+      "Routledge v McKay",
+      "Bannerman v White",
+      "Schawel v Reade",
+      "Hopkins v Tanqueray"
+    ],
+    "correctAnswer": "Routledge v McKay",
+    "correctExplanation": "A lapse of one week between the statement and the written contract made the statement a representation.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Bannerman was about importance.",
+    "explanationThree": "Schawel was about preventing checks.",
+    "explanationFour": "Hopkins was about a statement made a day before an auction."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the effect of signing a written contract, according to L'Estrange v Graucob?",
+    "options": [
+      "You are bound even if you haven't read it",
+      "You are only bound by what you read",
+      "You can void it if it's in small print",
+      "It has no effect"
+    ],
+    "correctAnswer": "You are bound even if you haven't read it",
+    "correctExplanation": "L'Estrange v Graucob established that in the absence of fraud or misrepresentation, a person is bound by their signature.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Signature implies consent to all terms.",
+    "explanationThree": "Small print is still binding if signed.",
+    "explanationFour": "Signature is highly significant."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Incorporation by 'course of dealing' requires the dealings to be:",
+    "options": [
+      "Frequent and consistent",
+      "Occasional",
+      "In writing",
+      "Notarized"
+    ],
+    "correctAnswer": "Frequent and consistent",
+    "correctExplanation": "McCutcheon v David MacBrayne held that inconsistent dealings prevent incorporation by course of dealing.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Occasional is not enough (Hollier v Rambler Motors).",
+    "explanationThree": "Writing is common but not the defining factor.",
+    "explanationFour": "Notarization is not required."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a deckchair ticket being held not to be a contractual document?",
+    "options": [
+      "Chapelton v Barry",
+      "Parker v South Eastern Railway",
+      "Thompson v LMS Railway",
+      "Olley v Marlborough Court"
+    ],
+    "correctAnswer": "Chapelton v Barry",
+    "correctExplanation": "The court held that a reasonable person would regard the ticket as a mere receipt, not a document containing contract terms.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Parker was about a cloakroom ticket (held to be contractual).",
+    "explanationThree": "Thompson was about a railway timetable (held to be contractual).",
+    "explanationFour": "Olley was about a notice in a room."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'red hand rule' from Spurling v Bradshaw means that:",
+    "options": [
+      "Unusual terms need more notice",
+      "All terms must be in red",
+      "Exclusion clauses are void",
+      "Signatures must be in ink"
+    ],
+    "correctAnswer": "Unusual terms need more notice",
+    "correctExplanation": "Lord Denning said that some terms would need to be printed in red ink with a red hand pointing to them to be sufficiently noticed.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "It's a metaphor for prominence.",
+    "explanationThree": "They are not automatically void.",
+    "explanationFour": "Ink color is irrelevant."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The Unfair Contract Terms Act 1977 (UCTA) applies mainly to:",
+    "options": [
+      "Business-to-business contracts",
+      "Consumer contracts",
+      "International treaties",
+      "Oral contracts only"
+    ],
+    "correctAnswer": "Business-to-business contracts",
+    "correctExplanation": "UCTA regulates exclusion clauses in business contracts; consumer contracts are now mostly covered by the Consumer Rights Act 2015.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Consumer contracts were under UCTA but now CRA 2015.",
+    "explanationThree": "UCTA is domestic law.",
+    "explanationFour": "It applies to both oral and written exclusions."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Under UCTA, an exclusion of liability for death or personal injury caused by negligence is:",
+    "options": [
+      "Always void",
+      "Valid if reasonable",
+      "Valid if in writing",
+      "Valid if signed"
+    ],
+    "correctAnswer": "Always void",
+    "correctExplanation": "Section 2(1) of UCTA states that a person cannot by reference to any contract term exclude or restrict his liability for death or personal injury resulting from negligence.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Reasonableness does not save it.",
+    "explanationThree": "Writing does not save it.",
+    "explanationFour": "Signature does not save it."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "For other types of loss (e.g., property damage), UCTA requires the clause to be:",
+    "options": [
+      "Reasonable",
+      "In bold",
+      "Signed",
+      "Witnessed"
+    ],
+    "correctAnswer": "Reasonable",
+    "correctExplanation": "Section 2(2) of UCTA states that for other loss, liability can be excluded if the term satisfies the requirement of reasonableness.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Boldness helps but isn't the legal test.",
+    "explanationThree": "Signature is not the UCTA test.",
+    "explanationFour": "Witnessing is not required."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a 'course of dealing' where 3-4 times a year for 5 years was NOT enough?",
+    "options": [
+      "Hollier v Rambler Motors",
+      "Hardwick Game Farm v SAPPA",
+      "Spurling v Bradshaw",
+      "McCutcheon v MacBrayne"
+    ],
+    "correctAnswer": "Hollier v Rambler Motors",
+    "correctExplanation": "The court held that 3 or 4 transactions over five years was not frequent enough to constitute a course of dealing.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Hardwick (3-4 times a month) was enough.",
+    "explanationThree": "Spurling was enough.",
+    "explanationFour": "McCutcheon failed because it was inconsistent."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the effect of the Consumer Rights Act 2015 on 'unfair' terms?",
+    "options": [
+      "They are not binding on the consumer",
+      "They are illegal",
+      "They are voidable by the business",
+      "They must be renegotiated"
+    ],
+    "correctAnswer": "They are not binding on the consumer",
+    "correctExplanation": "The CRA 2015 states that an unfair term in a consumer contract is not binding on the consumer.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "They are unenforceable, not necessarily criminal.",
+    "explanationThree": "Only the consumer can challenge them.",
+    "explanationFour": "They are simply struck out."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Curtis v Chemical Cleaning, an exclusion clause was ineffective because:",
+    "options": [
+      "It was not signed",
+      "It was misrepresented by the shop assistant",
+      "It was in small print",
+      "It was unreasonable"
+    ],
+    "correctAnswer": "It was misrepresented by the shop assistant",
+    "correctExplanation": "The assistant told the customer the clause only applied to beads and sequins, when it actually covered all damage.",
+    "explanationOne": "It was signed.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Print size was not the deciding factor.",
+    "explanationFour": "Misrepresentation overrides the signature."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that a notice in a hotel bedroom was too late to be incorporated?",
+    "options": [
+      "Olley v Marlborough Court",
+      "Thornton v Shoe Lane Parking",
+      "Chapelton v Barry",
+      "Parker v SE Railway"
+    ],
+    "correctAnswer": "Olley v Marlborough Court",
+    "correctExplanation": "The contract was made at the reception desk; the notice in the room was seen after the contract was formed.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Thornton was about a car park.",
+    "explanationThree": "Chapelton was about deckchairs.",
+    "explanationFour": "Parker was about a cloakroom."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A 'unilateral mistake' occurs when:",
+    "options": [
+      "Both parties are mistaken",
+      "One party is mistaken and the other knows it",
+      "Neither party is mistaken",
+      "The contract is void"
+    ],
+    "correctAnswer": "One party is mistaken and the other knows it",
+    "correctExplanation": "Unilateral mistake is where only one party is mistaken as to a fundamental term or identity.",
+    "explanationOne": "This is common or mutual mistake.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "This is incorrect.",
+    "explanationFour": "Mistake can lead to voidness, but isn't the definition."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Cundy v Lindsay, the contract was void for mistake as to:",
+    "options": [
+      "Quality",
+      "Subject matter",
+      "Identity",
+      "Price"
+    ],
+    "correctAnswer": "Identity",
+    "correctExplanation": "The mistake was as to the identity of the person the plaintiffs were dealing with (a rogue pretending to be a reputable firm).",
+    "explanationOne": "Quality is Bell v Lever Bros.",
+    "explanationTwo": "Subject matter is Raffles v Wichelhaus.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "Price is not usually a ground for voidness."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a mistake as to which 'Peerless' ship was intended?",
+    "options": [
+      "Raffles v Wichelhaus",
+      "Couturier v Hastie",
+      "Bell v Lever Bros",
+      "Smith v Hughes"
+    ],
+    "correctAnswer": "Raffles v Wichelhaus",
+    "correctExplanation": "There were two ships named Peerless; one party meant one, the other meant the other. No contract was formed due to mutual mistake.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Couturier was about non-existent corn.",
+    "explanationThree": "Bell was about quality.",
+    "explanationFour": "Smith v Hughes was about oats."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What does 'non est factum' mean?",
+    "options": [
+      "This is not my deed",
+      "The fact is not true",
+      "No contract exists",
+      "I did not sign"
+    ],
+    "correctAnswer": "This is not my deed",
+    "correctExplanation": "It is a defense allowing a person to escape a contract they signed if they were fundamentally mistaken about its character.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "This is incorrect.",
+    "explanationThree": "This is too broad.",
+    "explanationFour": "They did sign, but didn't know what it was."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Saunders v Anglia Building Society, the 'non est factum' plea failed because:",
+    "options": [
+      "The lady was too old",
+      "The document was not fundamentally different",
+      "She was negligent in not wearing her glasses",
+      "The building society was innocent"
+    ],
+    "correctAnswer": "She was negligent in not wearing her glasses",
+    "correctExplanation": "The court held that the plea is only available to those who are not negligent; she should have made sure she knew what she was signing.",
+    "explanationOne": "Age is not the test.",
+    "explanationTwo": "It was somewhat different, but negligence was the key.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "The innocence of the other party is secondary to the signer's conduct."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Common mistake as to quality makes a contract void only if it is:",
+    "options": [
+      "A small mistake",
+      "Fundamental",
+      "In writing",
+      "About the price"
+    ],
+    "correctAnswer": "Fundamental",
+    "correctExplanation": "Bell v Lever Bros held that the mistake must make the thing 'essentially different' from what it was believed to be.",
+    "explanationOne": "Small mistakes don't affect validity.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Writing is not the test.",
+    "explanationFour": "Price is rarely fundamental for mistake."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that there is no 'equitable' doctrine of common mistake?",
+    "options": [
+      "Great Peace Shipping v Tsavliris Salvage",
+      "Solle v Butcher",
+      "Bell v Lever Bros",
+      "Couturier v Hastie"
+    ],
+    "correctAnswer": "Great Peace Shipping v Tsavliris Salvage",
+    "correctExplanation": "The Court of Appeal in Great Peace (2002) overrode Solle v Butcher and held that mistake only exists at common law (void), not equity (voidable).",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Solle v Butcher was the case that Great Peace rejected.",
+    "explanationThree": "Bell is the common law authority.",
+    "explanationFour": "Couturier is about res extincta."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In face-to-face dealings, there is a strong presumption that you intend to deal with:",
+    "options": [
+      "The person in front of you",
+      "The person they claim to be",
+      "No one",
+      "Their employer"
+    ],
+    "correctAnswer": "The person in front of you",
+    "correctExplanation": "Phillips v Brooks established that in face-to-face transactions, the mistake is usually as to creditworthiness, not identity.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "This presumption is hard to rebut.",
+    "explanationThree": "Incorrect.",
+    "explanationFour": "Incorrect."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a rogue pretending to be the actor Richard Greene?",
+    "options": [
+      "Lewis v Averay",
+      "Phillips v Brooks",
+      "Ingram v Little",
+      "Cundy v Lindsay"
+    ],
+    "correctAnswer": "Lewis v Averay",
+    "correctExplanation": "The court held the contract was voidable for fraud, not void for mistake, as the seller intended to deal with the person in front of him.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Phillips was about a jeweler.",
+    "explanationThree": "Ingram v Little is a rare exception where face-to-face was void.",
+    "explanationFour": "Cundy was by post."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is 'res extincta'?",
+    "options": [
+      "The thing is destroyed",
+      "The thing is expensive",
+      "The thing is shared",
+      "The thing is illegal"
+    ],
+    "correctAnswer": "The thing is destroyed",
+    "correctExplanation": "It refers to a common mistake where the subject matter of the contract has ceased to exist before the contract was made.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Incorrect.",
+    "explanationThree": "Incorrect.",
+    "explanationFour": "Incorrect."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A misrepresentation must be a statement of:",
+    "options": [
+      "Opinion",
+      "Future intent",
+      "Fact",
+      "Law only"
+    ],
+    "correctAnswer": "Fact",
+    "correctExplanation": "A misrepresentation is an untrue statement of fact or law made by one party to another.",
+    "explanationOne": "Opinion is generally not misrepresentation.",
+    "explanationTwo": "Future intent is generally not misrepresentation.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "It can be fact or law."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case defined 'fraudulent' misrepresentation?",
+    "options": [
+      "Derry v Peek",
+      "Hedley Byrne v Heller",
+      "Howard Marine v Ogden",
+      "Royscot Trust v Rogerson"
+    ],
+    "correctAnswer": "Derry v Peek",
+    "correctExplanation": "Derry v Peek (1889) held that fraud is proved when a statement is made knowingly, without belief in its truth, or recklessly.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Hedley Byrne is about negligent misstatement.",
+    "explanationThree": "Howard Marine is about the Misrepresentation Act 1967.",
+    "explanationFour": "Royscot Trust is about damages under the 1967 Act."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Negligent misrepresentation under s.2(1) of the Misrepresentation Act 1967 is unique because:",
+    "options": [
+      "The burden of proof is on the representor",
+      "The burden of proof is on the representee",
+      "It only applies to land",
+      "It is a criminal offense"
+    ],
+    "correctAnswer": "The burden of proof is on the representor",
+    "correctExplanation": "The representor must prove they had reasonable grounds to believe the statement was true (the 'fiction of fraud').",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "The Act reverses the usual burden.",
+    "explanationThree": "It applies to all contracts.",
+    "explanationFour": "It is a civil matter."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The main remedy for misrepresentation is:",
+    "options": [
+      "Damages only",
+      "Rescission",
+      "Specific performance",
+      "Injunction"
+    ],
+    "correctAnswer": "Rescission",
+    "correctExplanation": "Rescission aims to set the contract aside and put the parties back in their pre-contractual positions.",
+    "explanationOne": "Damages are also available but rescission is the primary remedy.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "This is for breach of contract.",
+    "explanationFour": "This is to stop an act."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Rescission is lost if the innocent party:",
+    "options": [
+      "Affirms the contract",
+      "Waits too long (lapse of time)",
+      "Cannot restore the parties to their original position",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "These are the 'bars to rescission'.",
+    "explanationOne": "Affirmation means choosing to continue.",
+    "explanationTwo": "Leaf v International Galleries (5 years was too long).",
+    "explanationThree": "Restitutio in integrum must be possible.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that a statement of future intent is a fact if the person never had that intent?",
+    "options": [
+      "Edgington v Fitzmaurice",
+      "Bisset v Wilkinson",
+      "Smith v Land & House",
+      "Solle v Butcher"
+    ],
+    "correctAnswer": "Edgington v Fitzmaurice",
+    "correctExplanation": "The court held that 'the state of a man's mind is as much a fact as the state of his digestion'.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Bisset was about opinion.",
+    "explanationThree": "Smith was about expertise.",
+    "explanationFour": "Solle was about mistake."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Leaf v International Galleries, rescission for an innocent misrepresentation about a painting was lost due to:",
+    "options": [
+      "Affirmation",
+      "Lapse of time",
+      "Third party rights",
+      "Impossibility"
+    ],
+    "correctAnswer": "Lapse of time",
+    "correctExplanation": "The plaintiff waited five years to claim the painting was not a Constable; this was too long.",
+    "explanationOne": "He didn't affirm; he didn't know.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "No third party was involved.",
+    "explanationFour": "The painting could have been returned."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Damages for negligent misrepresentation under the 1967 Act are calculated using the:",
+    "options": [
+      "Contract measure",
+      "Tort of deceit measure",
+      "Reasonableness test",
+      "Fixed scale"
+    ],
+    "correctAnswer": "Tort of deceit measure",
+    "correctExplanation": "Royscot Trust v Rogerson confirmed that damages under s.2(1) are the same as for fraud (all direct losses).",
+    "explanationOne": "Contract measure is for breach.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Reasonableness is for UCTA.",
+    "explanationFour": "There is no fixed scale."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Silence can be a misrepresentation in which situation?",
+    "options": [
+      "Contracts of 'utmost good faith' (insurance)",
+      "Where a half-truth is told",
+      "Where a true statement becomes false before signing",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "Generally silence is not misrepresentation, but these are the recognized exceptions.",
+    "explanationOne": "Uberrimae fidei contracts.",
+    "explanationTwo": "Dimmock v Hallett.",
+    "explanationThree": "With v O'Flanagan.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case involved a doctor's practice losing value between the offer and the signing?",
+    "options": [
+      "With v O'Flanagan",
+      "Dimmock v Hallett",
+      "Lambert v Co-op Insurance",
+      "Spice Girls v Aprilia"
+    ],
+    "correctAnswer": "With v O'Flanagan",
+    "correctExplanation": "The court held the doctor had a duty to disclose the change in circumstances.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Dimmock was about 'fertile' land.",
+    "explanationThree": "Lambert was about insurance disclosure.",
+    "explanationFour": "Spice Girls was about conduct as a representation."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The 'Universe Tankships' case involved which type of duress?",
+    "options": [
+      "Duress to the person",
+      "Duress to goods",
+      "Economic duress",
+      "Moral duress"
+    ],
+    "correctAnswer": "Economic duress",
+    "correctExplanation": "The case involved a trade union 'blacking' a ship to force the owners to pay money.",
+    "explanationOne": "No violence was involved.",
+    "explanationTwo": "Goods were not seized.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "Moral duress is not a legal category."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Undue influence makes a contract:",
+    "options": [
+      "Void",
+      "Voidable",
+      "Illegal",
+      "Unenforceable"
+    ],
+    "correctAnswer": "Voidable",
+    "correctExplanation": "Like misrepresentation and duress, undue influence allows the victim to rescind the contract.",
+    "explanationOne": "Mistake makes it void.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "It is not illegal.",
+    "explanationFour": "It is voidable."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which relationship does NOT automatically give rise to a presumption of undue influence?",
+    "options": [
+      "Doctor and patient",
+      "Solicitor and client",
+      "Husband and wife",
+      "Parent and child"
+    ],
+    "correctAnswer": "Husband and wife",
+    "correctExplanation": "Since 1890, there is no automatic presumption between spouses; it must be proved that trust and confidence existed.",
+    "explanationOne": "This is a Class 2A relationship.",
+    "explanationTwo": "This is a Class 2A relationship.",
+    "explanationThree": "Correct answer.",
+    "explanationFour": "This is a Class 2A relationship."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "A contract to commit a crime is:",
+    "options": [
+      "Voidable",
+      "Unenforceable due to illegality",
+      "Valid if both parties agree",
+      "Valid if the crime is minor"
+    ],
+    "correctAnswer": "Unenforceable due to illegality",
+    "correctExplanation": "The law will not enforce a contract that is for an illegal purpose (ex turpi causa).",
+    "explanationOne": "It is usually void or unenforceable, not just voidable.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Agreement doesn't cure illegality.",
+    "explanationFour": "Minority of the crime is irrelevant."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case established that a contract is frustrated if the subject matter is destroyed?",
+    "options": [
+      "Taylor v Caldwell",
+      "Krell v Henry",
+      "Davis Contractors v Fareham",
+      "Condor v Barron Knights"
+    ],
+    "correctAnswer": "Taylor v Caldwell",
+    "correctExplanation": "The burning down of the music hall frustrated the contract for its hire.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Krell was frustration of purpose.",
+    "explanationThree": "Davis was about radical change.",
+    "explanationFour": "Condor was about personal incapacity."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Frustration does NOT apply if the event was:",
+    "options": [
+      "Foreseen",
+      "Self-induced",
+      "Provided for in the contract (force majeure)",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "These are all limitations on the doctrine of frustration.",
+    "explanationOne": "Foreseen events don't frustrate.",
+    "explanationTwo": "Maritime National Fish v Ocean Trawlers.",
+    "explanationThree": "Contractual terms override the doctrine.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "The Law Reform (Frustrated Contracts) Act 1943 allows for:",
+    "options": [
+      "Recovery of money paid before the event",
+      "Payment for valuable benefits received",
+      "Retention of expenses by the payee",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "correctExplanation": "The Act replaced the harsh common law rule that 'the loss lies where it falls'.",
+    "explanationOne": "Section 1(2).",
+    "explanationTwo": "Section 1(3).",
+    "explanationThree": "Section 1(2) proviso.",
+    "explanationFour": "Correct answer."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "Which case held that a contract was NOT frustrated when a ship could still be used for a cruise, even if the naval review was cancelled?",
+    "options": [
+      "Herne Bay Steamboat v Hutton",
+      "Krell v Henry",
+      "Tsakiroglou v Noblee Thorl",
+      "The Eugenia"
+    ],
+    "correctAnswer": "Herne Bay Steamboat v Hutton",
+    "correctExplanation": "Because the cruise was still possible, the 'foundation' of the contract had not completely disappeared.",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "Krell was frustrated because the ONLY purpose was the procession.",
+    "explanationThree": "Tsakiroglou was about the Suez Canal closure (not frustrated).",
+    "explanationFour": "The Eugenia was also about Suez."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "What is the 'expectation interest' in remedies?",
+    "options": [
+      "Putting the plaintiff in the position they would have been in if the contract was performed",
+      "Returning the plaintiff to their pre-contract position",
+      "Punishing the defendant",
+      "Recovering the defendant's profits"
+    ],
+    "correctAnswer": "Putting the plaintiff in the position they would have been in if the contract was performed",
+    "correctExplanation": "This is the standard measure of damages in contract law (Robinson v Harman).",
+    "explanationOne": "Correct answer.",
+    "explanationTwo": "This is the reliance interest.",
+    "explanationThree": "Punitive damages are generally not available in contract.",
+    "explanationFour": "This is the restitutionary interest."
+  },
+  {
+    "courseCode": "LAW 151",
+    "courseName": "Contract Law",
+    "question": "In Jarvis v Swan Tours, the plaintiff was awarded damages for:",
+    "options": [
+      "Financial loss only",
+      "Mental distress and loss of enjoyment",
+      "Medical expenses",
+      "Punitive damages"
+    ],
+    "correctAnswer": "Mental distress and loss of enjoyment",
+    "correctExplanation": "The court held that where a contract is for pleasure or relaxation, damages can be awarded for the lack of it.",
+    "explanationOne": "He got more than just financial loss.",
+    "explanationTwo": "Correct answer.",
+    "explanationThree": "Not the main issue.",
+    "explanationFour": "Not available."
+  }
+]

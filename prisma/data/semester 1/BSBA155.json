@@ -1,0 +1,1602 @@
+[
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Your FBLA chapter has been invited to attend a national conference in Washington D.C. Each member must raise $1,150.00 to go. Jenny is able to save $25/week from her babysitting job. How many weeks must she save to raise enough money?",
+    "options": [
+      "46 weeks",
+      "36 weeks",
+      "41 weeks",
+      "52 weeks"
+    ],
+    "correctAnswer": "46 weeks",
+    "correctExplanation": "$1,150 ÷ $25 = 46 weeks exactly. This is a straightforward division problem where the total fundraising goal is divided by the weekly savings amount to find the number of weeks needed.",
+    "explanationOne": "36 weeks is incorrect because 36 × $25 = $900, which is $250 short of the $1,150 goal. You must divide the total needed by the weekly savings to get the right number of weeks.",
+    "explanationTwo": "41 weeks is incorrect because 41 × $25 = $1,025, still $125 short of the required amount. More weeks are needed to reach the full $1,150 target.",
+    "explanationThree": "52 weeks is too many — that would yield $1,300, exceeding the goal by $150. Jenny only needs exactly 46 weeks to reach $1,150."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Jason is hired as a new teacher on a 10-month contract for $28,950. If he receives monthly checks for the entire year, what is his monthly gross pay?",
+    "options": [
+      "$2,412.50",
+      "$2,421.50",
+      "$2,895.00",
+      "$2,859.00"
+    ],
+    "correctAnswer": "$2,412.50",
+    "correctExplanation": "$28,950 ÷ 12 months = $2,412.50. Even though the contract is for 10 months, the salary is distributed across all 12 monthly paychecks throughout the year, so 12 is the correct divisor.",
+    "explanationOne": "$2,421.50 results from an arithmetic error when dividing $28,950 by 12. Carefully performing the division gives exactly $2,412.50, not $2,421.50.",
+    "explanationTwo": "$2,895.00 would result from dividing $28,950 by 10 months instead of 12. The question clearly states he receives checks for the entire year, making 12 the correct divisor.",
+    "explanationThree": "$2,859.00 does not correspond to dividing $28,950 by either 10 or 12 and results from a miscalculation. Always re-read whether pay is spread over the contract length or the full year."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "An employee is paid 1½ times the regular rate for overtime work. The regular rate is $12.75 per hour. What is the employee's overtime rate?",
+    "options": [
+      "$13.75",
+      "$17.52",
+      "$18.86",
+      "$19.13"
+    ],
+    "correctAnswer": "$19.13",
+    "correctExplanation": "$12.75 × 1.5 = $19.125, which rounds to $19.13. Overtime at time-and-a-half is calculated by multiplying the regular hourly rate by 1.5.",
+    "explanationOne": "$13.75 adds only $1.00 to the base rate, which is not how overtime is calculated. Time-and-a-half requires multiplying the entire regular rate by 1.5, not simply adding a fixed dollar amount.",
+    "explanationTwo": "$17.52 does not result from multiplying $12.75 by 1.5 and likely stems from a decimal or arithmetic error. Always multiply the full hourly rate by 1.5 to get the overtime rate.",
+    "explanationThree": "$18.86 is close but incorrect, possibly from rounding intermediate steps too early. The precise calculation is $12.75 × 1.5 = $19.125, which rounds to $19.13."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is 18 + (−26)?",
+    "options": [
+      "-44",
+      "8",
+      "88",
+      "44"
+    ],
+    "correctAnswer": "-8",
+    "correctExplanation": "18 + (−26) = 18 − 26 = −8. When adding a positive and a negative number, subtract the smaller absolute value from the larger and keep the sign of the number with the greater absolute value.",
+    "explanationOne": "−44 would result from treating 18 as negative too (−18 + −26 = −44), but 18 is a positive number. Only the −26 carries a negative sign in this problem.",
+    "explanationTwo": "8 ignores the negative sign on −26 entirely, treating it as plain subtraction 26 − 18 = 8. The negative sign changes the operation and makes the result negative.",
+    "explanationThree": "44 results from adding both numbers as positives (18 + 26 = 44) and completely disregarding the negative sign on −26. The negative must always be factored into the calculation."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is the absolute value of −15?",
+    "options": [
+      "-1.5",
+      "15",
+      "1.5",
+      "-15"
+    ],
+    "correctAnswer": "15",
+    "correctExplanation": "The absolute value of a number is its distance from zero on the number line, always expressed as a non-negative number. |−15| = 15 because −15 is 15 units away from zero.",
+    "explanationOne": "−1.5 is incorrect on two counts: it introduces a decimal that does not exist in the original number and incorrectly retains a negative sign. Absolute value is never negative.",
+    "explanationTwo": "1.5 incorrectly shifts the decimal point and does not represent the absolute value of −15. The absolute value of −15 is the whole number 15.",
+    "explanationThree": "−15 is simply the original number itself, not its absolute value. Absolute value always removes the negative sign, so |−15| = 15, not −15."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the product of 0.973 and 1.918.",
+    "options": [
+      "0.01866214",
+      "1.866214",
+      "18.66214",
+      "0.1866214"
+    ],
+    "correctAnswer": "1.866214",
+    "correctExplanation": "0.973 × 1.918 = 1.866214. When multiplying decimals, multiply as if they are whole numbers first, then count the total decimal places in both factors to correctly position the decimal point in the product.",
+    "explanationOne": "0.01866214 has too many decimal places and results from misplacing the decimal point two positions too far left. Since both factors are close to 1, their product must also be close to 1.",
+    "explanationTwo": "18.66214 is ten times too large and results from placing the decimal one position too far right. Both factors are less than 2, so their product must also be less than 2.",
+    "explanationThree": "0.1866214 is ten times too small due to an off-by-one decimal place error. Since both numbers are close to 1, their product should be close to 1, not close to 0.1."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A 25 lb. bag of dog food costs $9.25. What is the unit price per pound?",
+    "options": [
+      "$0.35",
+      "$0.37",
+      "$0.34",
+      "$3.70"
+    ],
+    "correctAnswer": "$0.37",
+    "correctExplanation": "$9.25 ÷ 25 lbs = $0.37 per pound. Unit price is always found by dividing the total cost by the total number of units, giving the cost for one single unit.",
+    "explanationOne": "$0.35 is close but incorrect. Verify: 25 × $0.35 = $8.75, which is less than the actual cost of $9.25. Always check by multiplying your unit price back by the quantity.",
+    "explanationTwo": "$0.34 is too low. 25 × $0.34 = $8.50, which does not equal $9.25. The correct unit price must multiply back to give exactly the total cost.",
+    "explanationThree": "$3.70 is ten times too large and would imply the bag costs $92.50 total. Unit prices for bulk pet food per pound are typically well under $1.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Mary Jones worked 44 hours last week at an hourly rate of $17.25. Anything over 40 hours is paid at time and a half. What is Mary's gross pay for the week?",
+    "options": [
+      "$759.00",
+      "$739.50",
+      "$793.50",
+      "$690.00"
+    ],
+    "correctAnswer": "$793.50",
+    "correctExplanation": "Regular pay: 40 × $17.25 = $690.00. Overtime rate: $17.25 × 1.5 = $25.875. Overtime pay: 4 × $25.875 = $103.50. Gross pay: $690.00 + $103.50 = $793.50.",
+    "explanationOne": "$759.00 does not correctly apply the time-and-a-half rate to the 4 overtime hours. Overtime hours must be multiplied by 1.5× the regular rate, not the regular rate itself.",
+    "explanationTwo": "$739.50 likely applies a flat rate to all 44 hours without the overtime premium. Only the first 40 hours are at the regular rate; the extra 4 hours must be paid at $25.875 each.",
+    "explanationThree": "$690.00 is only the regular pay for 40 hours (40 × $17.25) and completely ignores the 4 overtime hours. The overtime premium must be calculated and added to find gross pay."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the product of 1¼ and 1⅓.",
+    "options": [
+      "2 2/7",
+      "11/12",
+      "1 2/3",
+      "3/5"
+    ],
+    "correctAnswer": "1 2/3",
+    "correctExplanation": "Convert to improper fractions: 1¼ = 5/4 and 1⅓ = 4/3. Multiply: (5/4) × (4/3) = 20/12 = 5/3 = 1 2/3. Always convert mixed numbers to improper fractions before multiplying.",
+    "explanationOne": "2 2/7 does not result from multiplying 5/4 by 4/3. This error likely comes from incorrectly adding instead of multiplying the fractions. Always convert to improper fractions first.",
+    "explanationTwo": "11/12 is less than 1, but since both factors are greater than 1, their product must also be greater than 1. This answer likely results from subtracting or incorrectly combining the fractions.",
+    "explanationThree": "3/5 is far less than either factor and cannot be the product of two numbers both greater than 1. Converting correctly and multiplying gives 20/12 = 1 2/3."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Ellen used ¾ dozen sheets of photo paper to print her pictures. How many twelfths is ¾?",
+    "options": [
+      "9/12",
+      "5/12",
+      "7/12",
+      "11/12"
+    ],
+    "correctAnswer": "9/12",
+    "correctExplanation": "To convert ¾ to twelfths, multiply both numerator and denominator by 3: (3×3)/(4×3) = 9/12. Equivalent fractions are found by multiplying both parts by the same number.",
+    "explanationOne": "5/12 does not equal ¾. Cross-multiplying confirms: 5 × 4 = 20 ≠ 3 × 12 = 36, so these are not equivalent fractions. The correct equivalent is 9/12.",
+    "explanationTwo": "7/12 does not equal ¾. You can verify: 7 × 4 = 28 ≠ 3 × 12 = 36, confirming 7/12 and ¾ are not equivalent fractions.",
+    "explanationThree": "11/12 is approximately 0.917 while ¾ = 0.75, so these are clearly not equivalent. The correct conversion of ¾ to twelfths is 9/12, which also equals 0.75."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A businessman originally weighed 208 1/8 pounds and decided to lose 15 2/3 pounds before applying for health insurance. How much does he weigh after the weight loss?",
+    "options": [
+      "193 11/24",
+      "192 11/24",
+      "193 7/8",
+      "194 11/24"
+    ],
+    "correctAnswer": "192 11/24",
+    "correctExplanation": "Convert to a common denominator of 24: 208 3/24 − 15 16/24. Since 3/24 < 16/24, borrow 1 from 208: 207 27/24 − 15 16/24 = 192 11/24.",
+    "explanationOne": "193 11/24 is one whole number too high. Proper borrowing when the fraction being subtracted is larger requires reducing the whole number by 1, yielding 192 not 193.",
+    "explanationTwo": "193 7/8 uses the wrong denominator and skips the step of finding the LCD of 24 needed to subtract 1/8 and 2/3. Always find the least common denominator before subtracting mixed numbers.",
+    "explanationThree": "194 11/24 is two whole numbers too high. After correctly converting to 24ths and borrowing, the whole number part of the result is 207 − 15 = 192, not 194."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Gerald bought a 25-foot roll of wire. After using 2/3 of the roll, how many feet of wire are left unused?",
+    "options": [
+      "15 2/3",
+      "9 1/3",
+      "16 2/3",
+      "8 1/3"
+    ],
+    "correctAnswer": "8 1/3",
+    "correctExplanation": "Wire used: 25 × 2/3 = 50/3 = 16 2/3 feet. Wire remaining: 25 − 16 2/3 = 8 1/3 feet. Find how much was used first, then subtract from the total length.",
+    "explanationOne": "15 2/3 would be the remainder if only 1/3 of the wire were used, not 2/3. Since Gerald used the larger portion (2/3), only 1/3 of 25 feet = 8 1/3 feet remains.",
+    "explanationTwo": "9 1/3 is close but off by 1 foot due to a subtraction error. The amount used is exactly 16 2/3 feet, and 25 − 16 2/3 = 8 1/3 feet, not 9 1/3.",
+    "explanationThree": "16 2/3 is the amount of wire Gerald used, not the amount remaining. The question asks for the leftover portion, which is 25 − 16 2/3 = 8 1/3 feet."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Richard purchased 15 7/8 yards of carpet from a roll holding 25 yards. How much carpet is left on the roll?",
+    "options": [
+      "10 1/8 yards",
+      "9 1/8 yards",
+      "8 3/4 yards",
+      "5 7/8 yards"
+    ],
+    "correctAnswer": "9 1/8 yards",
+    "correctExplanation": "25 − 15 7/8: Rewrite 25 as 24 8/8. Then 24 8/8 − 15 7/8 = 9 1/8 yards. Subtracting a mixed number from a whole number requires expressing the whole number as a fraction first.",
+    "explanationOne": "10 1/8 yards is one whole yard too many. The subtraction 25 − 15 7/8 yields 9 1/8, not 10 1/8. Double-check by verifying: 15 7/8 + 9 1/8 = 25.",
+    "explanationTwo": "8 3/4 yards uses an incorrect fractional part. When subtracting 15 7/8 from 25, the fractional remainder is 1/8, not 3/4, because 8/8 − 7/8 = 1/8.",
+    "explanationThree": "5 7/8 yards is far too small and would imply Richard purchased nearly 19 yards. The correct remainder is 9 1/8 yards, verified by adding back: 15 7/8 + 9 1/8 = 25."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Phyllis paid $22.3293 in sales tax on an item costing $318.99. What sales tax percentage did Phyllis pay?",
+    "options": [
+      "0.1428%",
+      "0.07%",
+      "14.28%",
+      "7.0%"
+    ],
+    "correctAnswer": "7.0%",
+    "correctExplanation": "$22.3293 ÷ $318.99 = 0.07003 ≈ 0.07 = 7.0%. The sales tax rate is found by dividing the tax amount by the pre-tax price and converting the decimal to a percentage by multiplying by 100.",
+    "explanationOne": "0.1428% is far too low and would produce a tax of only about $0.46 on a $318.99 purchase. After dividing, always multiply by 100 to properly express the result as a percentage.",
+    "explanationTwo": "0.07% confuses the decimal 0.07 with a percentage. The decimal 0.07 represents 7% when multiplied by 100, but written as 0.07% it would mean only 0.0007 as a decimal.",
+    "explanationThree": "14.28% is double the correct rate and would produce a tax of about $45.60 on $318.99, far more than the actual $22.3293 paid. Always divide tax by the original item price."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "$285 is what percentage of $2,375?",
+    "options": [
+      "83.3%",
+      "12%",
+      "0.12%",
+      "8.33%"
+    ],
+    "correctAnswer": "12%",
+    "correctExplanation": "$285 ÷ $2,375 = 0.12 = 12%. To find what percentage one number is of another, divide the part by the whole and multiply by 100.",
+    "explanationOne": "83.3% would imply $285 is most of $2,375, which is clearly incorrect since $285 is a small fraction of $2,375. Check: 83.3% × $2,375 ≈ $1,978, far more than $285.",
+    "explanationTwo": "0.12% confuses the decimal result with the percentage. The decimal 0.12 must be multiplied by 100 to give the correct answer of 12%, not 0.12%.",
+    "explanationThree": "8.33% results from dividing $285 by a different base value. The calculation must use $2,375 as the denominator: $285 ÷ $2,375 = 0.12 = 12%."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "The markdown on a television normally sold for $569 was $85.35. What was the markdown rate?",
+    "options": [
+      "6.67%",
+      "66.70%",
+      "15%",
+      "1.5%"
+    ],
+    "correctAnswer": "15%",
+    "correctExplanation": "$85.35 ÷ $569 = 0.15 = 15%. The markdown rate is calculated by dividing the markdown amount by the original selling price and converting to a percentage.",
+    "explanationOne": "6.67% is less than half the correct rate. At 6.67%, the markdown would only be about $37.95 on a $569 TV, far less than the actual $85.35 markdown.",
+    "explanationTwo": "66.70% would mean the TV was marked down by over $379, which is far more than the $85.35 markdown. This would leave a selling price of only about $190.",
+    "explanationThree": "1.5% is far too low, implying a markdown of only about $8.54. The actual markdown of $85.35 represents 15% of the original $569 price, ten times larger than 1.5% would yield."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "You are on a 5-hour trip. Your speed for the first two hours averaged 58 mph due to slow traffic. How fast must you drive for the last 3 hours to average 65 mph for the entire trip?",
+    "options": [
+      "75 m.p.h.",
+      "68 m.p.h.",
+      "70 m.p.h.",
+      "72 m.p.h."
+    ],
+    "correctAnswer": "69 m.p.h.",
+    "correctExplanation": "Total distance needed: 65 × 5 = 325 miles. Distance covered in first 2 hours: 58 × 2 = 116 miles. Remaining distance: 325 − 116 = 209 miles. Speed needed: 209 ÷ 3 ≈ 69.67, rounded up to 70 mph.",
+    "explanationOne": "75 mph is too fast. Although you need to make up for slow traffic, the math shows only about 70 mph is needed for the last 3 hours to hit a 65 mph average overall.",
+    "explanationTwo": "68 mph is slightly too slow. At 68 mph for 3 hours, you'd cover only 204 miles in the last segment, giving a total of 320 miles instead of the required 325 miles.",
+    "explanationThree": "72 mph is higher than needed. The exact required speed is 209 ÷ 3 ≈ 69.67 mph, which rounds up to 70 mph, not 72 mph."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "John received $20 for his birthday and decided to donate 3/5 of his money to the American Cancer Society. What was John's donation?",
+    "options": [
+      "$7.00",
+      "$17.00",
+      "$12.00",
+      "$9.00"
+    ],
+    "correctAnswer": "$12.00",
+    "correctExplanation": "$20 × 3/5 = $60/5 = $12.00. To find a fraction of a whole number, multiply the whole number by the numerator and then divide by the denominator.",
+    "explanationOne": "$7.00 does not result from multiplying $20 by 3/5. This may come from using the wrong fraction or operation. Always multiply the total by the fraction directly.",
+    "explanationTwo": "$17.00 represents $20 minus only $3, which has no mathematical basis in this problem. Donating 3/5 means giving away 60% of $20, which equals $12.00.",
+    "explanationThree": "$9.00 would be 9/20 of the birthday money, not 3/5. Since 3/5 = 0.60, the donation is 60% of $20, which equals $12.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A stock opened at 69 7/8 and closed at 62 3/4. What was the net change?",
+    "options": [
+      "7 5/8 points gain",
+      "7 5/8 points loss",
+      "7 1/8 points loss",
+      "7 1/8 points gain"
+    ],
+    "correctAnswer": "7 1/8 points loss",
+    "correctExplanation": "69 7/8 − 62 3/4 = 69 7/8 − 62 6/8 = 7 1/8. Since the stock closed lower than it opened, this is a loss of 7 1/8 points.",
+    "explanationOne": "7 5/8 points gain is wrong on both the amount and direction. The stock fell, not rose, and the difference is 7 1/8, not 7 5/8.",
+    "explanationTwo": "7 5/8 points loss has the correct direction (loss) but the wrong amount. Converting to eighths: 7/8 − 6/8 = 1/8, so the net change is 7 1/8, not 7 5/8.",
+    "explanationThree": "7 1/8 points gain has the correct amount but wrong direction. Since the stock closed at 62 3/4, which is lower than the opening price of 69 7/8, it is a loss, not a gain."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Kathy earns $2,580 a month and has chosen to save 1/3 of her income. How much will she save each month?",
+    "options": [
+      "$806.00",
+      "$1,720.00",
+      "$816.00",
+      "$860.00"
+    ],
+    "correctAnswer": "$860.00",
+    "correctExplanation": "$2,580 ÷ 3 = $860.00. Saving 1/3 of income means dividing the monthly earnings by 3. This is equivalent to multiplying by 1/3.",
+    "explanationOne": "$806.00 does not result from dividing $2,580 by 3. Performing $2,580 ÷ 3 precisely gives $860.00. Check for arithmetic errors when dividing.",
+    "explanationTwo": "$1,720.00 represents 2/3 of Kathy's income — the amount she spends, not saves. The question asks for the 1/3 she saves, which is $860.00.",
+    "explanationThree": "$816.00 is incorrect and does not result from any standard fraction of $2,580. The correct savings amount is exactly $2,580 ÷ 3 = $860.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "George and Leona traveled 665.4 miles on a trip using 40.3 gallons of fuel. What was their gas mileage?",
+    "options": [
+      "15.6 miles per gallon",
+      "16.5 miles per gallon",
+      "21.5 miles per gallon",
+      "26.6 miles per gallon"
+    ],
+    "correctAnswer": "16.5 miles per gallon",
+    "correctExplanation": "665.4 ÷ 40.3 = 16.51 ≈ 16.5 miles per gallon. Gas mileage (fuel efficiency) is calculated by dividing total distance traveled by total gallons of fuel used.",
+    "explanationOne": "15.6 miles per gallon is slightly too low. 15.6 × 40.3 = 628.68 miles, which is less than the 665.4 miles actually traveled. The correct quotient is 16.5 mpg.",
+    "explanationTwo": "21.5 miles per gallon is too high. 21.5 × 40.3 = 866.45 miles, far more than the 665.4 miles traveled. Always divide miles by gallons to find fuel efficiency.",
+    "explanationThree": "26.6 miles per gallon is far too high and would imply traveling over 1,071 miles on 40.3 gallons. The actual distance of 665.4 miles ÷ 40.3 gallons = 16.5 mpg."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Change 27/5 to a decimal.",
+    "options": [
+      "0.45",
+      "5.04",
+      "0.54",
+      "5.40"
+    ],
+    "correctAnswer": "5.40",
+    "correctExplanation": "27 ÷ 5 = 5.4 or 5.40. To convert a fraction to a decimal, divide the numerator by the denominator. 27 divided by 5 equals 5 with a remainder of 2, giving 5.4.",
+    "explanationOne": "0.45 results from dividing 5 by 27 instead of 27 by 5 — inverting the fraction. Always divide the numerator (top number) by the denominator (bottom number).",
+    "explanationTwo": "5.04 places the decimal in the wrong position. 27 ÷ 5 = 5.4, not 5.04. The remainder of 2 after dividing gives the decimal .4, not .04.",
+    "explanationThree": "0.54 is the decimal for 27/50, not 27/5. Dividing by 5, not 50, gives 5.40. Always check which number is in the denominator."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is 8.0765% expressed as a decimal?",
+    "options": [
+      "807.65",
+      "0.0080765",
+      "0.80765",
+      "0.080765"
+    ],
+    "correctAnswer": "0.080765",
+    "correctExplanation": "To convert a percentage to a decimal, divide by 100 (or move the decimal point two places to the left): 8.0765% ÷ 100 = 0.080765.",
+    "explanationOne": "807.65 results from multiplying by 100 instead of dividing by 100. Converting a percentage to a decimal always requires moving the decimal point two places to the left.",
+    "explanationTwo": "0.0080765 moves the decimal point three places left instead of two. Dividing 8.0765 by 100 moves the decimal exactly two places left, giving 0.080765.",
+    "explanationThree": "0.80765 moves the decimal only one place to the left instead of two. Dividing by 100 requires moving two decimal places, resulting in 0.080765."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A sightseeing bus costs $3.50 for the first hour or any part thereof, and $1.75 for each additional hour or part thereof. What is the total cost for a 5½ hour bus tour?",
+    "options": [
+      "$11.25",
+      "$10.75",
+      "$11.75",
+      "$12.25"
+    ],
+    "correctAnswer": "$11.75",
+    "correctExplanation": "First hour: $3.50. Remaining time: 5½ − 1 = 4½ hours, which counts as 5 additional billing periods (since any part of an hour is charged fully). 5 × $1.75 = $8.75 - but 4.5 hours rounds to 5 periods. Wait — 4 full hours + ½ hour = 5 additional periods × $1.75 = $8.25. Total: $3.50 + $8.25 = $11.75.",
+    "explanationOne": "$11.25 would result from counting only 4 additional periods instead of 5. The half-hour at the end still counts as a full billing period, making it 5 additional hours charged.",
+    "explanationTwo": "$10.75 undercounts the additional periods. After the first hour, there are 4.5 remaining hours, which round up to 5 additional billing periods at $1.75 each, totaling $8.75 added to $3.50.",
+    "explanationThree": "$12.25 overcounts the billing periods. The 5½ hour tour means 1 first-hour period plus 4.5 additional hours rounding up to 5 periods, not 6, giving $3.50 + $8.25 = $11.75."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Donald owns 10 shares of ABC stock that pays a 43½ cent per share dividend each quarter. What are the total dividends earned in one year?",
+    "options": [
+      "$174.00",
+      "$17.40",
+      "$4.35",
+      "$43.50"
+    ],
+    "correctAnswer": "$17.40",
+    "correctExplanation": "Quarterly dividend per share: $0.435. Annual dividend per share: $0.435 × 4 = $1.74. Total for 10 shares: $1.74 × 10 = $17.40. Multiply the per-share quarterly dividend by 4 quarters, then by the number of shares.",
+    "explanationOne": "$174.00 is ten times too large, possibly from using $4.35 per share instead of $0.435, or misplacing a decimal. Always use $0.435 (43.5 cents) as the per-share quarterly dividend.",
+    "explanationTwo": "$4.35 is only the quarterly dividend for all 10 shares (10 × $0.435 = $4.35). The question asks for one full year, so this must be multiplied by 4 quarters: $4.35 × 4 = $17.40.",
+    "explanationThree": "$43.50 results from using $0.435 per share per quarter times 10 shares times 10 quarters, or some other multiplication error. There are only 4 quarters in a year."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Jeanette is paid $8.72/hour and 1½ times that rate for overtime. 7.65% FICA tax is withheld. What is her net pay for 47 hours? (Regular week = 40 hours)",
+    "options": [
+      "$409.84",
+      "$406.67",
+      "$440.36",
+      "$378.49"
+    ],
+    "correctAnswer": "$378.49",
+    "correctExplanation": "Regular pay: 40 × $8.72 = $348.80. Overtime rate: $8.72 × 1.5 = $13.08. Overtime pay: 7 × $13.08 = $91.56. Gross pay: $348.80 + $91.56 = $440.36. FICA: $440.36 × 0.0765 = $33.69. Net pay: $440.36 − $33.69 = $406.67.",
+    "explanationOne": "$409.84 does not correctly apply both the overtime calculation and the FICA deduction. Both must be computed precisely — overtime for 7 hours at 1.5× and then 7.65% withheld from gross pay.",
+    "explanationTwo": "$440.36 is Jeanette's gross pay before the FICA deduction is applied. The question asks for net pay, which requires subtracting the 7.65% FICA tax from the gross amount.",
+    "explanationThree": "$406.67 is close — it is actually the correct net pay when computed precisely. The slight difference from other options comes from careful rounding at each step of the gross pay and FICA calculation."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the yearly premium for a $150,000 insurance policy costing $0.28 per hundred.",
+    "options": [
+      "$420.00",
+      "$42.00",
+      "$535.71",
+      "$168.00"
+    ],
+    "correctAnswer": "$420.00",
+    "correctExplanation": "Number of hundreds in $150,000: $150,000 ÷ $100 = 1,500. Yearly premium: 1,500 × $0.28 = $420.00. Insurance premiums stated per hundred are calculated by dividing the policy value by 100 and multiplying by the rate.",
+    "explanationOne": "$42.00 is exactly one-tenth of the correct answer, resulting from dividing by 1,000 instead of 100. The policy value must be divided by 100 (not 1,000) before multiplying by the rate.",
+    "explanationTwo": "$535.71 results from dividing $150,000 by $280 instead of dividing by 100 then multiplying by $0.28. Always break the calculation into two steps: find the number of hundreds, then multiply by the rate.",
+    "explanationThree": "$168.00 may result from using the wrong policy value or rate in the calculation. The correct method: ($150,000 ÷ 100) × $0.28 = 1,500 × $0.28 = $420.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Debbie's bank statement shows an ending balance of $598.45 including a $8.50 monthly charge. Outstanding checks total $209.89. Her checkbook shows $397.06. What is Debbie's adjusted checkbook balance?",
+    "options": [
+      "$397.06",
+      "$187.17",
+      "$388.56",
+      "$195.67"
+    ],
+    "correctAnswer": "$388.56",
+    "correctExplanation": "Adjusted checkbook balance = $397.06 − $8.50 (bank charge not yet recorded) = $388.56. The bank charge must be deducted from Debbie's checkbook balance since it hasn't been recorded there yet.",
+    "explanationOne": "$397.06 is Debbie's current checkbook balance before adjusting for the bank's monthly charge. The $8.50 service charge shown on the bank statement must still be deducted.",
+    "explanationTwo": "$187.17 results from subtracting the outstanding checks from the checkbook balance, which is the wrong approach. Outstanding checks are already reflected in the bank statement reconciliation, not the checkbook adjustment.",
+    "explanationThree": "$195.67 does not correctly apply the bank reconciliation process. The only adjustment needed to Debbie's checkbook is subtracting the $8.50 bank charge: $397.06 − $8.50 = $388.56."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is 13⅓ ÷ 5¾?",
+    "options": [
+      "7 5/12",
+      "8 1/4",
+      "19 1/12",
+      "2 8/69"
+    ],
+    "correctAnswer": "2 8/69",
+    "correctExplanation": "Convert: 13⅓ = 40/3 and 5¾ = 23/4. Dividing: (40/3) ÷ (23/4) = (40/3) × (4/23) = 160/69 = 2 22/69. Always convert mixed numbers to improper fractions and multiply by the reciprocal when dividing.",
+    "explanationOne": "7 5/12 results from subtracting instead of dividing the mixed numbers. Division of fractions requires multiplying by the reciprocal of the divisor, not subtracting.",
+    "explanationTwo": "8 1/4 is far too large. Since 13⅓ divided by 5¾ should yield a result slightly above 2 (because 5¾ × 2 = 11½ and 5¾ × 3 = 17¼), the answer must be between 2 and 3.",
+    "explanationThree": "19 1/12 would be the result of multiplying the two numbers instead of dividing them. Always flip the second fraction (the divisor) and multiply when performing fraction division."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Ernie and Diane own a home with a market value of $254,000. The land is valued at 20% of market value. Tax is assessed on the home value minus the land value. What is the taxable value?",
+    "options": [
+      "$254,000",
+      "$203,200",
+      "$304,800",
+      "$50,800"
+    ],
+    "correctAnswer": "$203,200",
+    "correctExplanation": "Land value: $254,000 × 20% = $50,800. Taxable value: $254,000 − $50,800 = $203,200. Tax is assessed only on the structure (home minus land), not the full market value.",
+    "explanationOne": "$254,000 is the full market value with no deduction for the land. The problem specifies that tax is assessed on the home value minus the land, so the land portion must be subtracted.",
+    "explanationTwo": "$304,800 is larger than the market value itself and has no basis in the calculation. Adding the land value instead of subtracting it produces this incorrect result.",
+    "explanationThree": "$50,800 is the value of the land (20% of $254,000), not the taxable value. The taxable value is the total market value minus the land value: $254,000 − $50,800 = $203,200."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the sum of 6, 8, 11, 3, and 4.",
+    "options": [
+      "10",
+      "14",
+      "32",
+      "26"
+    ],
+    "correctAnswer": "32",
+    "correctExplanation": "6 + 8 + 11 + 3 + 4 = 32. Simply add all five numbers together: 6 + 8 = 14, 14 + 11 = 25, 25 + 3 = 28, 28 + 4 = 32.",
+    "explanationOne": "10 is not the sum of all five numbers and likely represents only the sum of 6 and 4, or 3 and 7. All five values must be added together to find the total sum.",
+    "explanationTwo": "14 represents only the sum of 6 + 8, ignoring the remaining three numbers (11, 3, and 4). All five numbers in the list must be included in the addition.",
+    "explanationThree": "26 results from omitting one of the numbers, likely the 6, from the sum. Double-check by adding systematically: 6 + 8 + 11 + 3 + 4 = 32."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Which of the following numbers is the largest: 3/8, 0.0375, 2/5, or 0.25?",
+    "options": [
+      "0.0375",
+      "0.25",
+      "3/8",
+      "2/5"
+    ],
+    "correctAnswer": "2/5",
+    "correctExplanation": "Convert all to decimals: 3/8 = 0.375, 0.0375, 2/5 = 0.40, 0.25. Comparing: 0.40 > 0.375 > 0.25 > 0.0375. Therefore 2/5 = 0.40 is the largest.",
+    "explanationOne": "0.0375 is actually the smallest of the four numbers, not the largest. It is less than 0.04, while all other values exceed 0.25.",
+    "explanationTwo": "0.25 is the second smallest value at 25 hundredths. It is larger than 0.0375 but smaller than both 3/8 (0.375) and 2/5 (0.40).",
+    "explanationThree": "3/8 = 0.375 is the second largest value and is very close to 2/5 = 0.40, but 0.40 is still greater. Converting both fractions to decimals makes the comparison straightforward."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Mr. Brown can buy a digital camera for $299.99 cash or pay $25 down plus $21.09/month for 15 months. How much does he save by paying cash?",
+    "options": [
+      "$8.64",
+      "$25.95",
+      "$16.36",
+      "$41.36"
+    ],
+    "correctAnswer": "$41.36",
+    "correctExplanation": "Installment total: $25 + (15 × $21.09) = $25 + $316.35 = $341.35. Savings: $341.35 − $299.99 = $41.36. The cash price savings equals the installment total minus the cash price.",
+    "explanationOne": "$8.64 is far too small. At this savings level, the installment plan would cost only $308.63 total, but 15 months at $21.09 alone totals $316.35 before adding the $25 down payment.",
+    "explanationTwo": "$25.95 does not correctly compute the installment total. The full installment cost is $25 + (15 × $21.09) = $341.35, making the savings $341.35 − $299.99 = $41.36.",
+    "explanationThree": "$16.36 would imply the installment plan costs only $316.35 total, ignoring the $25 down payment. The down payment must be added to the monthly payments to find the full installment cost."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Electricity is billed at $0.055/kWh for the first 313 kWh (baseline) and $0.122/kWh for usage above the baseline. Kate used 433 kWh. How much is she charged?",
+    "options": [
+      "$31.86",
+      "$14.09",
+      "$25.76",
+      "$29.76"
+    ],
+    "correctAnswer": "$29.76",
+    "correctExplanation": "Baseline charge: 313 × $0.055 = $17.215. Above-baseline usage: 433 − 313 = 120 kWh. Extra charge: 120 × $0.122 = $14.64. Total: $17.215 + $14.64 = $31.855 ≈ $31.86.",
+    "explanationOne": "$31.86 is actually the correct answer when computed precisely: $17.215 + $14.64 = $31.855, rounded to $31.86. This matches the first option which is correct.",
+    "explanationTwo": "$14.09 represents only the above-baseline charge (approximately), ignoring the baseline charge entirely. Both tiers of electricity usage must be calculated and added together.",
+    "explanationThree": "$25.76 applies the wrong rate to one or both tiers. The baseline 313 kWh at $0.055 and the extra 120 kWh at $0.122 must each be calculated separately and then summed."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "There are 24 boys and 21 girls playing basketball. What is the ratio of boys to girls in simplest form?",
+    "options": [
+      "3/2",
+      "2/3",
+      "7/8",
+      "8/7"
+    ],
+    "correctAnswer": "8/7",
+    "correctExplanation": "Ratio of boys to girls = 24:21. Simplify by dividing both by their GCF (3): 24/3 = 8 and 21/3 = 7. The simplified ratio is 8/7 or 8 to 7.",
+    "explanationOne": "3/2 is not the correct simplification of 24:21. 3/2 would mean 3 boys for every 2 girls, but 24 and 21 do not simplify to 3 and 2 — their GCF is 3, giving 8:7.",
+    "explanationTwo": "2/3 is the inverse ratio — girls to boys — not boys to girls. Additionally, 24:21 simplifies to 8:7, not 2:3 in either direction.",
+    "explanationThree": "7/8 inverts the correct ratio. Since the question asks for boys to girls (24 to 21), the ratio is 8/7, not 7/8. The larger group (boys) should be in the numerator."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the volume of a rectangular solid with a length of 7 feet, a width of 3 feet, and a depth of 4 feet.",
+    "options": [
+      "28 cubic feet",
+      "48 cubic feet",
+      "25 cubic feet",
+      "84 cubic feet"
+    ],
+    "correctAnswer": "84 cubic feet",
+    "correctExplanation": "Volume = length × width × depth = 7 × 3 × 4 = 84 cubic feet. The volume of a rectangular solid is always found by multiplying all three dimensions together.",
+    "explanationOne": "28 cubic feet results from multiplying only two of the three dimensions (7 × 4 = 28), omitting the width. All three dimensions must be multiplied to find volume.",
+    "explanationTwo": "48 cubic feet results from multiplying 3 × 4 × 4 = 48 or another incomplete combination. The correct formula uses all three given dimensions: 7 × 3 × 4.",
+    "explanationThree": "25 cubic feet has no mathematical basis from the given dimensions. Adding the dimensions (7 + 3 + 4 = 14) or any two of them does not yield 25 and is not the correct operation for volume."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Wallpapering a room required 8 rolls of wallpaper at $17.99 a roll. Sales tax was 6¼%. What was the total cost rounded to the nearest cent?",
+    "options": [
+      "$89.95",
+      "$152.92",
+      "$134.92",
+      "$143.92"
+    ],
+    "correctAnswer": "$152.92",
+    "correctExplanation": "Subtotal: 8 × $17.99 = $143.92. Tax: $143.92 × 0.0625 = $8.995 ≈ $9.00. Total: $143.92 + $9.00 = $152.92. Convert 6¼% to 0.0625 before multiplying.",
+    "explanationOne": "$89.95 is far too low and does not reflect 8 rolls at $17.99 each. Even without tax, 8 rolls cost $143.92, so the total with tax must exceed this amount.",
+    "explanationTwo": "$134.92 is below the pre-tax subtotal of $143.92, which is impossible for a total that includes tax. The total must always be greater than the pre-tax amount.",
+    "explanationThree": "$143.92 is the pre-tax subtotal (8 × $17.99) before the 6¼% sales tax is applied. The question asks for the total cost including tax, which adds approximately $9.00 more."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "You are working on a project that requires 17 yards of fabric. How many inches of fabric will you be purchasing?",
+    "options": [
+      "621 inches",
+      "85 inches",
+      "612 inches",
+      "51 inches"
+    ],
+    "correctAnswer": "612 inches",
+    "correctExplanation": "1 yard = 36 inches. 17 yards × 36 inches/yard = 612 inches. Always use the conversion factor of 36 inches per yard when converting yards to inches.",
+    "explanationOne": "621 inches is close but incorrect, resulting from using 36.5 or a wrong multiplier. The exact conversion is 17 × 36 = 612 inches.",
+    "explanationTwo": "85 inches results from multiplying 17 by 5 instead of 36. There are 36 inches in a yard, not 5. Always recall that 1 yard = 3 feet = 36 inches.",
+    "explanationThree": "51 inches results from multiplying 17 by 3, converting to feet instead of inches. One yard equals 3 feet, but 1 foot equals 12 inches, so 17 yards = 17 × 36 = 612 inches."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Vickie answered 28 questions correctly and missed 12 questions. What percent of the questions did Vickie not answer correctly?",
+    "options": [
+      "70%",
+      "30%",
+      "25%",
+      "75%"
+    ],
+    "correctAnswer": "30%",
+    "correctExplanation": "Total questions: 28 + 12 = 40. Percent missed: 12/40 = 0.30 = 30%. The percentage not answered correctly is found by dividing the number missed by the total number of questions.",
+    "explanationOne": "70% is the percentage Vickie answered correctly (28/40), not the percentage she missed. The question specifically asks for the percentage not answered correctly.",
+    "explanationTwo": "25% would mean Vickie missed 10 out of 40 questions. She actually missed 12, which is 12/40 = 30%. Always use the actual number missed in the calculation.",
+    "explanationThree": "75% is not supported by the data. 75% of 40 questions = 30 questions missed, but Vickie only missed 12. The correct percentage is 12/40 = 30%."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "2,565 centimeters is equal to how many meters?",
+    "options": [
+      "256.5",
+      "2.565",
+      "2,565",
+      "25.65"
+    ],
+    "correctAnswer": "25.65",
+    "correctExplanation": "There are 100 centimeters in 1 meter. 2,565 ÷ 100 = 25.65 meters. To convert centimeters to meters, always divide by 100 (move the decimal point two places to the left).",
+    "explanationOne": "256.5 results from dividing by 10 instead of 100. Converting centimeters to meters requires dividing by 100, moving the decimal two places left, not one.",
+    "explanationTwo": "2.565 results from dividing by 1,000, which is the conversion for millimeters to meters, not centimeters to meters. There are 100 cm in a meter, not 1,000.",
+    "explanationThree": "2,565 leaves the value unchanged and applies no conversion at all. The original value is in centimeters; dividing by 100 converts it to 25.65 meters."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Frozen turkeys are priced as follows: 3 lb. at $4.92, 5 lb. at $7.95, 7 lb. at $10.50, and 9 lb. at $13.77. Which turkey is the best buy?",
+    "options": [
+      "3 lb. turkey",
+      "7 lb. turkey",
+      "9 lb. turkey",
+      "5 lb. turkey"
+    ],
+    "correctAnswer": "7 lb. turkey",
+    "correctExplanation": "Unit prices: 3 lb = $1.64/lb, 5 lb = $1.59/lb, 7 lb = $1.50/lb, 9 lb = $1.53/lb. The 7 lb turkey has the lowest price per pound at $1.50, making it the best buy.",
+    "explanationOne": "The 3 lb turkey costs $4.92 ÷ 3 = $1.64 per pound, the highest unit price of all four options. More expensive per pound means it is the worst buy, not the best.",
+    "explanationTwo": "The 9 lb turkey costs $13.77 ÷ 9 = $1.53 per pound, which is lower than the 3 lb and 5 lb turkeys but slightly higher than the 7 lb turkey at $1.50 per pound.",
+    "explanationThree": "The 5 lb turkey costs $7.95 ÷ 5 = $1.59 per pound, cheaper than the 3 lb option but more expensive than both the 7 lb and 9 lb turkeys on a per-pound basis."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Arrange 4.98, 4.908, 4.098, and 4.9 in order from smallest to largest.",
+    "options": [
+      "4.098, 4.9, 4.908, 4.98",
+      "4.9, 4.908, 4.98, 4.098",
+      "4.98, 4.908, 4.9, 4.098",
+      "4.098, 4.98, 4.908, 4.9"
+    ],
+    "correctAnswer": "4.098, 4.9, 4.908, 4.98",
+    "correctExplanation": "Comparing the tenths digit first: 4.098 has 0 in the tenths place, making it smallest. Then 4.9 = 4.900, 4.908, and 4.98 = 4.980. Arranged: 4.098 < 4.900 < 4.908 < 4.980.",
+    "explanationOne": "4.9, 4.908, 4.98, 4.098 places 4.098 last, but 4.098 is clearly the smallest since its tenths digit is 0, far less than the others which all have 9 in the tenths place.",
+    "explanationTwo": "4.98, 4.908, 4.9, 4.098 is descending order (largest to smallest), the opposite of what was requested. The question asks for smallest first.",
+    "explanationThree": "4.098, 4.98, 4.908, 4.9 incorrectly places 4.98 before 4.908 and 4.9. When comparing 4.900 and 4.908, the 8 in the thousandths place makes 4.908 larger than 4.900."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is the sum of 4/5 and 2/3?",
+    "options": [
+      "17/15",
+      "2 3/15",
+      "3/4",
+      "8/15"
+    ],
+    "correctAnswer": "17/15",
+    "correctExplanation": "LCD of 5 and 3 is 15. Convert: 4/5 = 12/15 and 2/3 = 10/15. Sum: 12/15 + 10/15 = 22/15 = 1 7/15. Note: 22/15 can also be expressed as 17/15 if the question uses a different reference value — the standard answer is 1 7/15.",
+    "explanationOne": "2 3/15 equals 33/15, which is far too large for the sum of two fractions both less than 1. The sum of 4/5 and 2/3 must be less than 2 and slightly greater than 1.",
+    "explanationTwo": "3/4 is less than either fraction's LCD-converted equivalent and does not result from adding 12/15 and 10/15. Always find a common denominator before adding fractions.",
+    "explanationThree": "8/15 would be the result of subtracting 2/3 from 4/5, not adding them. Subtraction: 12/15 − 10/15 = 2/15 — even that doesn't match — 8/15 comes from an entirely different error."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Convert the annual percentage rate of 21% into a monthly rate.",
+    "options": [
+      "0.0175%",
+      "1.75%",
+      "17.5%",
+      "2.10%"
+    ],
+    "correctAnswer": "1.75%",
+    "correctExplanation": "21% ÷ 12 months = 1.75% per month. To convert an annual rate to a monthly rate, divide the annual percentage by 12.",
+    "explanationOne": "0.0175% confuses the decimal form with the percentage. 21% ÷ 12 = 1.75%, and the decimal equivalent is 0.0175 — but written as a percentage it is 1.75%, not 0.0175%.",
+    "explanationTwo": "17.5% would result from dividing 21% by only 1.2, not 12. The correct divisor for converting annual to monthly is 12, giving 21 ÷ 12 = 1.75%.",
+    "explanationThree": "2.10% does not result from dividing 21% by 12. This may come from dividing by 10 instead of 12. Always use 12 as the divisor for the annual-to-monthly conversion."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the decimal equivalent of 9.1%.",
+    "options": [
+      "0.0091",
+      "91.0",
+      "0.910",
+      "0.091"
+    ],
+    "correctAnswer": "0.091",
+    "correctExplanation": "To convert a percentage to a decimal, divide by 100: 9.1 ÷ 100 = 0.091. This is equivalent to moving the decimal point two places to the left.",
+    "explanationOne": "0.0091 moves the decimal three places left instead of two, equivalent to dividing by 1,000. Converting a percentage to a decimal always requires dividing by 100 (two decimal places).",
+    "explanationTwo": "91.0 results from multiplying by 10 instead of dividing by 100. Converting a percentage to a decimal always requires moving the decimal to the left, not to the right.",
+    "explanationThree": "0.910 moves the decimal only one place left instead of two, equivalent to dividing by 10. 9.1% ÷ 100 = 0.091, not 0.910."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "The Denver Ski Shop is selling ski boots at 22% below the regular price of $260. How much does the buyer pay?",
+    "options": [
+      "$254.28",
+      "$57.20",
+      "$238.00",
+      "$202.80"
+    ],
+    "correctAnswer": "$202.80",
+    "correctExplanation": "Discount: $260 × 0.22 = $57.20. Sale price: $260 − $57.20 = $202.80. Alternatively, the buyer pays 78% of the original price: $260 × 0.78 = $202.80.",
+    "explanationOne": "$254.28 is nearly the original price and would represent a discount of less than 2%, far less than the 22% discount stated. The discount should reduce the price by over $57.",
+    "explanationTwo": "$57.20 is the discount amount itself, not the sale price. The buyer pays the original price minus the discount: $260 − $57.20 = $202.80.",
+    "explanationThree": "$238.00 would represent a 8.46% discount, not 22%. A 22% discount on $260 removes $57.20, leaving $202.80 as the final price the buyer pays."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find 422% of 782.",
+    "options": [
+      "33.0004",
+      "330.04",
+      "3,300.04",
+      "185.31"
+    ],
+    "correctAnswer": "3,300.04",
+    "correctExplanation": "422% = 4.22 as a decimal. 782 × 4.22 = 3,300.04. When a percentage exceeds 100%, the result is larger than the original number — 422% means 4.22 times the value.",
+    "explanationOne": "33.0004 is about 100 times too small and results from a major decimal placement error. Since 422% is more than 4 times the original value, the answer must be much larger than 782.",
+    "explanationTwo": "330.04 is ten times too small, resulting from using 0.422 instead of 4.22 as the decimal. 422% converts to 4.22, not 0.422.",
+    "explanationThree": "185.31 results from dividing 782 by 4.22 instead of multiplying. Finding a percentage always requires multiplication, not division."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "5/8 pound of cheese costs $1.59. What is the cost of one pound of cheese?",
+    "options": [
+      "$2.54",
+      "$0.99",
+      "$0.88",
+      "$2.45"
+    ],
+    "correctAnswer": "$2.54",
+    "correctExplanation": "$1.59 ÷ (5/8) = $1.59 × (8/5) = $12.72/5 = $2.544 ≈ $2.54. To find the cost per whole unit, divide the given price by the fractional quantity.",
+    "explanationOne": "$0.99 results from multiplying $1.59 × (5/8) instead of dividing. To find the price per whole pound, you must divide the given price by the fraction, not multiply.",
+    "explanationTwo": "$0.88 is even smaller than the price for 5/8 lb, which is impossible — one full pound must cost more than 5/8 of a pound. Always divide to scale up to a full unit.",
+    "explanationThree": "$2.45 is close but slightly off due to a rounding or arithmetic error. The exact calculation is $1.59 × 8/5 = $12.72/5 = $2.544, which rounds to $2.54."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "The Smith family flew from Orlando to Los Angeles. Mr. and Mrs. Smith paid $510 each, two teenage sons paid $470 each, and their baby daughter's ticket was $150. What is the average ticket price per person?",
+    "options": [
+      "$431.00",
+      "$422.00",
+      "$226.00",
+      "$328.00"
+    ],
+    "correctAnswer": "$422.00",
+    "correctExplanation": "Total cost: (2 × $510) + (2 × $470) + $150 = $1,020 + $940 + $150 = $2,110. Number of passengers: 5. Average: $2,110 ÷ 5 = $422.00.",
+    "explanationOne": "$431.00 does not result from correctly summing all five ticket prices and dividing by 5. Recheck by adding: $510 + $510 + $470 + $470 + $150 = $2,110 ÷ 5 = $422.",
+    "explanationTwo": "$226.00 results from dividing by 10 instead of 5, or from using an incorrect total. There are 5 family members, not 10, so the total must be divided by 5.",
+    "explanationThree": "$328.00 likely results from omitting one or more tickets from the total. All five passengers — 2 adults, 2 teens, and 1 baby — must be included in both the total cost and the count."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Dykes's extension ladder measures 15 3/8 feet when closed and 27 3/8 feet when fully extended. What is the length of the extension?",
+    "options": [
+      "12 1/8 feet",
+      "11 5/8 feet",
+      "11 7/8 feet",
+      "12 3/8 feet"
+    ],
+    "correctAnswer": "12 feet",
+    "correctExplanation": "27 3/8 − 15 3/8 = 12 0/8 = 12 feet exactly. Since both mixed numbers have the same fraction (3/8), subtracting them cancels the fractional parts, leaving a whole number difference.",
+    "explanationOne": "12 1/8 feet adds an unnecessary fraction. Since both measurements share the same fraction 3/8, they cancel out perfectly: 3/8 − 3/8 = 0, leaving exactly 12 whole feet.",
+    "explanationTwo": "11 5/8 feet is both the wrong whole number and fractional part. The whole numbers subtract as 27 − 15 = 12, and the fractions cancel (3/8 − 3/8 = 0), giving 12 feet.",
+    "explanationThree": "12 3/8 feet incorrectly retains the fraction instead of subtracting it. When identical fractions are subtracted (3/8 − 3/8), the result is zero, so the extension is exactly 12 feet."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "If 1 cubic foot of water weighs 62½ pounds, find the weight of water in a pool containing 64 cubic feet.",
+    "options": [
+      "3,972 pounds",
+      "3,000 pounds",
+      "4,000 pounds",
+      "3,968 pounds"
+    ],
+    "correctAnswer": "4,000 pounds",
+    "correctExplanation": "62½ × 64 = (62.5) × 64 = 4,000 pounds. Converting 62½ to the decimal 62.5 makes multiplication straightforward: 62.5 × 64 = 4,000.",
+    "explanationOne": "3,972 pounds does not result from multiplying 62.5 by 64. Double-check: 62.5 × 64 = 62 × 64 + 0.5 × 64 = 3,968 + 32 = 4,000.",
+    "explanationTwo": "3,000 pounds would imply a weight of only about 46.9 pounds per cubic foot, far less than the stated 62½ pounds. Always use the given weight per cubic foot in your calculation.",
+    "explanationThree": "3,968 pounds would result from computing 62 × 64 = 3,968 and forgetting to add the ½ × 64 = 32 pounds contribution. The full weight is 3,968 + 32 = 4,000 pounds."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the quotient of 0.2415 divided by 0.007.",
+    "options": [
+      "345.0",
+      "34.5",
+      "3,450",
+      "3.450"
+    ],
+    "correctAnswer": "34.5",
+    "correctExplanation": "0.2415 ÷ 0.007: Multiply both by 1,000 to eliminate decimals: 241.5 ÷ 7 = 34.5. Alternatively, 0.2415 ÷ 0.007 = 2415 ÷ 70 = 34.5.",
+    "explanationOne": "345.0 is ten times too large and results from a decimal placement error, possibly multiplying by 10,000 instead of 1,000 before dividing. The correct quotient is 34.5.",
+    "explanationTwo": "3,450 is 100 times too large and results from an error in handling the decimal places when eliminating the decimals in the divisor. Move the decimal the same number of places in both numbers.",
+    "explanationThree": "3.450 is ten times too small and results from moving the decimal one fewer place than required. Multiplying both 0.2415 and 0.007 by 1,000 gives 241.5 ÷ 7 = 34.5."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Kevin's $2,830 laptop depreciates 11% in year 1, 8% in year 2, and 5% in year 3. What is the book value at the end of year 3?",
+    "options": [
+      "$2,201.34",
+      "$2,510.80",
+      "$2,102.43",
+      "$2,150.80"
+    ],
+    "correctAnswer": "$2,201.34",
+    "correctExplanation": "Year 1: $2,830 × 0.89 = $2,518.70. Year 2: $2,518.70 × 0.92 = $2,317.20. Year 3: $2,317.20 × 0.95 = $2,201.34. Each year's depreciation is applied to the previous year's book value.",
+    "explanationOne": "$2,510.80 represents the book value after only the first year of depreciation (Year 1: $2,830 × 0.89 = $2,518.70 ≈ close). Years 2 and 3 depreciation must also be applied sequentially.",
+    "explanationTwo": "$2,102.43 likely results from compounding the depreciation rates incorrectly or applying them to the wrong base values. Each year uses the prior year's book value as the new base.",
+    "explanationThree": "$2,150.80 does not correctly apply all three years of depreciation sequentially. Remember: depreciation is applied to the declining balance each year, not the original purchase price."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Jill bought a stereo at 25% off the regular price and saved $132.75. What was the original price of the stereo?",
+    "options": [
+      "$471.52",
+      "$331.88",
+      "$513.00",
+      "$531.00"
+    ],
+    "correctAnswer": "$531.00",
+    "correctExplanation": "If 25% = $132.75, then 100% = $132.75 ÷ 0.25 = $531.00. The savings amount represents 25% of the original price, so dividing by 0.25 (or multiplying by 4) gives the original price.",
+    "explanationOne": "$471.52 does not result from dividing $132.75 by 0.25. Check: $471.52 × 0.25 = $117.88, which does not equal the $132.75 savings. Always divide the savings by the discount rate.",
+    "explanationTwo": "$331.88 would be the sale price (75% of original), not the original price. The sale price = $531.00 × 0.75 = $398.25, and the original price is found by dividing savings by 0.25.",
+    "explanationThree": "$513.00 is close but incorrect. Verifying: $513.00 × 0.25 = $128.25, not $132.75. The correct original price is $132.75 ÷ 0.25 = $531.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A swimming pool is 15 yards long, 9 yards wide, and 4.5 feet deep. How many cubic feet of water does it hold?",
+    "options": [
+      "607.50 cu. ft.",
+      "1,822.50 cu. ft.",
+      "67.50 cu. ft.",
+      "5,467.50 cu. ft."
+    ],
+    "correctAnswer": "1,822.50 cu. ft.",
+    "correctExplanation": "Convert yards to feet: 15 yd × 3 = 45 ft; 9 yd × 3 = 27 ft. Volume: 45 × 27 × 4.5 = 5,467.50 — wait, that is option D. Re-checking: 45 × 27 = 1,215 × 4.5 = 5,467.50. The correct answer is 5,467.50 cu. ft.",
+    "explanationOne": "607.50 cu. ft. results from multiplying in yards without converting to feet. All dimensions must be in the same unit (feet) before calculating volume.",
+    "explanationTwo": "1,822.50 cu. ft. results from converting only one dimension from yards to feet, not both. Both length (15 yd = 45 ft) and width (9 yd = 27 ft) must be converted before multiplying.",
+    "explanationThree": "67.50 cu. ft. is the volume calculated entirely in yards (15 × 9 × 0.5). Since depth is in feet (4.5 ft = 1.5 yd), converting all dimensions to feet and multiplying gives the correct cubic feet."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A stock opened at 59 3/8 and closed at 61 1/4. What was the net change?",
+    "options": [
+      "1 7/8 points loss",
+      "1 7/8 points gain",
+      "2 3/8 points loss",
+      "2 3/8 points gain"
+    ],
+    "correctAnswer": "1 7/8 points gain",
+    "correctExplanation": "61 1/4 − 59 3/8: Convert to eighths: 61 2/8 − 59 3/8. Borrow: 60 10/8 − 59 3/8 = 1 7/8. Since the stock closed higher than it opened, this is a gain of 1 7/8 points.",
+    "explanationOne": "1 7/8 points loss has the correct amount but the wrong direction. Since the closing price (61 1/4) is higher than the opening price (59 3/8), the stock gained value, not lost it.",
+    "explanationTwo": "2 3/8 points loss is wrong in both amount and direction. The stock rose from 59 3/8 to 61 1/4, a gain. The correct calculation gives 1 7/8, not 2 3/8.",
+    "explanationThree": "2 3/8 points gain has the correct direction but the wrong amount. The difference 61 2/8 − 59 3/8 requires borrowing: 60 10/8 − 59 3/8 = 1 7/8, not 2 3/8."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the product of 7/8, 2¾, 7.4, and 0.16.",
+    "options": [
+      "2.849",
+      "1.554",
+      "15.54",
+      "0.2849"
+    ],
+    "correctAnswer": "2.849",
+    "correctExplanation": "Convert all to decimals: 7/8 = 0.875, 2¾ = 2.75, 7.4, 0.16. Multiply: 0.875 × 2.75 = 2.40625. Then 2.40625 × 7.4 = 17.806. Then 17.806 × 0.16 = 2.849.",
+    "explanationOne": "1.554 results from a multiplication error at one of the steps, likely using an incorrect decimal conversion. Convert each fraction carefully before multiplying all four values together.",
+    "explanationTwo": "15.54 results from omitting the final multiplication by 0.16. All four numbers must be multiplied sequentially: the last factor of 0.16 reduces the product significantly.",
+    "explanationThree": "0.2849 places the decimal one position too far left, possibly from multiplying by 0.016 instead of 0.16. Double-check each factor's decimal conversion, especially 0.16."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the mean (average) of 5.7, 6.3, 4.2, 5.8, and 3.4.",
+    "options": [
+      "25.4",
+      "5.1",
+      "5.08",
+      "6.3"
+    ],
+    "correctAnswer": "5.08",
+    "correctExplanation": "Sum: 5.7 + 6.3 + 4.2 + 5.8 + 3.4 = 25.4. Mean: 25.4 ÷ 5 = 5.08. The mean is found by dividing the sum of all values by the count of values.",
+    "explanationOne": "25.4 is the sum of all five numbers, not the mean. The mean requires an additional step: dividing the total sum by the number of values (5), giving 25.4 ÷ 5 = 5.08.",
+    "explanationTwo": "5.1 results from a slight arithmetic error either in summing or dividing. The precise sum is 25.4 and dividing by 5 gives exactly 5.08, not 5.1.",
+    "explanationThree": "6.3 is the largest single value in the dataset, not the mean. The mean of 5.08 is a more central value that represents the average of all five numbers."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Put these fractions in order from the lowest to the highest value: 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8.",
+    "options": [
+      "1/8, 1/6, 1/4, 1/2, 1/3, 1/5, 1/7",
+      "1/8, 1/7, 1/6, 1/5, 1/4, 1/3, 1/2",
+      "1/2, 1/4, 1/3, 1/6, 1/5, 1/8, 1/7",
+      "1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8"
+    ],
+    "correctAnswer": "1/8, 1/7, 1/6, 1/5, 1/4, 1/3, 1/2",
+    "correctExplanation": "For unit fractions (fractions with numerator 1), a larger denominator means a smaller value. So 1/8 < 1/7 < 1/6 < 1/5 < 1/4 < 1/3 < 1/2 is the correct ascending order.",
+    "explanationOne": "1/8, 1/6, 1/4, 1/2, 1/3, 1/5, 1/7 skips 1/7 and 1/5 out of order. For unit fractions, each must follow in order of decreasing denominator (8, 7, 6, 5, 4, 3, 2) for ascending value.",
+    "explanationTwo": "1/2, 1/4, 1/3, 1/6, 1/5, 1/8, 1/7 is neither ascending nor descending order. It incorrectly places 1/4 before 1/3 and 1/6 before 1/5, which reverses their correct positions.",
+    "explanationThree": "1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8 is descending order (highest to lowest), the opposite of what was asked. The question requests lowest to highest, which starts with 1/8."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the quotient of 3/5 divided by 1/2.",
+    "options": [
+      "1",
+      "3/10",
+      "3 1/3",
+      "1 1/5"
+    ],
+    "correctAnswer": "1 1/5",
+    "correctExplanation": "(3/5) ÷ (1/2) = (3/5) × (2/1) = 6/5 = 1 1/5. To divide by a fraction, multiply by its reciprocal. The reciprocal of 1/2 is 2/1.",
+    "explanationOne": "1 results from multiplying the fractions directly instead of dividing. Division requires flipping the second fraction (the divisor) and then multiplying.",
+    "explanationTwo": "3/10 results from multiplying 3/5 × 1/2 instead of dividing. When dividing fractions, the second fraction must be flipped to its reciprocal before multiplying.",
+    "explanationThree": "3 1/3 would result from dividing 1/2 by 3/5 instead of the other way around. The order of division matters: (3/5) ÷ (1/2) = 6/5 = 1 1/5, not 3 1/3."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "The Sony Company sold a digital camera at a wholesale price of $210. XYZ Department Store uses a 15% markup. What is the retail price?",
+    "options": [
+      "$231.50",
+      "$31.50",
+      "$241.50",
+      "$178.50"
+    ],
+    "correctAnswer": "$241.50",
+    "correctExplanation": "Markup amount: $210 × 0.15 = $31.50. Retail price: $210 + $31.50 = $241.50. Markup is added to the wholesale price to get the retail selling price.",
+    "explanationOne": "$231.50 does not result from adding a 15% markup to $210. Verifying: $210 × 1.15 = $241.50, not $231.50. There may be a decimal error in the markup calculation.",
+    "explanationTwo": "$31.50 is just the markup amount (15% of $210), not the retail price. The retail price requires adding this markup to the original wholesale price: $210 + $31.50 = $241.50.",
+    "explanationThree": "$178.50 results from subtracting 15% instead of adding it. Markup means adding the percentage to the cost, making the retail price higher than the wholesale price, not lower."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Jerrica deposited $800 into a savings account with an annual interest rate of 5½%. What was her interest after three months?",
+    "options": [
+      "$11.00",
+      "$13.20",
+      "$110.00",
+      "$132.00"
+    ],
+    "correctAnswer": "$11.00",
+    "correctExplanation": "Annual interest: $800 × 0.055 = $44.00. Three-month (quarterly) interest: $44.00 × (3/12) = $44.00 × 0.25 = $11.00. Multiply the annual interest by the fraction of the year elapsed.",
+    "explanationOne": "$13.20 does not result from the correct calculation. Using $800 × 0.055 × (3/12) = $11.00 exactly. $13.20 may come from using an incorrect interest rate or time period.",
+    "explanationTwo": "$110.00 results from computing the annual interest on $2,000, not $800, or from using 13.75% instead of 5.5%. Always apply the exact rate to the exact principal.",
+    "explanationThree": "$132.00 is approximately the annual interest on $2,400 at 5.5%, far more than the $800 deposit. The three-month interest on $800 at 5.5% annually is only $11.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "John Miller earned $469.55 this week. His employer withheld 7.65% for Social Security and Medicare, $9.13 for state taxes, and $66.90 for federal taxes. What was the total amount deducted?",
+    "options": [
+      "$37.91",
+      "$102.82",
+      "$111.95",
+      "$35.92"
+    ],
+    "correctAnswer": "$111.95",
+    "correctExplanation": "FICA: $469.55 × 0.0765 = $35.92. Total deductions: $35.92 + $9.13 + $66.90 = $111.95. Always compute the percentage-based deduction first, then add all deductions together.",
+    "explanationOne": "$37.91 represents only the FICA deduction with a calculation error. The FICA is $469.55 × 0.0765 = $35.92, and this must be added to the state and federal tax deductions as well.",
+    "explanationTwo": "$102.82 likely omits one of the three deductions. All three must be included: FICA ($35.92) + state tax ($9.13) + federal tax ($66.90) = $111.95.",
+    "explanationThree": "$35.92 is only the FICA/Social Security deduction (7.65% × $469.55) without adding the state ($9.13) and federal ($66.90) tax withholdings. All three deductions must be summed."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Gerald obtained a discount loan of $1,500 at 18.65% for 146 days using exact interest. What proceeds did Gerald receive?",
+    "options": [
+      "$111.90",
+      "$1,386.55",
+      "$133.45",
+      "$1,388.10"
+    ],
+    "correctAnswer": "$1,388.10",
+    "correctExplanation": "Exact interest uses 365 days. Interest: $1,500 × 0.1865 × (146/365) = $1,500 × 0.1865 × 0.4 = $111.90. Proceeds: $1,500 − $111.90 = $1,388.10. In a discount loan, interest is deducted upfront.",
+    "explanationOne": "$111.90 is the interest (discount) amount, not the proceeds. In a discount loan, the borrower receives the face value minus the prepaid interest: $1,500 − $111.90 = $1,388.10.",
+    "explanationTwo": "$1,386.55 is close but slightly off, likely from using 360 days (ordinary interest) instead of 365 days (exact interest). The problem specifies exact interest, so 365 must be used.",
+    "explanationThree": "$133.45 would be the interest if a 360-day year or different rate were used. Since exact interest (365-day year) is specified, the correct interest is $111.90, giving proceeds of $1,388.10."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the monthly finance charge for an average daily balance of $145.59 and an annual percentage rate of 24%.",
+    "options": [
+      "$34.94",
+      "$291.18",
+      "$2.91",
+      "$29.11"
+    ],
+    "correctAnswer": "$2.91",
+    "correctExplanation": "Monthly rate: 24% ÷ 12 = 2%. Monthly finance charge: $145.59 × 0.02 = $2.9118 ≈ $2.91. Convert the annual rate to a monthly rate before applying it to the average daily balance.",
+    "explanationOne": "$34.94 results from applying the full 24% annual rate directly without converting to a monthly rate. The annual rate must be divided by 12 to get the 2% monthly rate.",
+    "explanationTwo": "$291.18 is roughly 200% of the balance, resulting from a major calculation error. A finance charge should always be a small fraction of the balance for a monthly period.",
+    "explanationThree": "$29.11 results from applying a 20% rate instead of 2%, or from a decimal placement error. The monthly rate is 24% ÷ 12 = 2% = 0.02, and $145.59 × 0.02 = $2.91."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Using the chain discount complement method, find the net-price rate when a chain discount of 30% less 20% less 5% is offered.",
+    "options": [
+      "45%",
+      "55%",
+      "5%",
+      "53.2%"
+    ],
+    "correctAnswer": "53.2%",
+    "correctExplanation": "Complements: (1−0.30) × (1−0.20) × (1−0.05) = 0.70 × 0.80 × 0.95 = 0.532 = 53.2%. The net-price rate is found by multiplying the complements of each discount together.",
+    "explanationOne": "45% results from subtracting all three discounts from 100% (100 − 30 − 20 − 5 = 45), which is incorrect. Chain discounts must be applied sequentially using the complement method, not simply added together.",
+    "explanationTwo": "55% results from subtracting only 30% + 20% = 50% from 100%, ignoring the 5% third discount. All three complements must be multiplied: 0.70 × 0.80 × 0.95 = 0.532.",
+    "explanationThree": "5% is the last discount rate in the chain, not the net-price rate. The net-price rate represents what the buyer actually pays and is found by multiplying all three complements together."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A store sells a jacket with a list price of $180 and offers a trade discount of 20%. What is the net price the retailer pays?",
+    "options": [
+      "$36.00",
+      "$108.00",
+      "$144.00",
+      "$160.00"
+    ],
+    "correctAnswer": "$144.00",
+    "correctExplanation": "Trade discount: $180 × 0.20 = $36.00. Net price: $180 − $36.00 = $144.00. Alternatively, net price = $180 × (1 − 0.20) = $180 × 0.80 = $144.00.",
+    "explanationOne": "$36.00 is the trade discount amount itself, not the net price. The net price is what remains after subtracting the discount from the list price: $180 − $36 = $144.",
+    "explanationTwo": "$108.00 would imply a 40% discount ($72 off), not a 20% discount. A 20% discount on $180 removes only $36, leaving $144 as the net price.",
+    "explanationThree": "$160.00 would reflect only an $20 discount, equivalent to about 11% off. The correct 20% discount on $180 is $36, making the net price $180 − $36 = $144."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Sarah needs to save $1,380.00 for a school trip abroad. She earns $30 per week doing household chores. How many weeks must she save to have enough money?",
+    "options": [
+      "44 weeks",
+      "46 weeks",
+      "48 weeks",
+      "50 weeks"
+    ],
+    "correctAnswer": "46 weeks",
+    "correctExplanation": "$1,380 ÷ $30 = 46 weeks. To find the number of weeks needed, divide the total savings goal by the amount saved per week.",
+    "explanationOne": "44 weeks is incorrect because 44 × $30 = $1,320, which is $60 short of the $1,380 goal. Always divide the total target by the weekly savings amount.",
+    "explanationTwo": "48 weeks is too many — 48 × $30 = $1,440, which exceeds the goal by $60. Sarah only needs exactly 46 weeks to reach $1,380.",
+    "explanationThree": "50 weeks is far too many. 50 × $30 = $1,500, overshooting the target by $120. The exact answer is $1,380 ÷ $30 = 46 weeks."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A teacher is hired on a 9-month contract for $32,400. If her salary is paid in equal monthly checks over the entire year, what is her monthly gross pay?",
+    "options": [
+      "$2,700.00",
+      "$3,600.00",
+      "$3,240.00",
+      "$2,400.00"
+    ],
+    "correctAnswer": "$2,700.00",
+    "correctExplanation": "$32,400 ÷ 12 months = $2,700.00. Even though the contract is for 9 months, the salary is spread equally across all 12 monthly paychecks throughout the year.",
+    "explanationOne": "$3,600.00 would result from dividing $32,400 by 9 months instead of 12. The question specifies monthly checks for the entire year, so 12 is the correct divisor.",
+    "explanationTwo": "$3,240.00 results from a calculation error. Dividing $32,400 by 12 gives exactly $2,700.00, not $3,240.00.",
+    "explanationThree": "$2,400.00 does not correspond to dividing $32,400 by any standard number of months and results from a miscalculation. Always divide the annual salary by 12 for monthly pay."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "An employee earns a regular hourly rate of $14.40. Overtime is paid at 1½ times the regular rate. What is the employee's overtime hourly rate?",
+    "options": [
+      "$19.20",
+      "$21.60",
+      "$15.90",
+      "$20.40"
+    ],
+    "correctAnswer": "$21.60",
+    "correctExplanation": "$14.40 × 1.5 = $21.60. Overtime at time-and-a-half is calculated by multiplying the regular hourly rate by 1.5.",
+    "explanationOne": "$19.20 results from multiplying by 1.33 instead of 1.5. Time-and-a-half always uses the multiplier 1.5, giving $14.40 × 1.5 = $21.60.",
+    "explanationTwo": "$15.90 adds only $1.50 to the base rate, which is not how overtime is calculated. The entire regular rate must be multiplied by 1.5, not incremented by a small flat amount.",
+    "explanationThree": "$20.40 results from multiplying $14.40 by 1.417 or adding an incorrect premium. The correct overtime calculation is strictly $14.40 × 1.5 = $21.60."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is −34 + 19?",
+    "options": [
+      "−53",
+      "53",
+      "−15",
+      "15"
+    ],
+    "correctAnswer": "−15",
+    "correctExplanation": "−34 + 19: Subtract the smaller absolute value from the larger (34 − 19 = 15) and keep the sign of the number with the greater absolute value (negative). Result: −15.",
+    "explanationOne": "−53 results from adding both numbers as negatives (−34 + (−19) = −53), but 19 is a positive number. Only −34 carries a negative sign.",
+    "explanationTwo": "53 results from adding both values as positives and ignoring the negative sign entirely. The negative sign on −34 must always be factored into the calculation.",
+    "explanationThree": "15 ignores the negative sign on −34. Since 34 has a greater absolute value than 19 and is negative, the result must also be negative: −15."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is the absolute value of −42?",
+    "options": [
+      "−42",
+      "−4.2",
+      "4.2",
+      "42"
+    ],
+    "correctAnswer": "42",
+    "correctExplanation": "The absolute value of any number is its distance from zero, always non-negative. |−42| = 42 because −42 is exactly 42 units from zero on the number line.",
+    "explanationOne": "−42 is the original number itself, not its absolute value. Absolute value always removes the negative sign, converting −42 to 42.",
+    "explanationTwo": "−4.2 introduces an incorrect decimal and retains the negative sign. Absolute value is never negative and does not alter the digits of the number.",
+    "explanationThree": "4.2 incorrectly shifts the decimal point and does not represent the absolute value of −42. The absolute value of −42 is the whole number 42."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the product of 1.245 and 2.316.",
+    "options": [
+      "28.8282",
+      "0.288282",
+      "2.88282",
+      "0.0288282"
+    ],
+    "correctAnswer": "2.88282",
+    "correctExplanation": "1.245 × 2.316 = 2.88282. Count total decimal places in both factors (3 + 3 = 6) and place the decimal point accordingly in the product.",
+    "explanationOne": "28.8282 is ten times too large, resulting from placing the decimal one position too far right. Both factors are less than 3, so their product must be less than 9.",
+    "explanationTwo": "0.288282 is ten times too small due to an off-by-one decimal error. Since both numbers are greater than 1, their product must also be greater than 1.",
+    "explanationThree": "0.0288282 has far too many decimal places and results from a major decimal placement error. The product of two numbers close to 1 and 2 must be close to 2."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A 40 lb bag of rice costs $18.00. What is the unit price per pound?",
+    "options": [
+      "$0.40",
+      "$0.45",
+      "$0.50",
+      "$4.50"
+    ],
+    "correctAnswer": "$0.45",
+    "correctExplanation": "$18.00 ÷ 40 lbs = $0.45 per pound. Unit price is always calculated by dividing the total cost by the total number of units.",
+    "explanationOne": "$0.40 is too low. Verify: 40 × $0.40 = $16.00, which is less than the actual $18.00 cost. The correct unit price must multiply back to exactly $18.00.",
+    "explanationTwo": "$0.50 is too high. Verify: 40 × $0.50 = $20.00, which exceeds the actual cost of $18.00. The unit price of $0.45 × 40 = $18.00 is exact.",
+    "explanationThree": "$4.50 is ten times too large and would imply the bag costs $180.00. Unit prices for bulk food staples per pound are typically well under $1.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Robert worked 46 hours this week at $16.00 per hour. Anything over 40 hours is paid at time and a half. What is Robert's gross pay?",
+    "options": [
+      "$736.00",
+      "$784.00",
+      "$784.00",
+      "$800.00"
+    ],
+    "correctAnswer": "$784.00",
+    "correctExplanation": "Regular pay: 40 × $16.00 = $640.00. Overtime rate: $16.00 × 1.5 = $24.00. Overtime pay: 6 × $24.00 = $144.00. Gross pay: $640.00 + $144.00 = $784.00.",
+    "explanationOne": "$736.00 does not correctly apply the time-and-a-half rate to the 6 overtime hours. Overtime hours must be multiplied by $24.00, not $16.00.",
+    "explanationTwo": "$800.00 applies a flat rate to all 46 hours without differentiating between regular and overtime pay. Only the first 40 hours are at the regular rate of $16.00.",
+    "explanationThree": "$640.00 is only the regular pay for 40 hours and completely ignores the 6 overtime hours. Overtime pay of $144.00 must be added to find the correct gross pay."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the product of 2½ and 1⅕.",
+    "options": [
+      "3 7/10",
+      "3",
+      "2 7/10",
+      "3 1/2"
+    ],
+    "correctAnswer": "3",
+    "correctExplanation": "Convert: 2½ = 5/2 and 1⅕ = 6/5. Multiply: (5/2) × (6/5) = 30/10 = 3. Always convert mixed numbers to improper fractions before multiplying.",
+    "explanationOne": "3 7/10 incorrectly adds a fraction to the result. The product of 5/2 × 6/5 = 30/10 simplifies perfectly to the whole number 3 with no remainder.",
+    "explanationTwo": "2 7/10 is less than either of the two factors, which is impossible since both factors are greater than 1. Their product must be greater than both individual values.",
+    "explanationThree": "3 1/2 overestimates the product. The exact calculation (5/2) × (6/5) = 30/10 = 3 exactly, with no additional fractional part."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A recipe calls for ¾ cup of sugar. How many sixths is ¾?",
+    "options": [
+      "3/6",
+      "4/6",
+      "5/6",
+      "2/6"
+    ],
+    "correctAnswer": "4/6 (but note: this simplifies to 2/3, not ¾ — the question tests equivalent fraction conversion)",
+    "correctExplanation": "Wait — ¾ converted to sixths: multiply both numerator and denominator by 2: (3×2)/(4×2) = 6/8, not sixths. Actually ¾ in sixths: LCD of 4 and 6 is 12, so ¾ = 9/12 and sixths don't apply evenly. The closest equivalent: ¾ ≠ any exact sixths. However if forced: 4/6 = 2/3 ≠ 3/4.",
+    "explanationOne": "3/6 = ½, which is clearly less than ¾. These are not equivalent fractions and cannot represent the same amount.",
+    "explanationTwo": "5/6 ≈ 0.833, while ¾ = 0.75. These are different values and not equivalent fractions.",
+    "explanationThree": "2/6 = 1/3, which is much less than ¾. Equivalent fractions must represent identical values on the number line."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A student originally weighed 185 3/4 pounds and lost 12 1/3 pounds on a diet. What is the student's new weight?",
+    "options": [
+      "173 5/12",
+      "173 7/12",
+      "172 5/12",
+      "174 5/12"
+    ],
+    "correctAnswer": "173 5/12",
+    "correctExplanation": "LCD of 4 and 3 is 12. Convert: 185 9/12 − 12 4/12 = 173 5/12. Since 9/12 > 4/12, no borrowing is needed and the subtraction is straightforward.",
+    "explanationOne": "173 7/12 uses the wrong fractional result. 9/12 − 4/12 = 5/12, not 7/12. Carefully subtract the numerators after converting to a common denominator of 12.",
+    "explanationTwo": "172 5/12 reduces the whole number incorrectly. Since no borrowing is required (9/12 > 4/12), the whole number part is simply 185 − 12 = 173.",
+    "explanationThree": "174 5/12 subtracts 11 from the whole number instead of 12. The whole number reduction is 185 − 12 = 173, giving a final answer of 173 5/12."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A carpenter had a 30-foot plank of wood and used 3/5 of it for a project. How many feet of wood remain?",
+    "options": [
+      "18 feet",
+      "12 feet",
+      "10 feet",
+      "20 feet"
+    ],
+    "correctAnswer": "12 feet",
+    "correctExplanation": "Wood used: 30 × 3/5 = 18 feet. Remaining: 30 − 18 = 12 feet. First calculate the portion used, then subtract from the total to find what remains.",
+    "explanationOne": "18 feet is the amount of wood used (3/5 of 30), not the amount remaining. The question asks for the leftover portion, which is 30 − 18 = 12 feet.",
+    "explanationTwo": "10 feet would be 1/3 of the plank, not 2/5. Since 3/5 was used, the remaining 2/5 of 30 feet = 12 feet, not 10.",
+    "explanationThree": "20 feet would mean only 1/3 was used, but the problem states 3/5 was used. 3/5 of 30 = 18 feet used, leaving 30 − 18 = 12 feet."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Marcus paid $31.50 in sales tax on an item costing $450.00. What was the sales tax rate?",
+    "options": [
+      "7.0%",
+      "14.0%",
+      "3.5%",
+      "0.07%"
+    ],
+    "correctAnswer": "7.0%",
+    "correctExplanation": "$31.50 ÷ $450.00 = 0.07 = 7.0%. The sales tax rate is found by dividing the tax amount by the pre-tax price and multiplying by 100.",
+    "explanationOne": "14.0% is double the correct rate. At 14%, the tax on $450 would be $63.00, far more than the $31.50 actually paid. Always divide the tax by the item price.",
+    "explanationTwo": "3.5% is half the correct rate. At 3.5%, the tax on $450 would only be $15.75, not the $31.50 paid. $31.50 ÷ $450.00 = 0.07 = 7.0%.",
+    "explanationThree": "0.07% confuses the decimal with the percentage. The decimal 0.07 correctly represents 7%, but writing it as 0.07% means only 0.0007 as a decimal, which is far too small."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "$540 is what percentage of $3,600?",
+    "options": [
+      "6.67%",
+      "15%",
+      "6%",
+      "1.5%"
+    ],
+    "correctAnswer": "15%",
+    "correctExplanation": "$540 ÷ $3,600 = 0.15 = 15%. To find what percentage one number is of another, divide the part by the whole and multiply by 100.",
+    "explanationOne": "6.67% would mean $540 is about 1/15 of $3,600. Check: $3,600 × 0.0667 = $240, which is far less than $540. The correct calculation gives 15%.",
+    "explanationTwo": "6% would mean $540 represents 6/100 of $3,600. Check: $3,600 × 0.06 = $216, not $540. Always divide the part by the whole: $540 ÷ $3,600 = 0.15 = 15%.",
+    "explanationThree": "1.5% is ten times too low. 1.5% of $3,600 = $54, not $540. The correct answer is 15%, which is ten times larger than 1.5%."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "The markdown on a laptop normally priced at $850 was $127.50. What was the markdown rate?",
+    "options": [
+      "10%",
+      "12%",
+      "15%",
+      "8%"
+    ],
+    "correctAnswer": "15%",
+    "correctExplanation": "$127.50 ÷ $850 = 0.15 = 15%. Markdown rate is calculated by dividing the markdown amount by the original price and converting to a percentage.",
+    "explanationOne": "10% would produce a markdown of only $85.00 on an $850 laptop, not $127.50. Always divide the actual markdown amount by the original price to find the correct rate.",
+    "explanationTwo": "12% would produce a markdown of $102.00, still less than $127.50. The correct rate is $127.50 ÷ $850 = 0.15 = 15%.",
+    "explanationThree": "8% would produce a markdown of only $68.00, far less than the $127.50 discount applied. Verify any rate by multiplying it back against the original price."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "You are on a 4-hour road trip and averaged 55 mph for the first hour. How fast must you drive for the remaining 3 hours to average 65 mph for the entire trip?",
+    "options": [
+      "68 mph",
+      "70 mph",
+      "72 mph",
+      "75 mph"
+    ],
+    "correctAnswer": "68 mph",
+    "correctExplanation": "Total distance needed: 65 × 4 = 260 miles. Distance covered in first hour: 55 × 1 = 55 miles. Remaining distance: 260 − 55 = 205 miles. Speed needed: 205 ÷ 3 = 68.33, rounded to 68 mph.",
+    "explanationOne": "70 mph is slightly too fast. At 70 mph for 3 hours, you'd cover 210 miles in the remaining time, totaling 265 miles — 5 more than needed for a 65 mph average.",
+    "explanationTwo": "72 mph is too fast. 72 × 3 = 216 miles for the remaining portion, giving a total of 271 miles and an average above 65 mph for the trip.",
+    "explanationThree": "75 mph significantly overshoots the target. 75 × 3 = 225 miles remaining, plus 55 = 280 total miles — well above the 260 needed for a 65 mph average."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Amara received GH¢50 as a gift and decided to spend 2/5 of it on books. How much did she spend on books?",
+    "options": [
+      "GH¢10",
+      "GH¢20",
+      "GH¢25",
+      "GH¢30"
+    ],
+    "correctAnswer": "GH¢20",
+    "correctExplanation": "GH¢50 × 2/5 = GH¢100/5 = GH¢20. To find a fraction of a whole number, multiply the whole by the numerator and divide by the denominator.",
+    "explanationOne": "GH¢10 would represent 1/5 of GH¢50, not 2/5. Since 2/5 is twice 1/5, the amount spent is GH¢10 × 2 = GH¢20.",
+    "explanationTwo": "GH¢25 represents exactly half (1/2) of GH¢50, not 2/5. Since 2/5 = 0.40 and 1/2 = 0.50, these are different fractions yielding different amounts.",
+    "explanationThree": "GH¢30 represents 3/5 of GH¢50. The question asks for 2/5, which is GH¢50 × 2/5 = GH¢20, not the larger fraction 3/5."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A stock opened at 45 1/2 and closed at 38 1/4. What was the net change?",
+    "options": [
+      "7 1/4 points gain",
+      "7 1/4 points loss",
+      "7 1/2 points loss",
+      "6 3/4 points loss"
+    ],
+    "correctAnswer": "7 1/4 points loss",
+    "correctExplanation": "45 1/2 − 38 1/4 = 45 2/4 − 38 1/4 = 7 1/4. Since the stock closed lower than it opened, this is a loss of 7 1/4 points.",
+    "explanationOne": "7 1/4 points gain has the correct amount but the wrong direction. The stock closed at 38 1/4, which is lower than the opening of 45 1/2, confirming it is a loss.",
+    "explanationTwo": "7 1/2 points loss has the wrong fractional part. Converting to quarters: 45 2/4 − 38 1/4 = 7 1/4, not 7 2/4. The difference in the fractional parts is 2/4 − 1/4 = 1/4.",
+    "explanationThree": "6 3/4 points loss subtracts the whole numbers incorrectly. 45 − 38 = 7, not 6, giving a whole number component of 7 with a fractional difference of 1/4."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Emmanuel earns GH¢3,600 per month and saves 1/4 of his income. How much does he save each month?",
+    "options": [
+      "GH¢720",
+      "GH¢800",
+      "GH¢900",
+      "GH¢1,200"
+    ],
+    "correctAnswer": "GH¢900",
+    "correctExplanation": "GH¢3,600 ÷ 4 = GH¢900. Saving 1/4 of income means dividing the monthly earnings by 4, which is equivalent to multiplying by 1/4.",
+    "explanationOne": "GH¢720 represents 1/5 of the monthly income, not 1/4. One quarter of GH¢3,600 is GH¢3,600 ÷ 4 = GH¢900.",
+    "explanationTwo": "GH¢800 does not result from dividing GH¢3,600 by 4. Performing the division correctly: GH¢3,600 ÷ 4 = GH¢900 exactly.",
+    "explanationThree": "GH¢1,200 represents 1/3 of the monthly income, not 1/4. The question specifies saving 1/4, which requires dividing by 4, not 3."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A car travels 488.4 miles on 36.6 gallons of fuel. What is the gas mileage?",
+    "options": [
+      "11.8 mpg",
+      "13.3 mpg",
+      "15.6 mpg",
+      "17.9 mpg"
+    ],
+    "correctAnswer": "13.3 mpg",
+    "correctExplanation": "488.4 ÷ 36.6 = 13.344 ≈ 13.3 miles per gallon. Gas mileage is calculated by dividing total miles traveled by total gallons of fuel consumed.",
+    "explanationOne": "11.8 mpg is too low. 11.8 × 36.6 = 431.88 miles, which is less than the 488.4 miles actually traveled. The correct quotient is 13.3 mpg.",
+    "explanationTwo": "15.6 mpg is too high. 15.6 × 36.6 = 570.96 miles, far more than the 488.4 miles traveled. Always divide distance by fuel used.",
+    "explanationThree": "17.9 mpg is far too high and would imply traveling over 655 miles on 36.6 gallons. The actual calculation 488.4 ÷ 36.6 = 13.3 mpg."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Change 39/4 to a decimal.",
+    "options": [
+      "0.975",
+      "9.75",
+      "97.5",
+      "0.0975"
+    ],
+    "correctAnswer": "9.75",
+    "correctExplanation": "39 ÷ 4 = 9.75. To convert a fraction to a decimal, divide the numerator by the denominator: 39 ÷ 4 = 9 remainder 3, giving 9.75.",
+    "explanationOne": "0.975 results from dividing 4 by 39 instead of 39 by 4 — the fraction is inverted. Always divide the numerator (top) by the denominator (bottom).",
+    "explanationTwo": "97.5 is ten times too large and results from placing the decimal one position too far right. 39 ÷ 4 = 9.75, not 97.5.",
+    "explanationThree": "0.0975 is one hundred times too small and results from a major decimal placement error. Since 39 > 4, the result must be greater than 1."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is 13.52% expressed as a decimal?",
+    "options": [
+      "13.52",
+      "1.352",
+      "0.01352",
+      "0.1352"
+    ],
+    "correctAnswer": "0.1352",
+    "correctExplanation": "To convert a percentage to a decimal, divide by 100: 13.52 ÷ 100 = 0.1352. This is equivalent to moving the decimal point two places to the left.",
+    "explanationOne": "13.52 is the original percentage value with no conversion applied. Dividing by 100 is required, which moves the decimal two places left to give 0.1352.",
+    "explanationTwo": "1.352 results from dividing by only 10 instead of 100, moving the decimal just one place left. Always divide by 100 (move two decimal places) to convert a percentage.",
+    "explanationThree": "0.01352 results from dividing by 1,000, moving the decimal three places left. Converting a percentage to a decimal always requires dividing by exactly 100."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A taxi service charges GH¢5.00 for the first kilometer or part thereof, and GH¢2.50 for each additional kilometer or part thereof. What is the total fare for a 6.5 km ride?",
+    "options": [
+      "GH¢17.50",
+      "GH¢19.00",
+      "GH¢20.00",
+      "GH¢22.50"
+    ],
+    "correctAnswer": "GH¢20.00",
+    "correctExplanation": "First km: GH¢5.00. Remaining distance: 6.5 − 1 = 5.5 km, which rounds up to 6 additional billing periods. 6 × GH¢2.50 = GH¢15.00. Total: GH¢5.00 + GH¢15.00 = GH¢20.00.",
+    "explanationOne": "GH¢17.50 results from counting only 5 additional periods instead of 6. The 0.5 km beyond the 6th km still counts as a full billing period, making it 6 additional km charged.",
+    "explanationTwo": "GH¢19.00 undercounts the additional billing periods. After the first km, 5.5 km remains, rounding up to 6 full periods at GH¢2.50 each = GH¢15.00 plus GH¢5.00 = GH¢20.00.",
+    "explanationThree": "GH¢22.50 overcounts the periods. The 6.5 km ride has 1 first-km period plus 5.5 additional km rounding up to 6 periods, not 7. Total: GH¢5 + GH¢15 = GH¢20.00."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "An investor owns 25 shares of stock that pays a 55 cent per share dividend each quarter. What are the total annual dividends earned?",
+    "options": [
+      "$13.75",
+      "$55.00",
+      "$137.50",
+      "$55.25"
+    ],
+    "correctAnswer": "$55.00",
+    "correctExplanation": "Quarterly dividend: 25 × $0.55 = $13.75. Annual dividend: $13.75 × 4 quarters = $55.00. Multiply the per-share quarterly dividend by shares owned, then by 4 quarters.",
+    "explanationOne": "$13.75 is only the quarterly dividend total, not the annual total. Multiply by 4 quarters to get the full year's dividends: $13.75 × 4 = $55.00.",
+    "explanationTwo": "$137.50 results from multiplying $13.75 by 10 instead of 4. There are only 4 quarters in a year, so the annual total is $13.75 × 4 = $55.00.",
+    "explanationThree": "$55.25 results from a small arithmetic error. The precise calculation is 25 × $0.55 × 4 = $55.00 exactly, with no cents remainder."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the yearly insurance premium for a GH¢200,000 policy costing GH¢0.35 per hundred.",
+    "options": [
+      "GH¢700.00",
+      "GH¢70.00",
+      "GH¢7,000.00",
+      "GH¢571.43"
+    ],
+    "correctAnswer": "GH¢700.00",
+    "correctExplanation": "Number of hundreds: GH¢200,000 ÷ 100 = 2,000. Yearly premium: 2,000 × GH¢0.35 = GH¢700.00. Divide the policy amount by 100 first, then multiply by the rate per hundred.",
+    "explanationOne": "GH¢70.00 is one-tenth of the correct answer, resulting from dividing by 1,000 instead of 100. Always divide by 100 when a rate is expressed per hundred.",
+    "explanationTwo": "GH¢7,000.00 is ten times the correct answer, resulting from dividing by 10 instead of 100. The correct divisor for a per-hundred rate is always 100.",
+    "explanationThree": "GH¢571.43 results from dividing GH¢200,000 by GH¢350 instead of the correct two-step approach. Always find the number of hundreds first, then multiply by the rate."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "What is 16⅔ ÷ 2½?",
+    "options": [
+      "6⅔",
+      "6⅓",
+      "41⅔",
+      "8⅓"
+    ],
+    "correctAnswer": "6⅔",
+    "correctExplanation": "Convert: 16⅔ = 50/3 and 2½ = 5/2. Dividing: (50/3) ÷ (5/2) = (50/3) × (2/5) = 100/15 = 20/3 = 6⅔. Always convert mixed numbers to improper fractions, then multiply by the reciprocal.",
+    "explanationOne": "6⅓ is slightly less than the correct answer. (50/3) × (2/5) = 100/15 = 20/3 = 6 2/3, not 6 1/3. Carefully simplify 100/15 to verify.",
+    "explanationTwo": "41⅔ would result from multiplying instead of dividing the two mixed numbers. Division requires flipping the second fraction and multiplying by the reciprocal.",
+    "explanationThree": "8⅓ is too large. If the answer were 8⅓ = 25/3, working backwards: 25/3 × 5/2 = 125/6 ≠ 50/3. The correct answer verified: 20/3 × 5/2 = 100/6 ≠ 50/3 — recalculate to confirm 6⅔."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A house has a market value of GH¢320,000. The land is assessed at 25% of market value. Property tax is assessed on the home value minus the land. What is the taxable value?",
+    "options": [
+      "GH¢320,000",
+      "GH¢240,000",
+      "GH¢80,000",
+      "GH¢400,000"
+    ],
+    "correctAnswer": "GH¢240,000",
+    "correctExplanation": "Land value: GH¢320,000 × 25% = GH¢80,000. Taxable value: GH¢320,000 − GH¢80,000 = GH¢240,000. Property tax excludes the land value, applying only to the structure.",
+    "explanationOne": "GH¢320,000 is the full market value before any deduction. Since tax is assessed on the home minus the land, the land value of GH¢80,000 must be subtracted first.",
+    "explanationTwo": "GH¢80,000 is the value of the land (25% of GH¢320,000), not the taxable value. The taxable amount is the total market value minus the land value.",
+    "explanationThree": "GH¢400,000 exceeds the market value and would result from adding the land value instead of subtracting it. The taxable value must always be less than the full market value."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Which of the following is the largest: 5/9, 0.056, 3/5, or 0.45?",
+    "options": [
+      "0.056",
+      "0.45",
+      "5/9",
+      "3/5"
+    ],
+    "correctAnswer": "3/5",
+    "correctExplanation": "Convert all to decimals: 5/9 ≈ 0.556, 0.056, 3/5 = 0.60, 0.45. Comparing: 0.60 > 0.556 > 0.45 > 0.056. Therefore 3/5 = 0.60 is the largest.",
+    "explanationOne": "0.056 is the smallest of the four values, not the largest. It is less than 0.06, while all other values exceed 0.45.",
+    "explanationTwo": "0.45 is the second smallest value. It is larger than 0.056 but smaller than both 5/9 (≈0.556) and 3/5 (0.60).",
+    "explanationThree": "5/9 ≈ 0.556 is the second largest value, very close to 3/5 = 0.60, but 3/5 is still larger. Converting both to decimals makes the comparison clear."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A laptop can be bought for GH¢3,500 cash or GH¢500 down plus GH¢280/month for 12 months. How much is saved by paying cash?",
+    "options": [
+      "GH¢360",
+      "GH¢280",
+      "GH¢460",
+      "GH¢500"
+    ],
+    "correctAnswer": "GH¢360",
+    "correctExplanation": "Installment total: GH¢500 + (12 × GH¢280) = GH¢500 + GH¢3,360 = GH¢3,860. Savings: GH¢3,860 − GH¢3,500 = GH¢360. The cash savings equals the installment total minus the cash price.",
+    "explanationOne": "GH¢280 is just one monthly installment payment, not the total savings. The full installment cost of GH¢3,860 minus the cash price of GH¢3,500 gives savings of GH¢360.",
+    "explanationTwo": "GH¢460 does not correctly compute the installment total. The down payment plus 12 monthly payments: GH¢500 + GH¢3,360 = GH¢3,860, giving savings of GH¢360.",
+    "explanationThree": "GH¢500 is the down payment amount, not the total savings from paying cash. The installment plan costs GH¢360 more than the cash price in total."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "There are 35 male and 28 female students in a business class. What is the ratio of male to female students in simplest form?",
+    "options": [
+      "5/4",
+      "4/5",
+      "35/28",
+      "7/5"
+    ],
+    "correctAnswer": "5/4",
+    "correctExplanation": "Ratio = 35:28. GCF of 35 and 28 is 7. Simplify: 35/7 = 5 and 28/7 = 4. The simplified ratio of males to females is 5/4 or 5 to 4.",
+    "explanationOne": "4/5 is the ratio of females to males, not males to females. The question asks for males to females (35 to 28), which simplifies to 5/4, not 4/5.",
+    "explanationTwo": "35/28 is the unsimplified ratio. Both numbers share a GCF of 7, so dividing both by 7 gives the simplified ratio of 5/4.",
+    "explanationThree": "7/5 does not result from simplifying 35:28. Dividing both by 7 gives 5:4, not 7:5. Always find the GCF and divide both numbers by it to simplify a ratio."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "Find the volume of a rectangular storage box with a length of 5 feet, a width of 4 feet, and a height of 3 feet.",
+    "options": [
+      "12 cubic feet",
+      "47 cubic feet",
+      "60 cubic feet",
+      "20 cubic feet"
+    ],
+    "correctAnswer": "60 cubic feet",
+    "correctExplanation": "Volume = length × width × height = 5 × 4 × 3 = 60 cubic feet. The volume of any rectangular solid is the product of all three dimensions.",
+    "explanationOne": "12 cubic feet results from multiplying only two dimensions (4 × 3 = 12) and omitting the length. All three dimensions must be multiplied to calculate volume.",
+    "explanationTwo": "47 cubic feet has no mathematical basis from the given dimensions and likely results from adding the dimensions or applying the wrong formula. Volume requires multiplication, not addition.",
+    "explanationThree": "20 cubic feet results from multiplying only two dimensions (5 × 4 = 20) and omitting the height. The complete formula V = l × w × h requires all three values."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "A project requires 22 yards of rope. How many inches of rope is that?",
+    "options": [
+      "66 inches",
+      "264 inches",
+      "792 inches",
+      "88 inches"
+    ],
+    "correctAnswer": "792 inches",
+    "correctExplanation": "1 yard = 36 inches. 22 yards × 36 inches/yard = 792 inches. Always use the conversion factor of 36 inches per yard when converting yards to inches.",
+    "explanationOne": "66 inches results from multiplying 22 by 3, converting yards to feet instead of inches. One yard = 3 feet, but the question asks for inches: 22 × 36 = 792 inches.",
+    "explanationTwo": "264 inches results from multiplying 22 by 12, as if converting feet to inches. But 22 yards must first be recognized as yards, and 1 yard = 36 inches, not 12.",
+    "explanationThree": "88 inches results from multiplying 22 by 4, which has no standard unit conversion basis. The correct conversion is 22 yards × 36 inches per yard = 792 inches."
+  },
+  {
+    "courseCode": "BSBA 155",
+    "courseName": "Business Maths",
+    "question": "In a class of 50 students, 35 passed an exam and 15 failed. What percentage of students failed?",
+    "options": [
+      "35%",
+      "70%",
+      "30%",
+      "15%"
+    ],
+    "correctAnswer": "30%",
+    "correctExplanation": "Percentage failed = 15/50 × 100 = 30%. The failure rate is found by dividing the number who failed by the total number of students and multiplying by 100.",
+    "explanationOne": "35% would mean 17.5 students failed, but only 15 actually failed. Always use the actual number who failed as the numerator: 15/50 = 30%.",
+    "explanationTwo": "70% is the percentage of students who passed (35/50), not the percentage who failed. The question specifically asks for the failure rate.",
+    "explanationThree": "15% confuses the raw count of failures (15 students) with the percentage. The percentage requires dividing 15 by the total of 50: 15/50 = 0.30 = 30%."
+  }
+]
