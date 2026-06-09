@@ -23,6 +23,7 @@ export const collageRankings = catchAsync(async(req: AuthenticatedRequest, res: 
             id: true,
             fullName: true,
             rankScore: true,
+            overallAccuracy: true,
             college: true,
         },
     });
@@ -52,6 +53,7 @@ export const collageRankings = catchAsync(async(req: AuthenticatedRequest, res: 
                 id: true,
                 fullName: true,
                 rankScore: true,
+                overallAccuracy: true,
             },
         }),
         prisma.user.count({
@@ -77,6 +79,7 @@ export const collageRankings = catchAsync(async(req: AuthenticatedRequest, res: 
             id: currentUser.id,
             fullName: currentUser.fullName,
             rankScore: currentUser.rankScore,
+            overallAccuracy: currentUser.overallAccuracy,
             rank: currentUserRank
         }
     };
@@ -103,6 +106,7 @@ export const facultyRankings = catchAsync(async(req: AuthenticatedRequest, res: 
             college: true,
             fullName: true,
             rankScore: true,
+            overallAccuracy: true,
         },
     });
 
@@ -132,6 +136,7 @@ export const facultyRankings = catchAsync(async(req: AuthenticatedRequest, res: 
                 id: true,
                 fullName: true,
                 rankScore: true,
+                overallAccuracy: true,
             },
         }),
         prisma.user.count({
@@ -158,6 +163,7 @@ export const facultyRankings = catchAsync(async(req: AuthenticatedRequest, res: 
             id: currentUser.id,
             fullName: currentUser.fullName,
             rankScore: currentUser.rankScore,
+            overallAccuracy: currentUser.overallAccuracy,
             rank: currentUserRank
         }
     };
@@ -185,6 +191,7 @@ export const programeRankings = catchAsync(async(req: AuthenticatedRequest, res:
             college: true,
             fullName: true,
             rankScore: true,
+            overallAccuracy: true,
         },
     });
 
@@ -215,6 +222,7 @@ export const programeRankings = catchAsync(async(req: AuthenticatedRequest, res:
                 id: true,
                 fullName: true,
                 rankScore: true,
+                overallAccuracy: true,
             },
         }),
         prisma.user.count({
@@ -242,6 +250,7 @@ export const programeRankings = catchAsync(async(req: AuthenticatedRequest, res:
             id: currentUser.id,
             fullName: currentUser.fullName,
             rankScore: currentUser.rankScore,
+            overallAccuracy: currentUser.overallAccuracy,
             rank: currentUserRank
         }
     };
@@ -284,6 +293,7 @@ export const courseRanking = catchAsync(async(req: AuthenticatedRequest, res: Re
             college: true,
             fullName: true,
             rankScore: true,
+            overallAccuracy: true,
         },
     });
 
@@ -318,6 +328,7 @@ export const courseRanking = catchAsync(async(req: AuthenticatedRequest, res: Re
                 id: true,
                 fullName: true,
                 rankScore: true,
+                overallAccuracy: true,
             },
         }),
         prisma.user.count({
@@ -349,6 +360,7 @@ export const courseRanking = catchAsync(async(req: AuthenticatedRequest, res: Re
             id: currentUser.id,
             fullName: currentUser.fullName,
             rankScore: currentUser.rankScore,
+            overallAccuracy: currentUser.overallAccuracy,
             rank: currentUserRank
         }
     };

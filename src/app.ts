@@ -12,6 +12,7 @@ import profileRoutes from './routes/profileRoutes.js';
 import settingsRoutes from './routes/settingsRoute.js';
 import notificationRoutes from './routes/notificationsRoutes.js';
 import paymentRoutes from './routes/paymentRoutes.js';
+import uploadRoutes from './routes/uploadRoutes.js';
 import { apiLimitter } from './middleware/rateLimiter.middleware.js';
 import './config/passport.js';
 import { env } from './env.js';
@@ -33,7 +34,18 @@ const corsOptions: cors.CorsOptions = {
 };
 app.use(cors(corsOptions));
 
-app.use('/api/v1', express.raw({ type: 'application/json' }), paymentRoutes);
+// bro, how did you miss this: the body parser for the Paystack webhook was mounted
+// on the WHOLE '/api/v1' prefix, so it drained the request stream for every single
+// JSON request in the API (login, register, quiz submissions, all of it) before
+// express.json() ever got a chance to read it. That's why every POST/PATCH with a
+// JSON body showed up at validation as "received undefined" — req.body was always {}.
+// I've scoped it down to just the one route that actually needs the raw bytes for signature
+// verification, so everything else gets parsed JSON like normal. Please be careful
+// with prefix-mounted middleware near body parsers next time 🙏
+app.use('/api/v1/webhooks/paystack', express.raw({ type: 'application/json' }));
+// Keeping the mount for the  webhook URL in the docs so it still resolves
+// without dragging the raw parser along for every other route on the way in.
+app.use('/api/v1', paymentRoutes);
 
 app.use(express.json({ limit: '100kb' }));
 app.use(express.urlencoded({ extended: true, limit: '100kb' }));
@@ -77,6 +89,7 @@ app.use('/api/v1/profile', profileRoutes);
 app.use('/api/v1/settings', settingsRoutes);
 app.use('/api/v1/notifications', notificationRoutes);
 app.use('/api/v1/payments', paymentRoutes);
+app.use('/api/v1/upload', uploadRoutes);
 
 
 app.all(/.*/, (req, res, next) => {

@@ -513,27 +513,36 @@ export const completeQuizResults = catchAsync(async (req: AuthenticatedRequest, 
         }
     });
 
-    // Update rankscore on user
-    const rankScores = await prisma.userCourse.findMany({
+    // Update rankscore + overall accuracy on user
+    const allUserCourses = await prisma.userCourse.findMany({
         where: {
             userId: userId,
         },
         select: {
             xpEarned: true,
+            sumAccuracy: true,
+            quizCount: true,
         }
     });
 
-    let xp =0;
-    for(const rankScore of rankScores) {
-        xp += rankScore.xpEarned;
+    let xp = 0;
+    let sumAccuracyTotal = 0;
+    let quizCountTotal = 0;
+    for(const uc of allUserCourses) {
+        xp += uc.xpEarned;
+        sumAccuracyTotal += uc.sumAccuracy || 0;
+        quizCountTotal += uc.quizCount;
     };
+    // Same formula as /dashboard/stats
+    const overallAccuracy = quizCountTotal > 0 ? sumAccuracyTotal / quizCountTotal : 0;
 
     const userRankScore = await prisma.user.update(({
         where: {
             id: userId
         },
         data: {
-            rankScore: xp
+            rankScore: xp,
+            overallAccuracy: overallAccuracy,
         }
     }));
 
@@ -837,27 +846,36 @@ export const retryQuizResults = catchAsync(async (req: AuthenticatedRequest, res
         }
     });
 
-    // Update rankscore on user
-    const rankScores = await prisma.userCourse.findMany({
+    // Update rankscore + overall accuracy on user
+    const allUserCourses = await prisma.userCourse.findMany({
         where: {
             userId: userId,
         },
         select: {
             xpEarned: true,
+            sumAccuracy: true,
+            quizCount: true,
         }
     });
 
-    let xp =0;
-    for(const rankScore of rankScores) {
-        xp += rankScore.xpEarned;
+    let xp = 0;
+    let sumAccuracyTotal = 0;
+    let quizCountTotal = 0;
+    for(const uc of allUserCourses) {
+        xp += uc.xpEarned;
+        sumAccuracyTotal += uc.sumAccuracy || 0;
+        quizCountTotal += uc.quizCount;
     };
+    // Same formula as /dashboard/stats — keeps "Overall Accuracy" consistent everywhere
+    const overallAccuracy = quizCountTotal > 0 ? sumAccuracyTotal / quizCountTotal : 0;
 
     const userRankScore = await prisma.user.update(({
         where: {
             id: userId
         },
         data: {
-            rankScore: xp
+            rankScore: xp,
+            overallAccuracy: overallAccuracy,
         }
     }));
 

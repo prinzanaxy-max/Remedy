@@ -63,6 +63,10 @@ model User {
   
   // Dashboard
   rankScore Int @default(0)
+  // Denormalized overall accuracy (sum(sumAccuracy)/sum(quizCount) across UserCourses) —
+  // kept in sync alongside rankScore so /rankings can show real per-user accuracy
+  // without an aggregate join on every leaderboard request.
+  overallAccuracy Float @default(0)
   userQuestions UserQuestion[]
   userCourses UserCourse[]
   quizSession QuizSession[]
@@ -72,6 +76,9 @@ model User {
   reminder Reminder[]
   transaction Transaction[]
   subscription Subscription[]
+
+  // Upload
+  upload Upload[]
 
   @@index([college])          
   @@index([college, rankScore])
@@ -189,7 +196,7 @@ model UserCourse {
   programId String
   xpEarned Int @default(0)
   correctQuestions Int @default(0)
-  totalQuestions Int?
+  totalQuestions Int @default(0)
   quizCount Int @default(0)
   sumAccuracy Float @default(0)
   enrolledAt DateTime @default(now())
@@ -329,4 +336,27 @@ model Subscription {
   user                User      @relation(fields: [userId], references: [id])
 
   @@map("Subscriptions")
+}
+
+model Upload {
+  id  String @id      @default(uuid())
+  url String @unique
+  publicId String @unique
+  fileName String?
+  userId    String
+  chatId   String?
+  chat  Chat? @relation(fields: [chatId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  //Timestamps
+  createdAt DateTime @default(now())
+  @@map("photos")
+}
+
+model Chat {
+  id String @id   @default(uuid())
+  title String
+  message String
+  upload Upload[]
+  @@map("Chats")
 }

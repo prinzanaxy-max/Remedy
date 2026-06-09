@@ -107,7 +107,7 @@ function buildUsers(): SeedUser[] {
       faculty: 'School of Business',
       program: PROGRAMS['School of Business'][i % PROGRAMS['School of Business'].length],
     });
-  }
+  };
 
   // 10 Faculty of Law
   for (let i = 0; i < 10; i++, n++) {
